@@ -64,11 +64,13 @@
   for (const source of sources) if (source.folder === 'meter-5') source.data = source.data.split('?')[0] + '?v=20261125-osem-sauzen';
   for (const source of sources) if (source.folder === 'meter-15') source.data = source.data.split('?')[0] + '?v=20261125-liel-hotdogbroodjes';
   for (const source of sources) if (['meter-13','meter-15'].includes(source.folder)) source.data = source.data.split('?')[0] + '?v=20261125-doritos-plaatsing';
+  // Catalogus-only groep: altijd als laatste, ook wanneer later producten worden toegevoegd.
+  sources.push({n:23,title:'Bulkproducten · Grootverpakkingen',folder:'catalogus/bulk',data:'catalogus/bulk/products.js?v=20261130-bulk',alwaysInMenu:true,catalogOnly:true});
   let products=[], active='all', activeMeter='all', failures=[];
   const translatedSearch = new Map();
   let cart={};
   try {const saved=JSON.parse(localStorage.getItem('kosher-catalog-cart') || '{}');for(const [k,v] of Object.entries(saved))if(Number.isInteger(v)&&v>0)cart[k]=Math.min(v,999);}catch{}
-  const classify = (p,n,folder) => folder?.startsWith('koeling-')?'refrigerated':n>17?'frozen':n===17?'home':n<=2||n===16&&p.category==='Dranken'?'drinks':n===6?'tea':[9,10,11,12].includes(n)?'treats':[13,14,16].includes(n)?'snacks':n===15?(p.category==='Brood & brioche'?'bread':'snacks'):'pantry';
+  const classify = (p,n,folder) => folder==='catalogus/bulk'?'pantry':folder?.startsWith('koeling-')?'refrigerated':n>17?'frozen':n===17?'home':n<=2||n===16&&p.category==='Dranken'?'drinks':n===6?'tea':[9,10,11,12].includes(n)?'treats':[13,14,16].includes(n)?'snacks':n===15?(p.category==='Brood & brioche'?'bread':'snacks'):'pantry';
   async function sharedScript(path){await new Promise((resolve,reject)=>{const script=document.createElement('script');script.src=path;script.onload=resolve;script.onerror=reject;document.head.append(script);});}
   function image(p,cls=''){return p.image?`<img class="${cls}" src="${esc(p.image)}" alt="${esc(p.name)}" loading="lazy" decoding="async">`:'';}
   function save(){try{localStorage.setItem('kosher-catalog-cart',JSON.stringify(cart));}catch{}updateCount();}
@@ -79,7 +81,7 @@
   function renderCategories(){const counts={};for(const p of products)counts[p.group]=(counts[p.group]||0)+1;$('#categories').innerHTML=Object.entries(icons).filter(([k])=>k==='all'||counts[k]).map(([k,label])=>`<button data-group="${k}" aria-pressed="${active===k}">${label}<span>${k==='all'?products.length:counts[k]}</span></button>`).join('');}
   function renderMenu(){
     const query=normalize($('#catalog-menu-search').value).trim();
-    const choices=[{folder:'all',title:'Alle producten'},...sources.filter(source=>products.some(p=>p.meter===source.folder))];
+    const choices=[{folder:'all',title:'Alle producten'},...sources.filter(source=>source.alwaysInMenu||products.some(p=>p.meter===source.folder))];
     const visible=choices.filter(source=>!query||normalize(source.title).includes(query));
     $('#catalog-menu-items').innerHTML=visible.map(source=>'<button type="button" data-catalog-section="'+esc(source.folder)+'" aria-current="'+(activeMeter===source.folder?'true':'false')+'">'+esc(source.title)+'</button>').join('');
     $('#catalog-menu-empty').hidden=visible.length>0;
@@ -110,7 +112,7 @@
       const items=filtered.filter(p=>p.meter===source.folder);
       if(!items.length)return '';
       return `<section class="meter-section" aria-label="${esc(source.title)}"><div class="product-grid">${items.map(card).join('')}</div></section>`;
-    }).join('')||'<p class="no-results">Geen producten gevonden. Probeer een andere zoekterm.</p>';
+    }).join('')||(activeMeter==='catalogus/bulk'&&!products.some(p=>p.meter===activeMeter)?'<p class="no-results">Deze productgroep wordt binnenkort aangevuld.</p>':'<p class="no-results">Geen producten gevonden. Probeer een andere zoekterm.</p>');
     window.CatalogTranslation?.refresh();
   }
   function section(title,text){return text?`<section><h3>${title}</h3><p>${esc(text)}</p></section>`:'';}
@@ -157,7 +159,7 @@
     if(failures.length){$('#load-error').hidden=false;$('#load-error').textContent='Een deel van het assortiment kon niet worden geladen. Vernieuw de pagina om het opnieuw te proberen.';}
     window.CATALOG_GROUPS=sources.map(source=>({title:source.title,products:products.filter(p=>p.meter===source.folder)}));
     await sharedScript(new URL('assets/js/apply-photo-layout.js',root).href);
-    // Existing product files are the only source; there is no separate catalogue copy.
+    // Product files remain the source; the bulk group is exclusive to this catalogue.
     renderCategories();render();const picks=[products.find(p=>p.key==='meter-8:56'),products.find(p=>p.key==='meter-6:48'),products.find(p=>p.key==='meter-13:1')].filter(p=>p?.image);if($('#hero-products'))$('#hero-products').innerHTML=picks.map(p=>image(p)).join('');
     for(const key of Object.keys(cart))if(!products.some(p=>p.key===key)&&!failures.length)delete cart[key];save();
     await sharedScript(new URL('photo-layout.js?v=20261112-doritos-formaat',location.href).href);
