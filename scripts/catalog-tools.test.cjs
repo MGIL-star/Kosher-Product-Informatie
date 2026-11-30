@@ -13,23 +13,38 @@ test('related words, typos, accents and multiple terms',()=>{
  assert(matches({ean:'7290112336644'},'7290112336644'));
  assert(!matches({ean:'7290112336644'},'7290112336645'));
 });
-test('scanner finds exact barcodes and stops tracks on close',()=>{
- const elements=new Map();const handlers=new Map();let stopped=0;let rendered=0;let closed=0;
- const element=id=>{if(!elements.has(id))elements.set(id,{value:'',addEventListener(type,fn){handlers.set(id+':'+type,fn);},dispatchEvent(){rendered++;},close(){if(id==='#cart-dialog')closed++;},scrollIntoView(){}});return elements.get(id);};
- const ctx={window:{catalogPreview:{products:[{ean:'0123456789012'}]}},document:{querySelector:element,addEventListener(){}},navigator:{},Event:class{},setTimeout(){}};
- vm.runInNewContext(fs.readFileSync('catalogus/cart-tools.js','utf8'),ctx);
- element('#barcode-input').value='123456789012';handlers.get('#barcode-form:submit')({preventDefault(){}});assert.equal(element('#search').value,'0123456789012');assert.equal(rendered,1);assert.equal(closed,1);
- element('#barcode-input').value='9999999999999';handlers.get('#barcode-form:submit')({preventDefault(){}});assert(element('#scan-status').textContent.includes('Geen product gevonden'));assert.equal(rendered,1);
- handlers.get('#cart-dialog:close')();assert.equal(element('#barcode-video').hidden,true);
+test('successive external scans show results and clear and refocus the barcode field',()=>{
+ const products=[{key:'first',ean:'0123456789012',name:'Eerste product'},{key:'second',ean:'7290112336644',name:'Tweede product'}];
+ const h=cameraHarness({products});
+ const input=h.element('#barcode-input');
+ const scan=code=>{
+  input.value+=code;
+  h.handlers.get('#barcode-form:submit')({preventDefault(){}});
+ };
+ h.element('#search').value='Jam';
+ scan('123456789012');
+ assert.equal(h.element('#scan-results').children[0].children[1].dataset.add,'first');
+ assert.equal(input.value,'');
+ assert.equal(h.document.activeElement,input);
+ assert(h.element('#cart-dialog').open);
+ scan('7290112336644');
+ assert.equal(h.element('#scan-results').children[0].children[1].dataset.add,'second');
+ assert.equal(input.value,'');
+ assert.equal(h.element('#search').value,'Jam');
+ scan('9999999999999');
+ assert.equal(h.element('#scan-results').children.length,0);
+ assert(h.element('#scan-status').textContent.includes('Geen product gevonden'));
+ assert(input.selected);
 });
 // Camera tests use controlled video frames and media streams; no physical webcam.
 function cameraHarness(options={}) {
  const elements=new Map(),handlers=new Map(),timers=[];let stops=0,requests=0,searches=0;
- const element=id=>{if(!elements.has(id))elements.set(id,{value:'',hidden:true,textContent:'',srcObject:null,setAttribute(){},videoWidth:1280,videoHeight:720,addEventListener(type,fn){handlers.set(id+':'+type,fn);},dispatchEvent(){searches++;},open:id==='#cart-dialog',showModal(){this.open=true;},close(){if(!this.open)return;this.open=false;handlers.get(id+':close')?.();},scrollIntoView(){},play:options.play||async function(){}});return elements.get(id);};
+ const makeNode=()=>({dataset:{},children:[],append(...nodes){this.children.push(...nodes);}});
+ const element=id=>{if(!elements.has(id))elements.set(id,{value:'',hidden:true,textContent:'',srcObject:null,setAttribute(){},videoWidth:1280,videoHeight:720,addEventListener(type,fn){handlers.set(id+':'+type,fn);},replaceChildren(...nodes){this.children=nodes;if(id==='#scan-results'&&nodes.length)searches++;},focus(){document.activeElement=this;},select(){this.selected=true;},open:id==='#cart-dialog',showModal(){this.open=true;},close(){if(!this.open)return;this.open=false;handlers.get(id+':close')?.();},scrollIntoView(){},play:options.play||async function(){}});return elements.get(id);};
  const track={stop(){stops++;}};const stream={getTracks:()=>[track]};
  class Detector{static getSupportedFormats=options.formats||async function(){return ['ean_13','ean_8'];};async detect(){if(options.detect)return options.detect();return [];}}
- const document={hidden:false,querySelector:element,createElement(){return {width:0,height:0,getContext(){return {drawImage(){},translate(){},rotate(){}};}};},addEventListener(type,fn){handlers.set('document:'+type,fn);}};
- const ctx={window:{catalogPreview:{products:[{ean:'7290112336644'}]},BarcodeDetector:Detector},BarcodeDetector:Detector,document,navigator:{mediaDevices:{getUserMedia:async()=>{requests++;if(options.media)return options.media(stream);return stream;}}},Event:class{},setTimeout(fn){timers.push(fn);}};
+ const document={hidden:false,querySelector:element,createElement(tag){if(tag!=='canvas')return makeNode();return {width:0,height:0,getContext(){return {drawImage(){},translate(){},rotate(){}};}};},addEventListener(type,fn){handlers.set('document:'+type,fn);}};
+ const ctx={window:{catalogPreview:{products:options.products||[{key:'product',ean:'7290112336644',name:'Product'}]},BarcodeDetector:Detector},BarcodeDetector:Detector,document,navigator:{mediaDevices:{getUserMedia:async()=>{requests++;if(options.media)return options.media(stream);return stream;}}},Event:class{},setTimeout(fn){timers.push(fn);}};
  if(options.unsupported)delete ctx.window.BarcodeDetector;
  if(options.noMedia)delete ctx.navigator.mediaDevices;
  if(options.fallback)ctx.window.ZXingBrowser={BrowserMultiFormatOneDReader:class{decode(){if(options.fallbackDecode)return options.fallbackDecode();return {getText:()=>options.fallback};}decodeFromCanvas(canvas){return options.canvasDecode(canvas);}}};
@@ -84,7 +99,7 @@ test('bundled decoder reads real EAN-13 pixel data',()=>{
  assert.equal(new zxing.BrowserMultiFormatOneDReader().decodeFromCanvas(canvas).getText(),ean);
 });
 test('empty native detections also run the fallback reader',async()=>{
- const h=cameraHarness({detect:async()=>[],fallback:'7290112336644'});await h.start();await flush();assert.equal(h.searches,1);assert.equal(h.element('#barcode-input').value,'7290112336644');
+ const h=cameraHarness({detect:async()=>[],fallback:'7290112336644'});await h.start();await flush();assert.equal(h.searches,1);assert.equal(h.element('#barcode-input').value,'');assert(h.element('#cart-dialog').open);
 });
 test('fallback tries centre crop and rotation after full frame has no barcode',async()=>{
  const missing=()=>{throw {getKind:()=> 'NotFoundException'};};let attempts=0;

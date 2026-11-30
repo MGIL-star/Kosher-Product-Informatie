@@ -1,7 +1,30 @@
 (() => {
   'use strict';
   const $=s=>document.querySelector(s);
+  const input = $('#barcode-input');
+  const results = $('#scan-results');
   let stream, generation=0;
+  function showResults(products) {
+    results.replaceChildren(...products.map(product => {
+      const row = document.createElement('div');
+      row.className = 'scanner-actions';
+      const details = document.createElement('button');
+      details.type = 'button';
+      details.className = 'outline';
+      details.dataset.product = product.key;
+      details.textContent = [product.brand, product.name, product.variant].filter(Boolean).join(' ');
+      const add = document.createElement('button');
+      add.type = 'button';
+      add.className = 'primary';
+      add.dataset.add = product.key;
+      add.textContent = 'Toevoegen';
+      row.append(details, add);
+      return row;
+    }));
+  }
+  results.addEventListener('click', event => {
+    if (event.target.closest('button[data-add]')) input.focus();
+  });
   const status=message=>{ $('#scan-status').textContent=message; const cameraStatus=$('#camera-status');if(cameraStatus)cameraStatus.textContent=message; };
   function stop(){generation++;stream?.getTracks().forEach(track=>track.stop());stream=null;$('#barcode-video').srcObject=null;$('#barcode-video').hidden=true;}
   function find(value){
@@ -11,10 +34,27 @@
     if(!products){status('De producten worden nog geladen. Probeer het zo opnieuw.');return;}
     const canonical=s=>String(s||'').replace(/\D/g,'').replace(/^0+(?=\d)/,'');
     const found=products.filter(p=>canonical(p.ean)===canonical(code));
-    if(!found.length){status('Geen product gevonden bij deze barcode. Controleer het nummer of zoek op naam.');return;}
-    stop();$('#scanner-dialog')?.close();$('#cart-dialog').close();$('#search').value=String(found[0].ean);$('#search').dispatchEvent(new Event('input'));$('#assortiment').scrollIntoView({behavior:'smooth'});
+    if (!found.length) {
+      results.replaceChildren();
+      status('Geen product gevonden bij deze barcode. Controleer het nummer of zoek op naam.');
+      return false;
+    }
+    stop();
+    $('#scanner-dialog')?.close();
+    showResults(found);
+    input.value = '';
+    input.focus();
+    status(found.length === 1 ? 'Product gevonden. U kunt de volgende barcode scannen.' : 'Meerdere producten gevonden. Kies de juiste variant.');
+    return true;
   }
-  $('#barcode-form').addEventListener('submit',e=>{e.preventDefault();find($('#barcode-input').value);});
+
+  $('#barcode-form').addEventListener('submit', event => {
+    event.preventDefault();
+    if (!find(input.value)) {
+      input.focus();
+      input.select();
+    }
+  });
   $('#scan-stop').onclick=()=>{stop();status('Camera gestopt.');};
   function cameraError(error){
     if(error?.name==='NotAllowedError'||error?.name==='SecurityError')return 'Cameratoegang is geblokkeerd. Sta de camera toe voor deze website in uw browserinstellingen en probeer opnieuw.';
@@ -79,7 +119,7 @@
         if(token!==generation)return;
         try{
           const codes=await detector.detect(video);if(token!==generation)return;errors=0;
-          if(codes.length){$('#barcode-input').value=codes[0].rawValue;find(codes[0].rawValue);if(token!==generation)return;}
+          if (codes.length && find(codes[0].rawValue)) return;
         }catch{
           if(token!==generation)return;
           if(++errors>=3){
