@@ -11,4 +11,4 @@ Promptset: isoleer de echte gesloten verpakking, rechtop en volledig zichtbaar o
 - Mayonaise 5 L: gevraagde kleinere verpakkingsvariant, afgeleid van de aangeleverde 10 L-emmer.
 - Tonijn in zonnebloemolie: 1.705 g netto, 1.260 g uitgelekt volgens bronfoto.
 
-Tonijn in water: bronfoto bewaard; wacht op bevestiging van netto- en uitlekgewicht voor de bulkvariant.
+Tonijn in water: gebruiker bevestigt 1.705 g netto en 1.260 g uitlekgewicht. Ingebouwde image_gen-edit met de blauwe bronfoto voor merk/etiket en het gele bulkblik voor vorm en maat; behoud blauw ontwerp en tekst in water, maak een groot gesloten blik en vermeld de bevestigde gewichten. Geen ingrediënten of barcode toegevoegd. Bestand: images/tonijn-water-1705g.png.

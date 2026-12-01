@@ -1,4 +1,4 @@
-// Alleen voor de catalogus. Gegevens overgenomen uit originele foto’s en gebruikersopgaven.
+// Alleen voor de catalogus. Gegevens uit originele foto’s en gebruikersopgaven.
 window.KPI_PRODUCTS = [
   {
     "mayContain": "",
@@ -119,5 +119,28 @@ window.KPI_PRODUCTS = [
       "source-labels/tonijn-olie-original.jpg"
     ],
     "drainedWeight": "1.260 g"
+  },
+  {
+    "id": 7,
+    "brand": "Elisha Gourmet",
+    "name": "Tonijnstukken in Water",
+    "variant": "1.705 g",
+    "category": "Visconserven",
+    "allergens": [
+      "Vis"
+    ],
+    "mayContain": "",
+    "kosher": "",
+    "ean": "",
+    "productInfo": {},
+    "image": "images/tonijn-water-1705g.png",
+    "imageEdited": true,
+    "imageVariantIllustration": true,
+    "sourcePhotos": [
+      "source-labels/tonijn-water-original.jpg",
+      "source-labels/tonijn-olie-original.jpg"
+    ],
+    "drainedWeight": "1.260 g",
+    "weightSource": "Gebruiker bevestigt op 1 december 2026 hetzelfde netto- en uitlekgewicht als tonijn in olie."
   }
 ];
