@@ -12,3 +12,6 @@ Promptset: isoleer de echte gesloten verpakking, rechtop en volledig zichtbaar o
 - Tonijn in zonnebloemolie: 1.705 g netto, 1.260 g uitgelekt volgens bronfoto.
 
 Tonijn in water: gebruiker bevestigt 1.705 g netto en 1.260 g uitlekgewicht. Ingebouwde image_gen-edit met de blauwe bronfoto voor merk/etiket en het gele bulkblik voor vorm en maat; behoud blauw ontwerp en tekst in water, maak een groot gesloten blik en vermeld de bevestigde gewichten. Geen ingrediënten of barcode toegevoegd. Bestand: images/tonijn-water-1705g.png.
+
+## Emmers zonder hengsels
+Op expliciet verzoek van de gebruiker zijn met de ingebouwde image_gen-tool alleen de zichtbare draaghengsels van beide mayonaise-emmers en de thina-emmer verwijderd. Prompt: behoud het gesloten deksel, de vorm en het complete bestaande etiket; verwijder uitsluitend het draaghengsel, witte achtergrond en zacht studiolicht. Nieuwe bestanden: images/mayonaise-10l-zonder-hengsel.png, images/mayonaise-5l-zonder-hengsel.png, images/thina-18l-zonder-hengsel.png. Eerdere versies en bronfoto’s blijven bewaard. Alle zeven bulkfoto’s gebruiken een productuitsnede voor consistente vulling van het fotovak, met behoud van verhoudingen; de twee tonijnblikken gebruiken dezelfde verhouding.

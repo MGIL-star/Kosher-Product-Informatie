@@ -15,13 +15,20 @@ window.KPI_PRODUCTS = [
     "variant": "18 L",
     "category": "Tahin en sesampasta",
     "ingredients": "100% sesam.",
-    "image": "images/thina-18l.png",
+    "image": "images/thina-18l-zonder-hengsel.png",
     "sourcePhotos": [
       "source-labels/thina-original.png"
     ],
     "sourceCapacity": {
       "userConfirmed": "18 L",
       "labelNetWeight": "17 kg"
+    },
+    "imageFrame": {
+      "x": 0.1547049441786284,
+      "y": 0.07017543859649122,
+      "width": 0.6874003189792663,
+      "height": 0.8676236044657097,
+      "aspectRatio": 0.7922794117647058
     }
   },
   {
@@ -43,7 +50,14 @@ window.KPI_PRODUCTS = [
     "image": "images/mosterd-5kg.png",
     "sourcePhotos": [
       "source-labels/mosterd-original.png"
-    ]
+    ],
+    "imageFrame": {
+      "x": 0.0440771349862259,
+      "y": 0.09619377162629758,
+      "width": 0.9054178145087236,
+      "height": 0.813840830449827,
+      "aspectRatio": 0.8384353741496599
+    }
   },
   {
     "mayContain": "",
@@ -61,7 +75,14 @@ window.KPI_PRODUCTS = [
     "image": "images/zonnebloemolie-5l.png",
     "sourcePhotos": [
       "source-labels/olie-original.png"
-    ]
+    ],
+    "imageFrame": {
+      "x": 0.21178637200736647,
+      "y": 0.04143646408839779,
+      "width": 0.5552486187845304,
+      "height": 0.9178176795580111,
+      "aspectRatio": 0.45372460496614
+    }
   },
   {
     "mayContain": "",
@@ -75,11 +96,18 @@ window.KPI_PRODUCTS = [
     "name": "Mayonaise",
     "variant": "10 L",
     "category": "Sauzen",
-    "image": "images/mayonaise-10l.png",
+    "image": "images/mayonaise-10l-zonder-hengsel.png",
     "sourcePhotos": [
       "source-labels/mayonaise-original.png"
     ],
-    "capacitySource": "Gebruiker bevestigt 10 L op 1 december 2026."
+    "capacitySource": "Gebruiker bevestigt 10 L op 1 december 2026.",
+    "imageFrame": {
+      "x": 0.14035087719298245,
+      "y": 0.14433811802232854,
+      "width": 0.7161084529505582,
+      "height": 0.7894736842105263,
+      "aspectRatio": 0.907070707070707
+    }
   },
   {
     "mayContain": "",
@@ -93,12 +121,19 @@ window.KPI_PRODUCTS = [
     "name": "Mayonaise",
     "variant": "5 L",
     "category": "Sauzen",
-    "image": "images/mayonaise-5l.png",
+    "image": "images/mayonaise-5l-zonder-hengsel.png",
     "sourcePhotos": [
       "source-labels/mayonaise-original.png"
     ],
     "capacitySource": "Gebruiker levert ook 5 L-variant aan op 1 december 2026.",
-    "imageVariantIllustration": true
+    "imageVariantIllustration": true,
+    "imageFrame": {
+      "x": 0.16985645933014354,
+      "y": 0.14433811802232854,
+      "width": 0.6594896331738437,
+      "height": 0.7607655502392344,
+      "aspectRatio": 0.8668763102725366
+    }
   },
   {
     "mayContain": "",

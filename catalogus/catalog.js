@@ -65,7 +65,7 @@
   for (const source of sources) if (source.folder === 'meter-15') source.data = source.data.split('?')[0] + '?v=20261125-liel-hotdogbroodjes';
   for (const source of sources) if (['meter-13','meter-15'].includes(source.folder)) source.data = source.data.split('?')[0] + '?v=20261125-doritos-plaatsing';
   // Catalogus-only groep: altijd als laatste, ook wanneer later producten worden toegevoegd.
-  sources.push({n:23,title:'Bulkproducten · Grootverpakkingen',folder:'catalogus/bulk',data:'catalogus/bulk/products.js?v=20261201-tonijn-gelijk',alwaysInMenu:true,catalogOnly:true});
+  sources.push({n:23,title:'Bulkproducten · Grootverpakkingen',folder:'catalogus/bulk',data:'catalogus/bulk/products.js?v=20261201-bulk-strak',alwaysInMenu:true,catalogOnly:true});
   let products=[], active='all', activeMeter='all', failures=[];
   const translatedSearch = new Map();
   let cart={};
