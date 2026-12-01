@@ -118,7 +118,14 @@ window.KPI_PRODUCTS = [
     "sourcePhotos": [
       "source-labels/tonijn-olie-original.jpg"
     ],
-    "drainedWeight": "1.260 g"
+    "drainedWeight": "1.260 g",
+    "imageFrame": {
+      "x": 0.03827751196172249,
+      "y": 0.1291866028708134,
+      "width": 0.9234449760765551,
+      "height": 0.7288676236044657,
+      "aspectRatio": 1.27
+    }
   },
   {
     "id": 7,
@@ -141,6 +148,13 @@ window.KPI_PRODUCTS = [
       "source-labels/tonijn-olie-original.jpg"
     ],
     "drainedWeight": "1.260 g",
-    "weightSource": "Gebruiker bevestigt op 1 december 2026 hetzelfde netto- en uitlekgewicht als tonijn in olie."
+    "weightSource": "Gebruiker bevestigt op 1 december 2026 hetzelfde netto- en uitlekgewicht als tonijn in olie.",
+    "imageFrame": {
+      "x": 0.16536458333333334,
+      "y": 0.09765625,
+      "width": 0.6673177083333334,
+      "height": 0.8251953125,
+      "aspectRatio": 1.27
+    }
   }
 ];
