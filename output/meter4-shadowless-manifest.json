@@ -1,0 +1,290 @@
+[
+  {
+    "id": 1,
+    "name": "Kikkererwten",
+    "source": "assets/images/front/product-4-1.png",
+    "target": "assets/images/front/product-4-1.png",
+    "aspectRatio": null,
+    "status": "bestaande schone foto behouden"
+  },
+  {
+    "id": 2,
+    "name": "Erwten & Wortelen",
+    "source": "assets/images/front/product-4-2.png",
+    "target": "assets/images/front/product-4-2.png",
+    "aspectRatio": null,
+    "status": "bestaande schone foto behouden"
+  },
+  {
+    "id": 26,
+    "name": "Tuinbonen Geweekt en Gekookt in Pekel",
+    "source": "assets/images/front/product-4-26.png",
+    "target": "assets/images/front/product-4-26.png",
+    "aspectRatio": null,
+    "status": "bestaande schone foto behouden"
+  },
+  {
+    "id": 4,
+    "name": "Aubergines in Pekel",
+    "source": "assets/images/meter-4/kvuzat-yavne-eggplants-in-brine.jpg",
+    "target": "assets/images/meter-4/shadowless-20261203/product-4.png",
+    "aspectRatio": null,
+    "status": "bewerkt",
+    "imageFrame": {
+      "width": 0.6818181818181818,
+      "aspectRatio": 0.7160804020100503,
+      "y": 0.022328548644338118,
+      "x": 0.15869218500797447,
+      "height": 0.9521531100478469
+    },
+    "image": "../assets/images/meter-4/shadowless-20261203/product-4.png"
+  },
+  {
+    "id": 5,
+    "name": "Hete Pepers in Pekel",
+    "source": "assets/images/meter-4/shmurei-yavne-hot-peppers-clean.png",
+    "target": "assets/images/meter-4/shmurei-yavne-hot-peppers-clean.png",
+    "aspectRatio": null,
+    "status": "bestaande schone foto behouden"
+  },
+  {
+    "id": 6,
+    "name": "Zeer Geconcentreerde Tomatenpuree",
+    "source": "assets/images/meter-4/kvuzat-yavne-tomato-paste.webp",
+    "target": "assets/images/meter-4/shadowless-20261203/product-6-right.png",
+    "aspectRatio": null,
+    "status": "bewerkt",
+    "imageFrame": {
+      "width": 0.6180223285486444,
+      "aspectRatio": 0.6190095846645367,
+      "y": 0.0007974481658692185,
+      "x": 0.19138755980861244,
+      "height": 0.9984051036682615
+    },
+    "image": "../assets/images/meter-4/shadowless-20261203/product-6-right.png"
+  },
+  {
+    "id": 7,
+    "name": "Zoete Maïskorrels",
+    "source": "assets/images/front/product-4-7-frontal.png",
+    "target": "assets/images/meter-4/shadowless-20261203/product-7.png",
+    "aspectRatio": 0.7231298366294067,
+    "status": "bewerkt",
+    "imageFrame": {
+      "width": 0.861244019138756,
+      "aspectRatio": 0.7231298366294067,
+      "y": 0.050239234449760764,
+      "x": 0.06937799043062201,
+      "height": 0.9114832535885168
+    },
+    "image": "../assets/images/meter-4/shadowless-20261203/product-7.png"
+  },
+  {
+    "id": 8,
+    "name": "Hele Palmharten",
+    "source": "assets/images/meter-4/liebers-hearts-of-palm-043427201353.jpg",
+    "target": "assets/images/meter-4/shadowless-20261203/product-8.png",
+    "aspectRatio": null,
+    "status": "bewerkt",
+    "imageFrame": {
+      "width": 0.45614035087719296,
+      "aspectRatio": 0.6059322033898306,
+      "y": 0.11483253588516747,
+      "x": 0.2711323763955343,
+      "height": 0.7527910685805422
+    },
+    "image": "../assets/images/meter-4/shadowless-20261203/product-8.png"
+  },
+  {
+    "id": 9,
+    "name": "Geroosterde Aubergine",
+    "source": "assets/images/meter-4/bnei-darom-roasted-eggplant-530g.jpg",
+    "target": "assets/images/meter-4/bnei-darom-roasted-eggplant-530g.jpg",
+    "aspectRatio": null,
+    "status": "bestaande schone foto behouden"
+  },
+  {
+    "id": 10,
+    "name": "Ontpitte Zwarte Olijven",
+    "source": "assets/images/front/product-4-10.png",
+    "target": "assets/images/front/product-4-10.png",
+    "aspectRatio": null,
+    "status": "bestaande schone foto behouden"
+  },
+  {
+    "id": 11,
+    "name": "Gebarsten Olijven met Olijfolie",
+    "source": "assets/images/front/product-4-11-frontal.png",
+    "target": "assets/images/front/product-4-11-frontal.png",
+    "aspectRatio": null,
+    "status": "bestaande schone foto behouden"
+  },
+  {
+    "id": 12,
+    "name": "Gemengde Olijven",
+    "source": "assets/images/front/product-4-12.png",
+    "target": "assets/images/front/product-4-12.png",
+    "aspectRatio": null,
+    "status": "bestaande schone foto behouden"
+  },
+  {
+    "id": 13,
+    "name": "Gebarsten Suri Olijven",
+    "source": "assets/images/front/product-4-13-frontal.png",
+    "target": "assets/images/front/product-4-13-frontal.png",
+    "aspectRatio": null,
+    "status": "bestaande schone foto behouden"
+  },
+  {
+    "id": 14,
+    "name": "Ontpitte Groene Olijven",
+    "source": "assets/images/front/product-4-14.png",
+    "target": "assets/images/front/product-4-14.png",
+    "aspectRatio": null,
+    "status": "bestaande schone foto behouden"
+  },
+  {
+    "id": 15,
+    "name": "Gesneden Groene Olijven",
+    "source": "assets/images/front/product-4-15.png",
+    "target": "assets/images/front/product-4-15.png",
+    "aspectRatio": null,
+    "status": "bestaande schone foto behouden"
+  },
+  {
+    "id": 27,
+    "name": "Kalamata Olijven zonder Pit",
+    "source": "assets/images/front/product-4-27-frontal.png",
+    "target": "assets/images/front/product-4-27-frontal.png",
+    "aspectRatio": null,
+    "status": "bestaande schone foto behouden"
+  },
+  {
+    "id": 16,
+    "name": "Ontpitte Groene Olijven",
+    "source": "assets/images/front/product-4-16-frontal.png",
+    "target": "assets/images/front/product-4-16-frontal.png",
+    "aspectRatio": null,
+    "status": "bestaande schone foto behouden"
+  },
+  {
+    "id": 22,
+    "name": "Augurken in Pekel 7/9",
+    "source": "assets/images/meter-4/kvuzat-yavne-7-9-zonder-reflectie-20261203.png",
+    "target": "assets/images/meter-4/shadowless-20261203/product-22.png",
+    "aspectRatio": null,
+    "status": "bewerkt",
+    "imageFrame": {
+      "width": 0.5566188197767146,
+      "aspectRatio": 0.5619967793880838,
+      "y": 0.0007974481658692185,
+      "x": 0.22248803827751196,
+      "height": 0.9904306220095693
+    },
+    "image": "../assets/images/meter-4/shadowless-20261203/product-22.png"
+  },
+  {
+    "id": 17,
+    "name": "Augurken in Pekel 15/20",
+    "source": "assets/images/meter-4/kvuzat-yavne-15-20-clean.png",
+    "target": "assets/images/meter-4/kvuzat-yavne-15-20-clean.png",
+    "aspectRatio": null,
+    "status": "bestaande schone foto behouden"
+  },
+  {
+    "id": 18,
+    "name": "Augurken in Pekel 30/36",
+    "source": "assets/images/meter-4/bnei-darom-30-36-clean.png",
+    "target": "assets/images/meter-4/bnei-darom-30-36-clean.png",
+    "aspectRatio": null,
+    "status": "bestaande schone foto behouden"
+  },
+  {
+    "id": 25,
+    "name": "Augurken in Pekel 7/9",
+    "source": "assets/images/meter-4/like-grandmas-cucumbers-large-7-9-own-photo.png",
+    "target": "assets/images/meter-4/shadowless-20261203/product-25-left.png",
+    "aspectRatio": null,
+    "status": "bewerkt",
+    "imageFrame": {
+      "width": 0.5598086124401914,
+      "aspectRatio": 0.6212389380530974,
+      "y": 0.051834130781499205,
+      "x": 0.21929824561403508,
+      "height": 0.9011164274322169
+    },
+    "image": "../assets/images/meter-4/shadowless-20261203/product-25-left.png"
+  },
+  {
+    "id": 19,
+    "name": "Augurken in Pekel 10/12",
+    "source": "assets/images/meter-4/kvuzat-yavne-10-12-20261125.png",
+    "target": "assets/images/meter-4/shadowless-20261203/product-19.png",
+    "aspectRatio": 0.7231298366294067,
+    "status": "bewerkt",
+    "imageFrame": {
+      "width": 0.5558213716108453,
+      "aspectRatio": 0.7231298366294067,
+      "y": 0.05342902711323764,
+      "x": 0.22169059011164274,
+      "height": 0.9059011164274322
+    },
+    "image": "../assets/images/meter-4/shadowless-20261203/product-19.png"
+  },
+  {
+    "id": 20,
+    "name": "Augurken in Pekel 18/25",
+    "source": "assets/images/meter-4/kvuzat-yavne-18-25-20261125.png",
+    "target": "assets/images/meter-4/shadowless-20261203/product-20.png",
+    "aspectRatio": 0.7231298366294067,
+    "status": "bewerkt",
+    "imageFrame": {
+      "width": 0.5637958532695375,
+      "aspectRatio": 0.7231298366294067,
+      "y": 0.03269537480063796,
+      "x": 0.21610845295055822,
+      "height": 0.9441786283891547
+    },
+    "image": "../assets/images/meter-4/shadowless-20261203/product-20.png"
+  },
+  {
+    "id": 24,
+    "name": "Augurken Zoetzuur",
+    "source": "assets/images/meter-4/elisha-gherkins-sweet-sour.jpg",
+    "target": "assets/images/meter-4/shadowless-20261203/product-24.png",
+    "aspectRatio": null,
+    "status": "bewerkt",
+    "imageFrame": {
+      "width": 0.5749601275917066,
+      "aspectRatio": 0.6873212583412774,
+      "y": 0.10287081339712918,
+      "x": 0.2025518341307815,
+      "height": 0.8365231259968102
+    },
+    "image": "../assets/images/meter-4/shadowless-20261203/product-24.png"
+  },
+  {
+    "id": 23,
+    "name": "Augurken in Pekel 7/9",
+    "source": "assets/images/front/product-4-23-frontal.png",
+    "target": "assets/images/front/product-4-23-frontal.png",
+    "aspectRatio": null,
+    "status": "bestaande schone foto behouden"
+  },
+  {
+    "id": 21,
+    "name": "Augurken in Pekel 13/17",
+    "source": "assets/images/meter-4/kvuzat-yavne-13-17-20261125.png",
+    "target": "assets/images/meter-4/shadowless-20261203/product-21.png",
+    "aspectRatio": 0.7231298366294067,
+    "status": "bewerkt",
+    "imageFrame": {
+      "width": 0.5757575757575758,
+      "aspectRatio": 0.7231298366294067,
+      "y": 0.02631578947368421,
+      "x": 0.2113237639553429,
+      "height": 0.9521531100478469
+    },
+    "image": "../assets/images/meter-4/shadowless-20261203/product-21.png"
+  }
+]

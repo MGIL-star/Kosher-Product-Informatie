@@ -67,7 +67,7 @@
   // Catalogus-only groep: altijd als laatste, ook wanneer later producten worden toegevoegd.
   sources.push({n:23,title:'Bulkproducten · Grootverpakkingen',folder:'catalogus/bulk',data:'catalogus/bulk/products.js?v=20261201-bulk-strak',alwaysInMenu:true,catalogOnly:true});
   for (const source of sources) if (['meter-5','meter-13'].includes(source.folder)) source.data = source.data.split('?')[0] + '?v=20261203-nieuwe-producten';
-  for (const source of sources) if (source.folder === 'meter-4-tafelzuur') source.data = source.data.split('?')[0] + '?v=20261203-augurken-reflectie';
+  for (const source of sources) if (source.folder === 'meter-4-tafelzuur') source.data = source.data.split('?')[0] + '?v=20261203-meter4-shadowless';
   let products=[], active='all', activeMeter='all', failures=[];
   const translatedSearch = new Map();
   let cart={};
@@ -113,7 +113,7 @@
     $('#products').innerHTML=sources.map(source=>{
       const items=filtered.filter(p=>p.meter===source.folder);
       if(!items.length)return '';
-      return `<section class="meter-section" aria-label="${esc(source.title)}"><div class="product-grid">${items.map(card).join('')}</div></section>`;
+      return `<section class="meter-section" data-meter="${esc(source.folder)}" aria-label="${esc(source.title)}"><div class="product-grid">${items.map(card).join('')}</div></section>`;
     }).join('')||(activeMeter==='catalogus/bulk'&&!products.some(p=>p.meter===activeMeter)?'<p class="no-results">Deze productgroep wordt binnenkort aangevuld.</p>':'<p class="no-results">Geen producten gevonden. Probeer een andere zoekterm.</p>');
     window.CatalogTranslation?.refresh();
   }

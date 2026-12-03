@@ -1,0 +1,12 @@
+/* Alleen meter 4: rustige, schaduwloze productweergave. */
+.meter4-shadowless .product-card button,
+.meter4-shadowless .product-card button:hover,
+.meter4-shadowless .product-visual,
+.meter4-shadowless .product-dialog,
+.meter-section[data-meter="meter-4-tafelzuur"] .product-card,
+.meter-section[data-meter="meter-4-tafelzuur"] .product-card .product-open,
+.meter-section[data-meter="meter-4-tafelzuur"] .product-card .product-open:hover{box-shadow:none!important}
+.meter4-shadowless .product-visual,
+.meter-section[data-meter="meter-4-tafelzuur"] .photo{background:#fff!important}
+.meter4-shadowless .product-visual img,
+.meter-section[data-meter="meter-4-tafelzuur"] .photo img{filter:none!important;box-shadow:none!important;image-rendering:auto}

@@ -1045,3 +1045,115 @@ window.KPI_PRODUCTS.find(p => p.id === 18).nutrition.Vezels = '12 g';
  product.imageBounds = [0.222, 0.002, 0.778, 0.99];
  product.sourcePhotos = [...(product.sourcePhotos || []), "source-labels/20261203-augurken/7-9-original.jpg"];
 })();
+
+// Schaduwloze packshots, gecorrigeerde kijkhoek en behoud van het afgesproken Suri-formaat.
+(() => {
+ const updates = {
+  "4": {
+    "imageFrame": {
+      "width": 0.6818181818181818,
+      "aspectRatio": 0.7160804020100503,
+      "y": 0.022328548644338118,
+      "x": 0.15869218500797447,
+      "height": 0.9521531100478469
+    },
+    "image": "../assets/images/meter-4/shadowless-20261203/product-4.png"
+  },
+  "6": {
+    "imageFrame": {
+      "width": 0.6180223285486444,
+      "aspectRatio": 0.6190095846645367,
+      "y": 0.0007974481658692185,
+      "x": 0.19138755980861244,
+      "height": 0.9984051036682615
+    },
+    "image": "../assets/images/meter-4/shadowless-20261203/product-6-right.png"
+  },
+  "7": {
+    "imageFrame": {
+      "width": 0.861244019138756,
+      "aspectRatio": 0.7231298366294067,
+      "y": 0.050239234449760764,
+      "x": 0.06937799043062201,
+      "height": 0.9114832535885168
+    },
+    "image": "../assets/images/meter-4/shadowless-20261203/product-7.png"
+  },
+  "8": {
+    "imageFrame": {
+      "width": 0.45614035087719296,
+      "aspectRatio": 0.6059322033898306,
+      "y": 0.11483253588516747,
+      "x": 0.2711323763955343,
+      "height": 0.7527910685805422
+    },
+    "image": "../assets/images/meter-4/shadowless-20261203/product-8.png"
+  },
+  "19": {
+    "imageFrame": {
+      "width": 0.5558213716108453,
+      "aspectRatio": 0.7231298366294067,
+      "y": 0.05342902711323764,
+      "x": 0.22169059011164274,
+      "height": 0.9059011164274322
+    },
+    "image": "../assets/images/meter-4/shadowless-20261203/product-19.png"
+  },
+  "20": {
+    "imageFrame": {
+      "width": 0.5637958532695375,
+      "aspectRatio": 0.7231298366294067,
+      "y": 0.03269537480063796,
+      "x": 0.21610845295055822,
+      "height": 0.9441786283891547
+    },
+    "image": "../assets/images/meter-4/shadowless-20261203/product-20.png"
+  },
+  "21": {
+    "imageFrame": {
+      "width": 0.5757575757575758,
+      "aspectRatio": 0.7231298366294067,
+      "y": 0.02631578947368421,
+      "x": 0.2113237639553429,
+      "height": 0.9521531100478469
+    },
+    "image": "../assets/images/meter-4/shadowless-20261203/product-21.png"
+  },
+  "22": {
+    "imageFrame": {
+      "width": 0.5566188197767146,
+      "aspectRatio": 0.5619967793880838,
+      "y": 0.0007974481658692185,
+      "x": 0.22248803827751196,
+      "height": 0.9904306220095693
+    },
+    "image": "../assets/images/meter-4/shadowless-20261203/product-22.png"
+  },
+  "24": {
+    "imageFrame": {
+      "width": 0.5749601275917066,
+      "aspectRatio": 0.6873212583412774,
+      "y": 0.10287081339712918,
+      "x": 0.2025518341307815,
+      "height": 0.8365231259968102
+    },
+    "image": "../assets/images/meter-4/shadowless-20261203/product-24.png"
+  },
+  "25": {
+    "imageFrame": {
+      "width": 0.5598086124401914,
+      "aspectRatio": 0.6212389380530974,
+      "y": 0.051834130781499205,
+      "x": 0.21929824561403508,
+      "height": 0.9011164274322169
+    },
+    "image": "../assets/images/meter-4/shadowless-20261203/product-25-left.png"
+  }
+};
+ for (const product of window.KPI_PRODUCTS) {
+  const update = updates[product.id];
+  if (!update) continue;
+  delete product.imageBounds; delete product.imagePresentation; delete product.imageScale;
+  Object.assign(product, update, { imageEdited: true });
+ }
+})();
