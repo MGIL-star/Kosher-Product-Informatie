@@ -69,7 +69,7 @@
   for (const source of sources) if (['meter-5','meter-13'].includes(source.folder)) source.data = source.data.split('?')[0] + '?v=20261203-nieuwe-producten';
   for (const source of sources) if (source.folder === 'meter-4-tafelzuur') source.data = source.data.split('?')[0] + '?v=20261203-pepers-formaat';
   for (const source of sources) if (['meter-5','meter-6'].includes(source.folder)) source.data = source.data.split('?')[0] + '?v=20261203-packshots-5-6';
-  for (const source of sources) if (source.folder === 'meter-5') source.data = source.data.split('?')[0] + '?v=20261203-pesto-ansjovis';
+  for (const source of sources) if (source.folder === 'meter-5') source.data = source.data.split('?')[0] + '?v=20261203-riga-origineel';
   let products=[], active='all', activeMeter='all', failures=[];
   const translatedSearch = new Map();
   let cart={};

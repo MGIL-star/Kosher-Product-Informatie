@@ -3037,3 +3037,12 @@ window.KPI_PRODUCTS = window.KPI_PRODUCTS.filter(product => product.id !== 32);
   Object.assign(p,updates[p.id],{imageEdited:true});
  }
 })();
+
+// Origineel Riga Gold-deksel rechtop zonder treklipje, op gebruikersverzoek.
+(() => {
+ const p=window.KPI_PRODUCTS.find(p=>p.id===35);
+ p.image='images/riga-gold-original-upright-no-tab-20261203.png';
+ delete p.imageBounds; delete p.imagePresentation;
+ p.imageFrame={"width":0.9186602870813397,"aspectRatio":1,"x":0.03508771929824561,"height":0.930622009569378,"y":0.037480063795853266};
+ p.imageEdited=true;
+})();
