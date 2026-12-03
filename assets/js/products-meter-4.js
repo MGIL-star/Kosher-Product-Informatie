@@ -1027,3 +1027,11 @@ window.KPI_PRODUCTS.find(p => p.id === 18).nutrition.Vezels = '12 g';
 };
  for (const product of window.KPI_PRODUCTS) if (frames[product.id]) product.imageFrame = frames[product.id];
 })();
+
+// Zoete Maïskorrels volgen hetzelfde blikformaat als de Suri-olijven.
+(() => {
+ const product = window.KPI_PRODUCTS.find(product => product.id === 7);
+ product.image = "../assets/images/front/product-4-7-frontal.png";
+ product.imageEdited = true;
+ product.imageFrame = {"x":0.0685805422647528,"y":0.049441786283891544,"width":0.8628389154704945,"height":0.9138755980861244,"aspectRatio":0.7231298366294067};
+})();
