@@ -1157,3 +1157,11 @@ window.KPI_PRODUCTS.find(p => p.id === 18).nutrition.Vezels = '12 g';
   Object.assign(product, update, { imageEdited: true });
  }
 })();
+
+// Hete pepers volgen het voorbeeld van Aubergines in Pekel (3 december 2026).
+(() => {
+ const product = window.KPI_PRODUCTS.find(p => p.id === 5);
+ const reference = window.KPI_PRODUCTS.find(p => p.id === 4);
+ delete product.imageBounds; delete product.imagePresentation; delete product.imageScale;
+ product.imageFrame = {x:0.13536,y:0.06354,width:0.72836,height:0.88328,aspectRatio:reference.imageFrame.aspectRatio};
+})();
