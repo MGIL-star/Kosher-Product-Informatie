@@ -240,12 +240,13 @@ window.KPI_PHOTO_LAYOUT = {
   },
   "assets/images/meter-4/kvuzat-yavne-cracked-olives-original-web.png": {
     "image": "assets/images/front/product-4-11-frontal.png",
-    "imageBounds": [
-      0.189792663476874,
-      0.049441786283891544,
-      0.810207336523126,
-      0.9441786283891547
-    ]
+    "imageFrame": {
+      "x": 0.189792663476874,
+      "y": 0.049441786283891544,
+      "width": 0.620414673046252,
+      "height": 0.8947368421052632,
+      "aspectRatio": 0.7231298366294067
+    }
   },
   "assets/images/meter-4/kvuzat-yavne-mixed-olives.jpg": {
     "image": "assets/images/front/product-4-12.png",
