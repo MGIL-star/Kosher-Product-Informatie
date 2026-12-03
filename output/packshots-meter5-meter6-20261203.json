@@ -1,0 +1,95 @@
+{
+  "5": [
+    {
+      "id": 34,
+      "image": "images/34-straight.png",
+      "imageFrame": {
+        "height": 0.8612,
+        "width": 0.6878,
+        "aspectRatio": 0.5989897816999535,
+        "x": 0.1529,
+        "y": 0.0815
+      }
+    },
+    {
+      "id": 37,
+      "image": "images/eden-tonijn-olijfolie-sharp-20261203.png",
+      "imageFrame": {
+        "height": 0.8598066298342542,
+        "width": 0.6952117863720073,
+        "aspectRatio": 0.5989897816999535,
+        "x": 0.15101289134438306,
+        "y": 0.07941988950276244
+      }
+    },
+    {
+      "id": 35,
+      "image": "images/riga-gold-upright-20261203.png",
+      "imageFrame": {
+        "height": 0.9314194577352473,
+        "width": 0.919457735247209,
+        "aspectRatio": 1,
+        "x": 0.03588516746411483,
+        "y": 0.02711323763955343
+      }
+    },
+    {
+      "id": 44,
+      "image": "images/gefilte-fish-sharp-20261203.png",
+      "imageFrame": {
+        "height": 0.7360446570972887,
+        "width": 0.6092503987240829,
+        "aspectRatio": 0.8277356446370531,
+        "x": 0.19537480063795853,
+        "y": 0.1339712918660287
+      },
+      "imageScale": 0.85
+    }
+  ],
+  "6": [
+    {
+      "id": 27,
+      "image": "images/vanilla-sharp-20261203.png",
+      "imageFrame": {
+        "height": 0.9984051036682615,
+        "width": 0.5119617224880383,
+        "aspectRatio": 0.48625,
+        "x": 0.24322169059011164,
+        "y": 0.001594896331738437
+      }
+    },
+    {
+      "id": 26,
+      "image": "images/mocha-sharp-20261203.png",
+      "imageFrame": {
+        "height": 0.9944178628389154,
+        "width": 0.507177033492823,
+        "aspectRatio": 0.48625,
+        "x": 0.24561403508771928,
+        "y": 0.003189792663476874
+      }
+    },
+    {
+      "id": 23,
+      "image": "images/chocolit-sharp-20261203.png",
+      "imageFrame": {
+        "height": 0.9681020733652312,
+        "width": 0.6993620414673046,
+        "aspectRatio": 0.7224052718286655,
+        "x": 0.14992025518341306,
+        "y": 0.012759170653907496
+      }
+    },
+    {
+      "id": 22,
+      "image": "images/pesek-sharp-20261203.png",
+      "imageFrame": {
+        "height": 0.8365231259968102,
+        "width": 0.5677830940988836,
+        "aspectRatio": 0.678741658722593,
+        "x": 0.21610845295055822,
+        "y": 0.07974481658692185
+      }
+    }
+  ]
+}

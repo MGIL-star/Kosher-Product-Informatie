@@ -2931,3 +2931,58 @@ window.KPI_PRODUCTS = [
  p.imageFrame={"y":0.09170653907496013,"x":0.20175438596491227,"height":0.8157894736842105,"aspectRatio":0.7302052785923754,"width":0.5956937799043063};
  p.imageScale=0.75;
 })();
+
+// Verwijderd op gebruikersverzoek van 3 december 2026. ID 32 blijft gereserveerd.
+window.KPI_PRODUCTS = window.KPI_PRODUCTS.filter(product => product.id !== 32);
+
+// Packshots 3 december 2026: scherpte, passende verhoudingen en kleinere gefilte fish.
+(() => {
+ const updates={
+  "37": {
+    "imageFrame": {
+      "height": 0.8598066298342542,
+      "width": 0.6952117863720073,
+      "aspectRatio": 0.5989897816999535,
+      "x": 0.15101289134438306,
+      "y": 0.07941988950276244
+    },
+    "image": "images/eden-tonijn-olijfolie-sharp-20261203.png"
+  },
+  "35": {
+    "imageFrame": {
+      "height": 0.9314194577352473,
+      "width": 0.919457735247209,
+      "aspectRatio": 1.0,
+      "x": 0.03588516746411483,
+      "y": 0.02711323763955343
+    },
+    "image": "images/riga-gold-upright-20261203.png"
+  },
+  "34": {
+    "imageFrame": {
+      "height": 0.8612,
+      "width": 0.6878,
+      "aspectRatio": 0.5989897816999535,
+      "x": 0.1529,
+      "y": 0.0815
+    },
+    "image": "images/34-straight.png"
+  },
+  "44": {
+    "image": "images/gefilte-fish-sharp-20261203.png",
+    "imageFrame": {
+      "height": 0.7360446570972887,
+      "width": 0.6092503987240829,
+      "aspectRatio": 0.8277356446370531,
+      "x": 0.19537480063795853,
+      "y": 0.1339712918660287
+    },
+    "imageScale": 0.85
+  }
+};
+ for(const p of window.KPI_PRODUCTS) {
+  if(!updates[p.id]) continue;
+  delete p.imageBounds; delete p.imagePresentation; delete p.imageScale;
+  Object.assign(p,updates[p.id],{imageEdited:true});
+ }
+})();

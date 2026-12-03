@@ -66,3 +66,5 @@
 - Gebruikersafspraak 30 november 2026: de groep Bulkproducten · Grootverpakkingen is uitsluitend voor de catalogus (grote emmers/zakken voor grootverbruik). Toon deze groep altijd als laatste in het menu, ook zolang ze leeg is. Alle producten in deze groep blijven onderaan de catalogus. Voeg deze groep niet toe aan de QR-overzichten.
 
 - Gebruikersafspraak 3 december 2026: plaats Elisha Linzenchips met Zeezout (75 g) en Linzen Twist met Zeezout (75 g) direct naast de Hadar-pretzels op meter 13. Plaats Osem Zoete Chilisaus (345 g) bij de Osem-sauzen op meter 5. Zelfde volgorde, packshots en bestaande opmaak in catalogus en QR-overzichten; productnamen zonder scheidingsstreepjes.
+
+- Verwijderd op gebruikersverzoek van 3 december 2026: Kineret Agro Knoflookblokjes / Crème d’ail frais gourmet 200 g, meter 5 ID 32. Niet meer tonen in catalogus of QR-overzicht; hergebruik ID 32 niet.

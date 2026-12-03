@@ -2826,3 +2826,54 @@ window.KPI_PRODUCTS = [
   product.nutrition = ordered;
  }
 }());
+
+// Packshots 3 december 2026: scherpte, passende verhoudingen en kleinere gefilte fish.
+(() => {
+ const updates={
+  "22": {
+    "imageFrame": {
+      "height": 0.8365231259968102,
+      "width": 0.5677830940988836,
+      "aspectRatio": 0.678741658722593,
+      "x": 0.21610845295055822,
+      "y": 0.07974481658692185
+    },
+    "image": "images/pesek-sharp-20261203.png"
+  },
+  "27": {
+    "imageFrame": {
+      "height": 0.9984051036682615,
+      "width": 0.5119617224880383,
+      "aspectRatio": 0.48625,
+      "x": 0.24322169059011164,
+      "y": 0.001594896331738437
+    },
+    "image": "images/vanilla-sharp-20261203.png"
+  },
+  "23": {
+    "imageFrame": {
+      "height": 0.9681020733652312,
+      "width": 0.6993620414673046,
+      "aspectRatio": 0.7224052718286655,
+      "x": 0.14992025518341306,
+      "y": 0.012759170653907496
+    },
+    "image": "images/chocolit-sharp-20261203.png"
+  },
+  "26": {
+    "imageFrame": {
+      "height": 0.9944178628389154,
+      "width": 0.507177033492823,
+      "aspectRatio": 0.48625,
+      "x": 0.24561403508771928,
+      "y": 0.003189792663476874
+    },
+    "image": "images/mocha-sharp-20261203.png"
+  }
+};
+ for(const p of window.KPI_PRODUCTS) {
+  if(!updates[p.id]) continue;
+  delete p.imageBounds; delete p.imagePresentation; delete p.imageScale;
+  Object.assign(p,updates[p.id],{imageEdited:true});
+ }
+})();
