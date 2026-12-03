@@ -2986,3 +2986,54 @@ window.KPI_PRODUCTS = window.KPI_PRODUCTS.filter(product => product.id !== 32);
   Object.assign(p,updates[p.id],{imageEdited:true});
  }
 })();
+
+// Scherpe pesto- en ansjovispackshots, 3 december 2026.
+(() => {
+ const updates={
+  "23": {
+    "imageFrame": {
+      "height": 0.7344497607655502,
+      "y": 0.13078149920255183,
+      "x": 0.310207336523126,
+      "aspectRatio": 0.51,
+      "width": 0.38197767145135564
+    },
+    "image": "images/pesto-genovese-sharp-20261203.png"
+  },
+  "33": {
+    "imageFrame": {
+      "height": 0.9872408293460925,
+      "y": 0.004784688995215311,
+      "x": 0.2878787878787879,
+      "aspectRatio": 0.46122778675282716,
+      "width": 0.45534290271132377
+    },
+    "image": "images/ansjovis-sharp-20261203.png"
+  },
+  "22": {
+    "imageFrame": {
+      "height": 0.733652312599681,
+      "y": 0.1339712918660287,
+      "x": 0.31100478468899523,
+      "aspectRatio": 0.51,
+      "width": 0.3787878787878788
+    },
+    "image": "images/pesto-rucola-sharp-20261203.png"
+  },
+  "24": {
+    "imageFrame": {
+      "height": 0.9019138755980861,
+      "y": 0.045454545454545456,
+      "x": 0.24800637958532695,
+      "aspectRatio": 0.5561450044208665,
+      "width": 0.5015948963317385
+    },
+    "image": "images/pesto-genovese-550g-sharp-20261203.png"
+  }
+};
+ for(const p of window.KPI_PRODUCTS) {
+  if(!updates[p.id]) continue;
+  delete p.imageBounds; delete p.imagePresentation; delete p.imageScale;
+  Object.assign(p,updates[p.id],{imageEdited:true});
+ }
+})();
