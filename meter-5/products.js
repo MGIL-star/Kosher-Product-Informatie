@@ -2843,6 +2843,7 @@ window.KPI_PRODUCTS = [
     "mayContain": "Kan ei en mosterd bevatten.",
     "kosher": "Rabbanut Sderot",
     "image": "images/osem-grill-20261125.png",
+    "imageFrame": {"x":0.3093922652,"y":0.0124309392,"width":0.3812154696,"height":0.9647790055,"aspectRatio":0.29634931997},
     "imageEdited": true,
     "ingredientsComplete": true,
     "nutritionUnit": "per 100 g",
@@ -2889,6 +2890,7 @@ window.KPI_PRODUCTS = [
     "kosher": "Harabbanut Harashit LeYisrael",
     "productInfo": {},
     "image": "images/osem-zoete-chilisaus-345g-20261203.png",
+    "imageFrame": {"x":0.2230443975,"y":0.0084185207,"width":0.5539112051,"height":0.9476849068,"aspectRatio":0.29634931997},
     "imageEdited": true,
     "nutritionUnit": "per 100 g",
     "nutrition": {
@@ -2918,4 +2920,14 @@ window.KPI_PRODUCTS = [
   const products = window.KPI_PRODUCTS;
   const index = products.findIndex(product => product.id === 57);
   products.splice(index + 1, 0, ...added);
+})();
+
+// Mosterdpot kleiner en scherper, zonder wijziging van productgegevens of QR-adres.
+(() => {
+ const p=window.KPI_PRODUCTS.find(p=>p.id===16);
+ p.image='images/elisha-mosterd-200g-sharp-20261203.png';
+ p.imageEdited=true;
+ delete p.imageBounds; delete p.imagePresentation;
+ p.imageFrame={"y":0.09170653907496013,"x":0.20175438596491227,"height":0.8157894736842105,"aspectRatio":0.7302052785923754,"width":0.5956937799043063};
+ p.imageScale=0.75;
 })();
