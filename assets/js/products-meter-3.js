@@ -926,3 +926,34 @@ window.KPI_PRODUCTS.find(p => p.id === 14).nutrition['Suiker (theelepels)'] = '2
   product.nutrition = ordered;
  }
 }());
+
+// Scherpe oliefoto's, met behoud van echte verpakking en bestaande productgegevens.
+(() => {
+ const updates = {
+  "12": {
+    "imageFrame": {
+      "aspectRatio": 0.2910958904109589,
+      "y": 0.03668261562998405,
+      "x": 0.3628389154704944,
+      "height": 0.9314194577352473,
+      "width": 0.2711323763955343
+    },
+    "image": "../assets/images/meter-3/elisha-sunflower-oil-1l-sharp-20261203.png"
+  },
+  "11": {
+    "imageFrame": {
+      "aspectRatio": 0.2963917525773196,
+      "y": 0.03987240829346093,
+      "x": 0.3548644338118022,
+      "height": 0.9282296650717703,
+      "width": 0.2751196172248804
+    },
+    "image": "../assets/images/meter-3/elisha-canola-oil-1l-sharp-20261203.png"
+  }
+};
+ for(const p of window.KPI_PRODUCTS) {
+  if(!updates[p.id]) continue;
+  delete p.imageBounds; delete p.imagePresentation; delete p.imageScale;
+  Object.assign(p,updates[p.id],{imageEdited:true});
+ }
+})();
