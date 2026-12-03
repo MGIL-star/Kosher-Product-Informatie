@@ -1035,3 +1035,13 @@ window.KPI_PRODUCTS.find(p => p.id === 18).nutrition.Vezels = '12 g';
  product.imageEdited = true;
  product.imageFrame = {"x":0.0685805422647528,"y":0.049441786283891544,"width":0.8628389154704945,"height":0.9138755980861244,"aspectRatio":0.7231298366294067};
 })();
+
+// Nieuwe 7/9-packshot zonder reflectie, met behoud van bestaand product-ID.
+(() => {
+ const product = window.KPI_PRODUCTS.find(product => product.id === 22);
+ product.image = "../assets/images/meter-4/kvuzat-yavne-7-9-zonder-reflectie-20261203.png";
+ product.imageEdited = true;
+ delete product.imagePresentation; delete product.imageFrame;
+ product.imageBounds = [0.222, 0.002, 0.778, 0.99];
+ product.sourcePhotos = [...(product.sourcePhotos || []), "source-labels/20261203-augurken/7-9-original.jpg"];
+})();
