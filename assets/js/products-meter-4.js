@@ -999,3 +999,31 @@ window.KPI_PRODUCTS.find(p => p.id === 18).nutrition.Vezels = '12 g';
 ];
  for(const update of updates){const p=window.KPI_PRODUCTS.find(p=>p.id===update.id);p.previousImage=p.image;Object.assign(p,update);for(const key of ["imageFrame","imageBounds","imagePresentation","imageScale","nutritionSodiumConversion"])delete p[key];}
 }());
+
+// Gelijk fotoformaat als Gebarsten Suri Olijven, op gebruikersverzoek van 3 december 2026.
+(() => {
+ const frames = {
+  "19": {
+    "x": 0.16390423572744015,
+    "y": 0.07458563535911603,
+    "width": 0.6712707182320442,
+    "height": 0.8439226519337016,
+    "aspectRatio": 0.7231298366294067
+  },
+  "20": {
+    "x": 0.15285451197053407,
+    "y": 0.05386740331491713,
+    "width": 0.6906077348066298,
+    "height": 0.8763812154696132,
+    "aspectRatio": 0.7231298366294067
+  },
+  "21": {
+    "x": 0.13167587476979742,
+    "y": 0.03591160220994475,
+    "width": 0.7348066298342542,
+    "height": 0.9219613259668509,
+    "aspectRatio": 0.7231298366294067
+  }
+};
+ for (const product of window.KPI_PRODUCTS) if (frames[product.id]) product.imageFrame = frames[product.id];
+})();
