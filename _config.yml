@@ -1,0 +1,15 @@
+# Alleen de website publiceren; interne controles en bronbestanden horen niet online.
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - node_modules
+  - vendor/bundle
+  - vendor/cache
+  - vendor/gems
+  - vendor/ruby
+  - tmp
+  - output
+  - scripts
+  - tests
+  - AGENTS.md
+  - README.md

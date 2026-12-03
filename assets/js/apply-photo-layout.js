@@ -2,6 +2,7 @@
 (() => {
   const root = new URL('../../', document.currentScript.src);
   const entries = new Map(Object.entries(window.KPI_PHOTO_LAYOUT || {}).map(([path, edit]) => [new URL(path,root).href,edit]));
+  const compact = new Map(Object.entries(window.KPI_CURRENT_PHOTO_FILES || {}).map(([source, target]) => [new URL(source,root).href,new URL(target,root).href]));
   function apply(p) {
     if(!p.image)return;
     const edit=entries.get(new URL(p.image,document.baseURI).href);
@@ -15,6 +16,9 @@
       if(edit.imageFrame)p.imageFrame=edit.imageFrame;
       if(edit.imagePresentation)p.imagePresentation=edit.imagePresentation;
     }
+    const photoUrl = new URL(p.image,document.baseURI), fragment = photoUrl.hash;
+    photoUrl.hash = '';
+    if(compact.has(photoUrl.href)) p.image = compact.get(photoUrl.href) + fragment;
     (p.packagingVariants || []).forEach(apply);
   }
   (window.CATALOG_GROUPS?.flatMap(g=>g.products) || window.KPI_PRODUCTS || []).forEach(apply);

@@ -68,3 +68,5 @@
 - Gebruikersafspraak 3 december 2026: plaats Elisha Linzenchips met Zeezout (75 g) en Linzen Twist met Zeezout (75 g) direct naast de Hadar-pretzels op meter 13. Plaats Osem Zoete Chilisaus (345 g) bij de Osem-sauzen op meter 5. Zelfde volgorde, packshots en bestaande opmaak in catalogus en QR-overzichten; productnamen zonder scheidingsstreepjes.
 
 - Verwijderd op gebruikersverzoek van 3 december 2026: Kineret Agro Knoflookblokjes / Crème d’ail frais gourmet 200 g, meter 5 ID 32. Niet meer tonen in catalogus of QR-overzicht; hergebruik ID 32 niet.
+
+- Opruimafspraak 3 december 2026: bewaar alle huidige catalogus- en QR-foto’s, verpakkingsvarianten en bijbehorende productgegevens. De eerder aangeleverde bronfoto’s voor packshots en vervangen/ongebruikte foto’s mogen worden verwijderd. Verliesvrije bestandscompressie van huidige foto’s is toegestaan met controle dat de gedecodeerde pixels gelijk blijven. Product-ID’s en QR-adressen blijven behouden.
