@@ -66,6 +66,7 @@
   for (const source of sources) if (['meter-13','meter-15'].includes(source.folder)) source.data = source.data.split('?')[0] + '?v=20261125-doritos-plaatsing';
   // Catalogus-only groep: altijd als laatste, ook wanneer later producten worden toegevoegd.
   sources.push({n:23,title:'Bulkproducten · Grootverpakkingen',folder:'catalogus/bulk',data:'catalogus/bulk/products.js?v=20261201-bulk-strak',alwaysInMenu:true,catalogOnly:true});
+  for (const source of sources) if (['meter-5','meter-13'].includes(source.folder)) source.data = source.data.split('?')[0] + '?v=20261203-nieuwe-producten';
   let products=[], active='all', activeMeter='all', failures=[];
   const translatedSearch = new Map();
   let cart={};

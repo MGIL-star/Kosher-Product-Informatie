@@ -2871,3 +2871,51 @@ window.KPI_PRODUCTS = [
  const index=window.KPI_PRODUCTS.findIndex(p=>p.id===13);
  window.KPI_PRODUCTS.splice(index+1,0,...additions);
 }());
+
+// Nieuwe producten 3 december 2026; bestaande product-ID’s en volgorde blijven behouden.
+(() => {
+  const added = [
+  {
+    "id": 58,
+    "brand": "Osem",
+    "name": "Zoete Chilisaus",
+    "variant": "345 g",
+    "ean": "7290000061085",
+    "category": "Sauzen",
+    "ingredients": "",
+    "ingredientsReviewPending": true,
+    "allergens": [],
+    "mayContain": "Kan ei, soja, selderij en mosterd bevatten.",
+    "kosher": "Harabbanut Harashit LeYisrael",
+    "productInfo": {},
+    "image": "images/osem-zoete-chilisaus-345g-20261203.png",
+    "imageEdited": true,
+    "nutritionUnit": "per 100 g",
+    "nutrition": {
+      "Energie": "724 kJ / 173 kcal",
+      "Vetten": "0 g",
+      "Koolhydraten": "43 g",
+      "Waarvan suikers": "36 g",
+      "Eiwitten": "0,3 g",
+      "Natrium": "1050 mg",
+      "Zout": "2,63 g"
+    },
+    "nutritionSource": "Fysiek etiket per 100 g. kJ berekend uit kcal × 4,184; zout uit natrium × 2,5. Portie 36 g intern behouden.",
+    "nutritionOriginal": {
+      "portionGrams": 36,
+      "energyKcal": 62,
+      "sodiumMg": 378
+    },
+    "nutritionChecked": "2026-12-03",
+    "sourcePhotos": [
+      "source-labels/20261203-nieuwe-producten/7.png",
+      "source-labels/20261203-nieuwe-producten/8.png",
+      "source-labels/20261203-nieuwe-producten/9.png",
+      "source-labels/20261203-nieuwe-producten/10.png"
+    ]
+  }
+];
+  const products = window.KPI_PRODUCTS;
+  const index = products.findIndex(product => product.id === 57);
+  products.splice(index + 1, 0, ...added);
+})();

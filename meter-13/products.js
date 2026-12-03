@@ -2930,3 +2930,78 @@ for (const product of window.KPI_PRODUCTS) {
  const index=window.KPI_PRODUCTS.findIndex(p=>p.id===58);
  window.KPI_PRODUCTS.splice(index,0,product);
 }());
+
+// Nieuwe producten 3 december 2026; bestaande product-ID’s en volgorde blijven behouden.
+(() => {
+  const added = [
+  {
+    "category": "Zoute snacks",
+    "variant": "75 g",
+    "allergens": [],
+    "mayContain": "",
+    "kosher": "Machsike Hadass Antwerpen",
+    "productInfo": {},
+    "imageEdited": true,
+    "nutritionUnit": "per 100 g",
+    "ingredientsChecked": "2026-12-03",
+    "nutritionChecked": "2026-12-03",
+    "id": 123,
+    "brand": "Elisha",
+    "name": "Linzenchips met Zeezout",
+    "ean": "5425000535966",
+    "ingredients": "Linzenmeel (43%), aardappelzetmeel, zonnebloemolie, aardappelmeel, zeezout, kurkuma.",
+    "image": "images/elisha-linzenchips-zeezout-75g-20261203.png",
+    "sourcePhotos": [
+      "source-labels/20261203-nieuwe-producten/1.png",
+      "source-labels/20261203-nieuwe-producten/2.png",
+      "source-labels/20261203-nieuwe-producten/3.png"
+    ],
+    "nutrition": {
+      "Energie": "1961 kJ / 467 kcal",
+      "Vetten": "19,2 g",
+      "Waarvan verzadigde vetzuren": "1,6 g",
+      "Koolhydraten": "59,2 g",
+      "Waarvan suikers": "0,8 g",
+      "Vezels": "3,6 g",
+      "Eiwitten": "12,6 g",
+      "Zout": "1,7 g"
+    }
+  },
+  {
+    "category": "Zoute snacks",
+    "variant": "75 g",
+    "allergens": [],
+    "mayContain": "",
+    "kosher": "Machsike Hadass Antwerpen",
+    "productInfo": {},
+    "imageEdited": true,
+    "nutritionUnit": "per 100 g",
+    "ingredientsChecked": "2026-12-03",
+    "nutritionChecked": "2026-12-03",
+    "id": 124,
+    "brand": "Elisha",
+    "name": "Linzen Twist met Zeezout",
+    "ean": "5425000535980",
+    "ingredients": "Linzenmeel (43%), aardappelmeel, zonnebloemolie, aardappelzetmeel, gemodificeerd aardappelzetmeel, zeezout.",
+    "image": "images/elisha-linzentwist-zeezout-75g-20261203.png",
+    "sourcePhotos": [
+      "source-labels/20261203-nieuwe-producten/4.png",
+      "source-labels/20261203-nieuwe-producten/5.png",
+      "source-labels/20261203-nieuwe-producten/6.png"
+    ],
+    "nutrition": {
+      "Energie": "1900 kJ / 453 kcal",
+      "Vetten": "17 g",
+      "Waarvan verzadigde vetzuren": "1,86 g",
+      "Koolhydraten": "65,2 g",
+      "Waarvan suikers": "0,9 g",
+      "Vezels": "5,2 g",
+      "Eiwitten": "12,3 g",
+      "Zout": "1,4 g"
+    }
+  }
+];
+  const products = window.KPI_PRODUCTS;
+  const index = products.findIndex(product => product.id === 42);
+  products.splice(index + 1, 0, ...added);
+})();
