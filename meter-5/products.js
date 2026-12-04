@@ -3046,3 +3046,45 @@ window.KPI_PRODUCTS = window.KPI_PRODUCTS.filter(product => product.id !== 32);
  p.imageFrame={"width":0.9186602870813397,"aspectRatio":1,"x":0.03508771929824561,"height":0.930622009569378,"y":0.037480063795853266};
  p.imageEdited=true;
 })();
+
+(() => {
+  const products = window.KPI_PRODUCTS;
+  const index = products.findIndex(product => product.id === 53);
+  products.splice(index + 0, 0, {
+  "id": 59,
+  "brand": "Har Bracha",
+  "name": "Tahini",
+  "variant": "500 g",
+  "category": "Tahini",
+  "ean": "7290011723408",
+  "ingredients": "100% gemalen sesamzaad.",
+  "allergens": [
+    "Sesam"
+  ],
+  "image": "images/har-bracha-tahini-500g.png",
+  "imageEdited": true,
+  "nutritionUnit": "per 100 g",
+  "nutrition": {
+    "Energie": "2869 kJ / 685,71 kcal",
+    "Vetten": "62,86 g",
+    "Waarvan verzadigde vetzuren": "9,29 g",
+    "Transvetten": "0 g",
+    "Cholesterol": "0 mg",
+    "Natrium": "214,29 mg",
+    "Zout": "0,54 g",
+    "Koolhydraten": "14,29 g",
+    "Vezels": "7,14 g",
+    "Waarvan suikers": "0 g",
+    "Eiwitten": "21,43 g",
+    "Calcium": "128,57 mg",
+    "IJzer": "7,14 mg",
+    "Kalium": "460,71 mg"
+  },
+  "nutritionOriginal": {
+    "portionGrams": 28,
+    "energyKcal": 192,
+    "sodiumMg": 60
+  },
+  "nutritionChecked": "2026-12-04"
+});
+})();

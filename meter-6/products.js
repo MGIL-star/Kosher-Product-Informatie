@@ -2877,3 +2877,45 @@ window.KPI_PRODUCTS = [
   Object.assign(p,updates[p.id],{imageEdited:true});
  }
 })();
+
+(() => {
+  const products = window.KPI_PRODUCTS;
+  const index = products.findIndex(product => product.id === 1);
+  products.splice(index + 1, 0, {
+  "id": 55,
+  "brand": "Yehuda",
+  "name": "Matsemeel Medium",
+  "variant": "500 g",
+  "category": "Matzes & toast",
+  "ean": "7290000598352",
+  "ingredients": "Tarwebloem (gluten), water.",
+  "allergens": [
+    "Tarwe"
+  ],
+  "kosherLines": [
+    "Beth Zedek van de orthodox-joodse gemeenschap",
+    "Opperrabbinaat Jeruzalem",
+    "OU (Orthodox Union)"
+  ],
+  "image": "images/yehuda-matsemeel-medium-500g.png",
+  "imageEdited": true,
+  "nutritionUnit": "per 100 g",
+  "nutrition": {
+    "Energie": "1528 kJ / 365 kcal",
+    "Vetten": "1 g",
+    "Waarvan verzadigde vetzuren": "0,2 g",
+    "Koolhydraten": "80 g",
+    "Waarvan suikers": "< 0,5 g",
+    "Vezels": "3,7 g",
+    "Eiwitten": "11 g",
+    "Natrium": "10 mg",
+    "Zout": "0,03 g"
+  },
+  "nutritionOriginal": {
+    "portionGrams": 33.3,
+    "sodiumMgPer100g": 10,
+    "saltGPer100g": 0.02
+  },
+  "nutritionChecked": "2026-12-04"
+});
+})();
