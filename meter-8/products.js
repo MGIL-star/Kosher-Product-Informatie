@@ -738,6 +738,38 @@ window.KPI_PRODUCTS = [
     "kosherForPassover": true
   },
   {
+    "id": 68,
+    "brand": "Aunt Berta",
+    "name": "Mandarijn-Sinaasappelmarmelade",
+    "variant": "340 g",
+    "category": "Spreads & Pasta’s",
+    "ean": "7290018859537",
+    "ingredients": "Citrusvruchten (50%) (mandarijn (25%), sinaasappel (25%)), suiker, pectine (geleermiddel), citroenzuur (zuurteregelaar).",
+    "allergens": [],
+    "kosher": "OU",
+    "warning": "Kan deeltjes van pitten bevatten.",
+    "nutritionUnit": "per 100 g",
+    "nutrition": {
+      "Energie": "1080 kJ / 258 kcal",
+      "Vetten": "0 g",
+      "Waarvan verzadigde vetzuren": "0 g",
+      "Koolhydraten": "63 g",
+      "Waarvan suikers": "61 g",
+      "Vezels": "2 g",
+      "Eiwitten": "0,6 g",
+      "Zout": "0 g"
+    },
+    "image": "images/aunt-berta-mandarijn-sinaasappel-340g.png",
+    "imageEdited": true,
+    "imageFrame": {
+      "x": 0.209,
+      "y": 0.052,
+      "width": 0.58,
+      "height": 0.902,
+      "aspectRatio": 0.6145295752282651
+    }
+  },
+  {
     "id": 52,
     "name": "Appel & Kaneel",
     "nutrition": {
