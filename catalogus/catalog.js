@@ -159,7 +159,34 @@
   $('#cart-open').onclick=openCart;$('#cart-bottom').onclick=openCart;$('#search').oninput=render;$('#sort').onchange=render;
   for(const d of document.querySelectorAll('dialog'))d.addEventListener('click',e=>{if(e.target===d){const r=d.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)d.close();}});
   updateCount();
-  async function load(){for(const source of sources){try{await new Promise((resolve,reject)=>{window.KPI_PRODUCTS=undefined;const script=document.createElement('script');script.src=new URL(source.data+'?catalog='+Date.now(),root);script.onload=resolve;script.onerror=reject;document.head.append(script);});const list=window.KPI_PRODUCTS;if(!Array.isArray(list))throw Error('Invalid data');for(const original of list){if(original.temporarilyHidden)continue;if(original.detailsPending && source.folder!=='koeling-schap-2')continue;products.push({...original,key:`${source.folder}:${original.id}`,meter:source.folder,meterTitle:source.title,group:classify(original,source.n,source.folder),image:original.image?new URL(original.image,new URL(source.folder+'/',root)).href:''});}}catch{failures.push(source.folder);}}
+  async function load(){
+    for(const source of sources){
+      try{
+        window.KPI_PRODUCTS=undefined;
+        await sharedScript(new URL(source.data+'?catalog='+Date.now(),root).href);
+        if(!Array.isArray(window.KPI_PRODUCTS))throw Error('Invalid data');
+        const base=new URL(source.folder+'/',root);
+        const meterProducts=window.KPI_PRODUCTS
+          .filter(p=>!p.temporarilyHidden&&(!p.detailsPending||source.folder==='koeling-schap-2'))
+          .map(p=>({...p,key:`${source.folder}:${p.id}`,meter:source.folder,meterTitle:source.title,
+            group:classify(p,source.n,source.folder),image:p.image?new URL(p.image,base).href:'',
+            packagingVariants:p.packagingVariants?.map(pack=>({...pack,image:pack.image?new URL(pack.image,base).href:''}))}));
+        products.push(...meterProducts);
+        if(source.n===3){
+          // De onderste plank volgt dezelfde volgorde als het QR-overzicht.
+          for(const id of [17,16]){
+            const product=meterProducts.find(p=>p.id===id);
+            (product?.packagingVariants||[]).forEach((pack,index)=>{
+              if(!pack.image)return;
+              const {packagingVariants,imageFrame,imageBounds,imagePresentation,imageScale,...details}=product;
+              products.push({...details,key:`${product.key}:pack:${index}`,name:`${product.name} Sixpack`,
+                variant:`${pack.quantity} × ${pack.unitContent}${product.alcoholLabel?' · Alcohol: '+product.alcoholLabel:''}`,
+                image:pack.image,ean:pack.barcode||product.ean});
+            });
+          }
+        }
+      }catch{failures.push(source.folder);}
+    }
     if(failures.length){$('#load-error').hidden=false;$('#load-error').textContent='Een deel van het assortiment kon niet worden geladen. Vernieuw de pagina om het opnieuw te proberen.';}
     window.CATALOG_GROUPS=sources.map(source=>({title:source.title,products:products.filter(p=>p.meter===source.folder)}));
     await sharedScript(new URL('assets/js/apply-photo-layout.js?v=20261203-current-photos',root).href);
