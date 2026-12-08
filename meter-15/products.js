@@ -554,6 +554,48 @@ window.KPI_PRODUCTS = [
     }
   },
   {
+    "id": 21,
+    "brand": "Strauss",
+    "name": "Krembo Schuimgebak met Mokkasmaak",
+    "category": "Koek en schuimgebak",
+    "variant": "8 × 25 g (200 g)",
+    "ean": "7290006681560",
+    "image": "images/strauss-krembo-mokka-200g.png",
+    "imageEdited": true,
+    "ingredients": "Cemacao (30%), suiker, biscuit (17%) (bevat gluten uit tarwe en soja), water, glucosestroop, dextrose, gedroogd eiwit, gebrande suikerstroop, aroma’s, stabilisator (E406).",
+    "allergens": [
+      "Tarwe (gluten)",
+      "Ei",
+      "Soja"
+    ],
+    "mayContain": "Kan sesam, pinda’s, amandelen, hazelnoten, pecannoten en walnoten bevatten.",
+    "kosherLines": [
+      "Badatz Edah HaChareidis Jeruzalem"
+    ],
+    "productInfo": {
+      "Beschrijving": "Opgeklopt schuim met mokkasmaak op een biscuit, met cemacao-coating."
+    },
+    "nutritionUnit": "per 100 g",
+    "nutrition": {
+      "Energie": "1753 kJ / 419 kcal",
+      "Vetten": "16,7 g",
+      "Waarvan verzadigde vetzuren": "13,9 g",
+      "Transvetten": "< 0,5 g",
+      "Cholesterol": "0 mg",
+      "Natrium": "67 mg",
+      "Zout": "0,17 g",
+      "Koolhydraten": "64 g",
+      "Waarvan suikers": "54 g",
+      "Eiwitten": "3,2 g"
+    },
+    "nutritionOriginal": {
+      "portionGrams": 25,
+      "energyKcal": 105,
+      "sodiumMg": 17
+    },
+    "nutritionSource": "Fysiek etiket per 100 g. kJ berekend uit kcal en zout uit natrium × 2,5."
+  },
+  {
     "id": 16,
     "brand": "Rio",
     "name": "Krembo Schuimgebak met Vanillesmaak",
@@ -618,6 +660,49 @@ window.KPI_PRODUCTS = [
         "ean"
       ]
     }
+  },
+  {
+    "id": 22,
+    "brand": "Strauss",
+    "name": "Krembo Schuimgebak met Vanillesmaak",
+    "category": "Koek en schuimgebak",
+    "variant": "8 × 25 g (200 g)",
+    "ean": "7290006681553",
+    "image": "images/strauss-krembo-vanille-200g.png",
+    "imageEdited": true,
+    "ingredients": "Cemacao (30%), suiker, biscuit (17%) (bevat gluten uit tarwe en soja), water, glucosestroop, dextrose, gedroogd eiwit, aroma’s, stabilisator (E406).",
+    "allergens": [
+      "Tarwe (gluten)",
+      "Ei",
+      "Soja"
+    ],
+    "mayContain": "Kan sesam, pinda’s, amandelen, hazelnoten, pecannoten en walnoten bevatten.",
+    "kosherLines": [
+      "Badatz Edah HaChareidis Jeruzalem",
+      "Rabbinaat Akko"
+    ],
+    "productInfo": {
+      "Beschrijving": "Opgeklopt schuim met vanillesmaak op een biscuit, met cemacao-coating."
+    },
+    "nutritionUnit": "per 100 g",
+    "nutrition": {
+      "Energie": "1753 kJ / 419 kcal",
+      "Vetten": "16,7 g",
+      "Waarvan verzadigde vetzuren": "13,9 g",
+      "Transvetten": "< 0,5 g",
+      "Cholesterol": "0 mg",
+      "Natrium": "67 mg",
+      "Zout": "0,17 g",
+      "Koolhydraten": "64 g",
+      "Waarvan suikers": "54 g",
+      "Eiwitten": "3,2 g"
+    },
+    "nutritionOriginal": {
+      "portionGrams": 25,
+      "energyKcal": 105,
+      "sodiumMg": 17
+    },
+    "nutritionSource": "Fysiek etiket per 100 g. kJ berekend uit kcal en zout uit natrium × 2,5."
   },
   {
     "id": 17,
@@ -833,7 +918,7 @@ window.KPI_PRODUCTS = [
 
 // Gebruikersvolgorde: boven naar beneden, binnen iedere plank links naar rechts.
 (function () {
-  const order = [1, 3, 14, 5, 4, 7, 6, 8, 15, 16, 17, 18, 19, 9, 10];
+  const order = [1, 3, 14, 5, 4, 7, 6, 8, 15, 21, 16, 22, 17, 18, 19, 9, 10];
   const rank = new Map(order.map((id, index) => [id, index]));
   window.KPI_PRODUCTS.sort((a, b) => (rank.get(a.id) ?? order.length) - (rank.get(b.id) ?? order.length));
 }());

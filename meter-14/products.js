@@ -232,6 +232,108 @@ window.KPI_PRODUCTS = [
     ]
   },
   {
+    "id": 29,
+    "brand": "Osem",
+    "name": "Bissli met Pittige Churrossmaak",
+    "variant": "60 g",
+    "category": "Bissli",
+    "ean": "7290122781847",
+    "ingredients": "Tarwemeel (bevat gluten) (80%), zonnebloemolie, suiker, rijstmeel, zout, kaneel, aroma’s, zetmeel, gistextract.",
+    "allergens": [
+      "Tarwe (gluten)"
+    ],
+    "mayContain": "Kan soja, selderij, mosterd, noten en amandelen bevatten.",
+    "warning": "Kleine kinderen dienen deze snack zittend en onder toezicht van een volwassene te eten.",
+    "image": "images/osem-bissli-pittige-churros-60g.png",
+    "imageBounds": [0.15, 0.051, 0.847, 0.92],
+    "imageEdited": true,
+    "nutritionUnit": "per 100 g",
+    "nutrition": {
+      "Energie": "2171 kJ / 519 kcal",
+      "Vetten": "25 g",
+      "Waarvan verzadigde vetzuren": "2,2",
+      "Transvetten": "< 0,5 g",
+      "Cholesterol": "0 mg",
+      "Natrium": "217 mg",
+      "Zout": "0,54 g",
+      "Koolhydraten": "65,3 g",
+      "Waarvan suikers": "4,6 g",
+      "Eiwitten": "8,2 g"
+    },
+    "nutritionOriginal": {
+      "portionGrams": 60
+    },
+    "nutritionSource": "Fysiek etiket per 100 g. kJ berekend uit kcal en zout uit natrium × 2,5."
+  },
+  {
+    "id": 30,
+    "brand": "Osem",
+    "name": "Bissli met Polenta en Parmezaansmaak",
+    "variant": "60 g",
+    "category": "Bissli",
+    "ean": "7290122781823",
+    "ingredients": "Tarwemeel (bevat gluten) (81%), zonnebloemolie, rijstmeel, zout, dextrose, smaakversterkers (mononatriumglutamaat, E635), aroma’s, gistextract, specerijen (knoflook, zwarte peper), gehydrolyseerd maïseiwit.",
+    "allergens": [
+      "Tarwe (gluten)"
+    ],
+    "mayContain": "Kan soja bevatten.",
+    "warning": "Kleine kinderen dienen deze snack zittend en onder toezicht van een volwassene te eten.",
+    "image": "images/osem-bissli-polenta-parmezaan-60g.png",
+    "imageBounds": [0.175, 0.13472222222222222, 0.8234375, 0.8652777777777778],
+    "imageEdited": true,
+    "nutritionUnit": "per 100 g",
+    "nutrition": {
+      "Energie": "2151 kJ / 514 kcal",
+      "Vetten": "25 g",
+      "Waarvan verzadigde vetzuren": "2,1",
+      "Transvetten": "< 0,5 g",
+      "Cholesterol": "0 mg",
+      "Natrium": "450 mg",
+      "Zout": "1,13 g",
+      "Koolhydraten": "63,5 g",
+      "Waarvan suikers": "2 g",
+      "Eiwitten": "8,7 g"
+    },
+    "nutritionOriginal": {
+      "portionGrams": 60
+    },
+    "nutritionSource": "Fysiek etiket per 100 g. kJ berekend uit kcal en zout uit natrium × 2,5."
+  },
+  {
+    "id": 31,
+    "brand": "Osem",
+    "name": "Bissli met Augurksmaak",
+    "variant": "60 g",
+    "category": "Bissli",
+    "ean": "7290122781809",
+    "ingredients": "Tarwemeel (bevat gluten) (81%), zonnebloemolie, rijstmeel, zout, suiker, smaakversterkers (mononatriumglutamaat, E635), zuurteregelaars (E262(ii), E330), gedroogde gisten, specerijen (ui en knoflook), aroma’s, koolzaadolie, gistextract.",
+    "allergens": [
+      "Tarwe (gluten)"
+    ],
+    "mayContain": "Kan soja bevatten.",
+    "warning": "Kleine kinderen dienen deze snack zittend en onder toezicht van een volwassene te eten.",
+    "image": "images/osem-bissli-augurk-60g.png",
+    "imageBounds": [0.175, 0.13472222222222222, 0.8234375, 0.8652777777777778],
+    "imageEdited": true,
+    "nutritionUnit": "per 100 g",
+    "nutrition": {
+      "Energie": "2142 kJ / 512 kcal",
+      "Vetten": "25 g",
+      "Waarvan verzadigde vetzuren": "2,5",
+      "Transvetten": "< 0,5 g",
+      "Cholesterol": "0 mg",
+      "Natrium": "390 mg",
+      "Zout": "0,98 g",
+      "Koolhydraten": "63,5 g",
+      "Waarvan suikers": "1,9 g",
+      "Eiwitten": "8,3 g"
+    },
+    "nutritionOriginal": {
+      "portionGrams": 60
+    },
+    "nutritionSource": "Fysiek etiket per 100 g. kJ berekend uit kcal en zout uit natrium × 2,5."
+  },
+  {
     "id": 18,
     "brand": "Osem",
     "name": "Apropo Tubes Pittig Zuur",

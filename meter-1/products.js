@@ -154,6 +154,83 @@ window.KPI_PRODUCTS = [
     "nutritionSource": "Fysiek etiket 2 november 2026: meter-1/source-labels/20261102-nutrition/codex-clipboard-83438691-72f8-45ae-a997-499e16b235fc.jpg"
   },
   {
+    "variant": "1,5 L",
+    "category": "Frisdrank",
+    "imageEdited": true,
+    "id": 20,
+    "brand": "Tempo",
+    "name": "Sodawater",
+    "ean": "7290000136240",
+    "ingredients": "Water, koolstofdioxide.",
+    "allergens": [],
+    "kosher": "Badatz Edah Hachareidis Jeruzalem",
+    "image": "images/tempo-soda-15l.png",
+    "imageBounds": [0.304, 0.026, 0.691, 0.956],
+    "barcodeSource": "Barcode voor losse fles op fysiek etiket. Retourbarcode 7290000136660."
+  },
+  {
+    "variant": "1,5 L",
+    "category": "Frisdrank",
+    "imageEdited": true,
+    "id": 21,
+    "brand": "Jump",
+    "name": "Vruchtendrank met Banaan, Appel en Aardbei",
+    "ean": "7290000136561",
+    "ingredients": "Water, bananenpuree (7%), appelsap uit concentraat (6,5%), aardbeienpuree (4,5%), suiker, zuurteregelaars (citroenzuur, trinatriumcitraat), wortelconcentraat, stabilisatoren (E445, arabische gom, carboxymethylcellulose, gellangom), aroma’s, conserveermiddelen (kaliumsorbaat, sulfiet (E224)), zoetstoffen (acesulfaam K, sucralose).",
+    "allergens": [
+      "Sulfiet"
+    ],
+    "kosherLines": [
+      "Badatz Edah Hachareidis Jeruzalem",
+      "Rabbinaat Netanya",
+    "OU"
+    ],
+    "image": "images/jump-banaan-appel-aardbei-15l.png",
+    "imageBounds": [0.31, 0.04, 0.685, 0.961],
+    "nutritionUnit": "per 100 ml",
+    "nutrition": {
+      "Energie": "84 kJ / 20 kcal",
+      "Vetten": "0 g",
+      "Koolhydraten": "4,8 g",
+      "Waarvan suikers": "4,8 g",
+      "Eiwitten": "0 g",
+      "Natrium": "17 mg",
+      "Zout": "0,04 g"
+    },
+    "nutritionSource": "Fysiek etiket per 100 ml. kJ berekend uit kcal; zout uit natrium × 2,5."
+  },
+  {
+    "variant": "1,5 L",
+    "category": "Frisdrank",
+    "imageEdited": true,
+    "id": 22,
+    "brand": "Jump",
+    "name": "Vruchtendrank met Mango, Appel en Passievrucht",
+    "ean": "7290000136516",
+    "ingredients": "Water, mangopuree (14%), suiker, appelsap uit concentraat (5%), passievruchtensap uit concentraat (1%), zuurteregelaars (citroenzuur, trinatriumcitraat), stabilisatoren (guargom, pectine), verdikkingsmiddel (gemodificeerd zetmeel (E1422)), natuurlijke aroma’s, conserveermiddelen (kaliumsorbaat, sulfiet (E224)), zoetstoffen (acesulfaam K, sucralose).",
+    "allergens": [
+      "Sulfiet"
+    ],
+    "kosherLines": [
+      "Badatz Edah Hachareidis Jeruzalem",
+      "Rabbinaat Netanya",
+    "OU"
+    ],
+    "image": "images/jump-mango-appel-passievrucht-15l.png",
+    "imageBounds": [0.318, 0.061, 0.674, 0.943],
+    "nutritionUnit": "per 100 ml",
+    "nutrition": {
+      "Energie": "84 kJ / 20 kcal",
+      "Vetten": "0 g",
+      "Koolhydraten": "4,8 g",
+      "Waarvan suikers": "4,5 g",
+      "Eiwitten": "0 g",
+      "Natrium": "17 mg",
+      "Zout": "0,04 g"
+    },
+    "nutritionSource": "Fysiek etiket per 100 ml. kJ berekend uit kcal; zout uit natrium × 2,5."
+  },
+  {
     "id": 8,
     "brand": "Elisha",
     "name": "Helder Appelsap",
