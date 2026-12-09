@@ -879,12 +879,7 @@ window.KPI_PRODUCTS = [
     "kosher": "Regionaal Rabbinaat Arava Tichona",
     "image": "images/kerem-silan-350g.png",
     "imageEdited": true,
-    "imageBounds": [
-      0.33,
-      0.165,
-      0.67,
-      0.835
-    ],
+    "imageBounds": [0.332812, 0.165278, 0.667188, 0.831944],
     "nutritionUnit": "per 100 g",
     "nutrition": {
       "Energie": "1130 kJ / 270 kcal",
@@ -3059,7 +3054,7 @@ window.KPI_PRODUCTS = [
     "id": 70,
     "brand": "Keter Harimon",
     "name": "Granaatappelsiroop",
-    "variant": "750 ml (1 kg)",
+    "variant": "750 ml",
     "category": "Siropen",
     "ean": "7290011482527",
     "ingredients": "Water, granaatappelconcentraat, witte suiker, zuurteregelaar (citroenzuur, E330).",

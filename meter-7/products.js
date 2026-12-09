@@ -704,12 +704,7 @@ window.KPI_PRODUCTS = [
     "nutritionChecked": "2026-12-09",
     "nutritionSource": "Fysiek etiket per 100 g, foto van 9 december 2026.",
     "imageEdited": true,
-    "imageBounds": [
-      0.282,
-      0.2,
-      0.717,
-      0.799
-    ]
+    "imageBounds": [0.2125, 0.13472222222222222, 0.7875, 0.8652777777777778]
   },
   {
     "brand": "Osem",
