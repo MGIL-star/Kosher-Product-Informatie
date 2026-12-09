@@ -868,6 +868,35 @@ window.KPI_PRODUCTS = [
     "barcodeChecked": "2026-10-09"
   },
   {
+    "id": 69,
+    "brand": "Kerem",
+    "name": "Silan 100% Dadels",
+    "variant": "350 g",
+    "category": "Dadelproducten",
+    "ean": "7290016381443",
+    "ingredients": "100% Medjoul dadels.",
+    "allergens": [],
+    "kosher": "Regionaal Rabbinaat Arava Tichona",
+    "image": "images/kerem-silan-350g.png",
+    "imageEdited": true,
+    "imageBounds": [
+      0.33,
+      0.165,
+      0.67,
+      0.835
+    ],
+    "nutritionUnit": "per 100 g",
+    "nutrition": {
+      "Energie": "1130 kJ / 270 kcal",
+      "Vetten": "0 g",
+      "Koolhydraten": "66 g",
+      "Waarvan suikers": "66 g",
+      "Eiwitten": "0 g",
+      "Natrium": "0 mg",
+      "Zout": "0 g"
+    }
+  },
+  {
     "id": 37,
     "name": "Chocoladepasta Origineel",
     "nutrition": {
@@ -3025,6 +3054,38 @@ window.KPI_PRODUCTS = [
     "ingredientsChecked": "2026-10-16",
     "ingredientsPartial": false,
     "warningSource": "Zelfde pittenwaarschuwing als de andere hele Medjoul-dadels, op verzoek van gebruiker."
+  },
+  {
+    "id": 70,
+    "brand": "Keter Harimon",
+    "name": "Granaatappelsiroop",
+    "variant": "750 ml (1 kg)",
+    "category": "Siropen",
+    "ean": "7290011482527",
+    "ingredients": "Water, granaatappelconcentraat, witte suiker, zuurteregelaar (citroenzuur, E330).",
+    "allergens": [],
+    "kosherLines": [
+      "Rabbinaat Petach Tikva",
+      "Badatz Beit Yosef"
+    ],
+    "image": "images/keter-harimon-granaatappelsiroop-750ml.png",
+    "imageEdited": true,
+    "imageBounds": [
+      0.382,
+      0.081,
+      0.619,
+      0.918
+    ],
+    "nutritionUnit": "per 100 ml",
+    "nutrition": {
+      "Energie": "1054 kJ / 252 kcal",
+      "Vetten": "0 g",
+      "Cholesterol": "0 mg",
+      "Koolhydraten": "61 g",
+      "Eiwitten": "2 g",
+      "Natrium": "300 mg",
+      "Zout": "0,75 g"
+    }
   },
   {
     "id": 34,

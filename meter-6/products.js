@@ -2452,6 +2452,48 @@ window.KPI_PRODUCTS = [
     ]
   },
   {
+    "id": 56,
+    "brand": "Elite",
+    "name": "Turkse Koffie",
+    "variant": "100 g",
+    "ean": "7290000176062",
+    "ingredients": "Gebrande en gemalen koffie.",
+    "allergens": [],
+    "mayContain": "",
+    "kosher": "Badatz Edah HaChareidis / Badatz Beit Yosef / Rabbinaat Lod (Parve)",
+    "category": "Koffie & Chocolit",
+    "image": "../meter-7/images/product-40-online.jpg",
+    "imageNeedsCheck": false,
+    "productInfo": {},
+    "sourcePhotos": [
+      "../meter-7/source-labels/0ecdfd6e-9c78-402d-83d1-cacd5d830a48.jpg",
+      "../meter-7/source-labels/8c0b1f45-399a-4a89-8377-4441f4381bbb.jpg",
+      "../meter-7/source-labels/f8d59279-4fbd-4efb-babe-6998a19c4864.jpg"
+    ],
+    "imageSource": "https://www.misradia.co.il/en/products/4454",
+    "imageSourceUrl": "https://www.misradia.co.il/cdn/shop/files/original-29813.jpg?v=1700737216",
+    "imageSourceChecked": "2026-09-27",
+    "imageFrame": {
+      "x": 0.2827586206896552,
+      "y": 0.08453608247422681,
+      "width": 0.43310344827586206,
+      "height": 0.8268041237113402,
+      "aspectRatio": 0.7830423940149626
+    },
+    "kosherChecked": "2026-09-27",
+    "kosherVerification": "label",
+    "kosherLines": [
+      "Badatz Edah HaChareidis",
+      "Badatz Beit Yosef",
+      "Rabbinaat Lod (Parve)"
+    ],
+    "nutrition": {
+      "Energie": "4 kJ / 1 kcal"
+    },
+    "nutritionUnit": "per 100 ml",
+    "nutritionSource": "Door gebruiker aangeleverd, 5 november 2026."
+  },
+  {
     "id": 28,
     "brand": "Elite",
     "name": "Turkse Koffie met Kardemom",

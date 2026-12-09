@@ -1,7 +1,7 @@
 (function () {
   'use strict';
 
-  const products = window.KPI_PRODUCTS || [];
+  const products = (window.KPI_PRODUCTS || []).filter(product => !product.movedTo);
   const nonFood = window.KPI_CATALOG_MODE === 'nonfood';
   const showReferences = window.KPI_SHOW_REFERENCES !== false;
   const grid = document.querySelector('#product-grid');

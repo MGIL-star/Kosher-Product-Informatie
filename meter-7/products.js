@@ -666,16 +666,16 @@ window.KPI_PRODUCTS = [
     "shortName": "Soepmix met Rundvleessmaak",
     "variant": "400 g",
     "ean": "077544528406",
-    "ingredients": "Zout, maïszetmeel, suikers, tarwebloem, palmolie, smaakversterker (E621), gedroogde uien, kleurstoffen (karamel, kurkuma-extract), vezels (cellulose, rode biet), gedroogde peterselie, aroma’s (bevatten selderij), komijn, antioxidant (rozemarijnextract).",
+    "ingredients": "Zout, zetmeel, suiker, tarwebloem, palmolie, smaakversterker (mononatriumglutamaat), gedroogde uien (3,5%), dextrose, kleurstof (karamel), vezels (cellulose, rode biet), gedroogde peterselie (0,1%), aroma’s (bevatten selderij), kurkuma-extract, komijn, antioxidant (rozemarijnextract).",
     "allergens": [
       "Tarwe (gluten)",
       "Selderij"
     ],
     "mayContain": "Kan sesam en soja bevatten.",
-    "kosher": "OU / Opperrabbinaat Sderot (Parve)",
+    "kosher": "Opperrabbinaat Sderot",
     "id": 10,
     "category": "Soep en bouillon",
-    "image": "images/product-10-full.png",
+    "image": "images/osem-rundvleessmaak-400g.png",
     "sourcePhotos": [
       "source-labels/eaea9a22-fbc0-4b34-b6a6-adbc2ddb90dd.jpg",
       "source-labels/f040d69b-0de4-41f8-809d-3d1d4c533407.jpg",
@@ -685,51 +685,31 @@ window.KPI_PRODUCTS = [
       "source-labels/87f1218a-f271-4f98-b119-22ec06535f37.jpg"
     ],
     "productInfo": {},
-    "imageSource": "https://www.osem-nestleusa.com/osem-soups-mixes/beef-soup-seasoning-mix-141-oz",
-    "imageSourceUrl": "https://www.osem-nestleusa.com/sites/default/files/2025-01/beef_front.png",
-    "imageSourceChecked": "2026-09-27",
-    "imageFrame": {
-      "x": 0.3,
-      "y": 0.1358974358974359,
-      "width": 0.402,
-      "height": 0.7282051282051282,
-      "aspectRatio": 0.7077464788732394
-    },
-    "kosherChecked": "2026-09-27",
+    "kosherChecked": "2026-12-09",
     "kosherVerification": "label",
     "kosherLines": [
-      "OU (Orthodox Union)",
-      "Opperrabbinaat Sderot (Parve)"
+      "Opperrabbinaat Sderot",
+      "OU"
     ],
     "nutrition": {
-      "Energie": "1195 kJ / 286 kcal",
-      "Vetten": "7,1 g",
-      "Waarvan verzadigde vetzuren": "0 g",
-      "Koolhydraten": "57,1 g",
-      "Waarvan suikers": "14,3 g",
-      "Eiwitten": "0 g",
-      "Zout": "27,5 g",
-      "Transvetten": "0 g",
-      "Toegevoegde suikers": "< 14,3 g",
-      "Natrium": "11000 mg"
+      "Energie": "1373 kJ / 326 kcal",
+      "Vetten": "10 g",
+      "Waarvan verzadigde vetzuren": "5 g",
+      "Koolhydraten": "53 g",
+      "Waarvan suikers": "20 g",
+      "Eiwitten": "6 g",
+      "Zout": "28 g"
     },
     "nutritionUnit": "per 100 g",
-    "nutritionChecked": "2026-11-05",
-    "nutritionSource": "https://www.osem-nestleusa.com/osem-soups-mixes/beef-soup-seasoning-mix-141-oz",
-    "nutritionLabelUrl": "https://www.osem-nestleusa.com/sites/default/files/2025-01/beef_back.png",
-    "nutritionOriginal": {
-      "unit": "per 7 g",
-      "kcal": 20,
-      "fat": 0.5,
-      "saturated": 0,
-      "trans": 0,
-      "carbohydrates": 4,
-      "sugars": 1,
-      "addedSugars": "<1",
-      "protein": 0,
-      "sodiumMg": 770
-    },
-    "nutritionVerification": "Officieel achteretiket en ingrediënten voor Beef Flavor 400 g; barcode 077544528406 bevestigd via productregistratie."
+    "nutritionChecked": "2026-12-09",
+    "nutritionSource": "Fysiek etiket per 100 g, foto van 9 december 2026.",
+    "imageEdited": true,
+    "imageBounds": [
+      0.282,
+      0.2,
+      0.717,
+      0.799
+    ]
   },
   {
     "brand": "Osem",
@@ -2650,6 +2630,8 @@ window.KPI_PRODUCTS = [
   },
   {
     "id": 40,
+    "temporarilyHidden": true,
+    "movedTo": "meter-6",
     "brand": "Elite",
     "name": "Turkse Koffie",
     "variant": "100 g",
@@ -2701,7 +2683,6 @@ window.KPI_PRODUCTS = [
   "4": "1,57 g",
   "7": "19,25 g",
   "9": "17,5 g",
-  "10": "27,5 g",
   "12": "7,4 g",
   "14": "0,95 g",
   "15": "0,95 g",
