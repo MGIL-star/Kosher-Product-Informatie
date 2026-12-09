@@ -2902,7 +2902,7 @@ for (const product of window.KPI_PRODUCTS) {
     "Badatz Edah HaChareidis",
     "OU"
   ],
-  "image": "https://www.kroger.com/product/images/large/front/0081587101767",
+  "image": "../assets/images/doritos-spicy-sour-185g.jpg",
   "sourcePhotos": [
     "../meter-15/source-photos/doritos-spicy-sour-front.jpg",
     "../meter-15/source-photos/doritos-spicy-sour-weight.jpg",
