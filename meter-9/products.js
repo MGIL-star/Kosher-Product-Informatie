@@ -445,9 +445,9 @@ window.KPI_PRODUCTS = [
     "allergens": ["Tarwe (gluten)", "Soja"],
     "mayContain": "Kan rogge, gerst, haver, ei en sesam bevatten.",
     "kosher": "OU (Orthodox Union)",
-    "image": "images/rimon-mini-chocolade-rogelach-400g.png",
+    "image": "images/rimon-mini-chocolade-rogelach-400g-volledig.png",
     "imageEdited": true,
-    "imageBounds": [0.0, 0.065, 1.0, 0.92],
+    "imageBounds": [0.10, 0.04, 0.89, 0.93],
     "nutritionUnit": "per 100 g",
     "nutrition": {
       "Energie": "1753,10 kJ / 419 kcal",
