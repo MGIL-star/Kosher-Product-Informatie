@@ -806,7 +806,7 @@ window.KPI_PRODUCTS = [
   },
   {
     "id": 31,
-    "name": "Reserve Chardonnay 2024",
+    "name": "Reserve Chardonnay",
     "brand": "Barkan",
     "category": "Witte wijn",
     "variant": "750 ml · 13,5%",
