@@ -868,9 +868,9 @@ window.KPI_PRODUCTS = [
     "allergens": ["Sesam"],
     "allergenNote": "Kan selderij en mosterd bevatten.",
     "kosher": "Badatz Beit Yosef",
-    "image": "./images/eden-hummus-naturel-500g.png",
+    "image": "./images/eden-hummus-naturel-500g-tradition-kijkhoek.png",
     "imageEdited": true,
-    "imageBounds": [0.17, 0.045, 0.83, 0.97],
+    "imageBounds": [0.031, 0.123, 0.963, 0.894],
     "imageScale": 0.94,
     "nutritionUnit": "per 100 g",
     "nutrition": {

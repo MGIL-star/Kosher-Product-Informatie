@@ -560,8 +560,12 @@ window.KPI_PRODUCTS = [
     "category": "Koek en schuimgebak",
     "variant": "8 × 25 g (200 g)",
     "ean": "7290006681560",
-    "image": "images/strauss-krembo-mokka-200g.png",
+    "image": "images/strauss-krembo-mokka-200g-aangeleverd.jpg",
     "imageEdited": true,
+    "imagePresentation": {
+      "corners": [[0.013, 0.393], [0.715, 0.214], [0.962, 0.464], [0.249, 0.663]],
+      "aspectRatio": 1.91
+    },
     "ingredients": "Cemacao (30%), suiker, biscuit (17%) (bevat gluten uit tarwe en soja), water, glucosestroop, dextrose, gedroogd eiwit, gebrande suikerstroop, aroma’s, stabilisator (E406).",
     "allergens": [
       "Tarwe (gluten)",
@@ -668,8 +672,12 @@ window.KPI_PRODUCTS = [
     "category": "Koek en schuimgebak",
     "variant": "8 × 25 g (200 g)",
     "ean": "7290006681553",
-    "image": "images/strauss-krembo-vanille-200g.png",
+    "image": "images/strauss-krembo-vanille-200g-aangeleverd.jpg",
     "imageEdited": true,
+    "imagePresentation": {
+      "corners": [[0.011, 0.473], [0.696, 0.123], [0.968, 0.306], [0.278, 0.625]],
+      "aspectRatio": 1.91
+    },
     "ingredients": "Cemacao (30%), suiker, biscuit (17%) (bevat gluten uit tarwe en soja), water, glucosestroop, dextrose, gedroogd eiwit, aroma’s, stabilisator (E406).",
     "allergens": [
       "Tarwe (gluten)",
