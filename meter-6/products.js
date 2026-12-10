@@ -1131,7 +1131,7 @@ window.KPI_PRODUCTS = [
     "kosher": "Machzikei Hadas Antwerpen (Parve)",
     "kosherSource": "https://elisha.be/en/Corn-Cake-Round-Salted",
     "category": "Rijst & maïswafels",
-    "image": "./images/elisha-17-refined.png",
+    "image": "./images/elisha-corn-cake-salted-packshot.png",
     "imageSource": "https://www.elisha.be/en/Corn-Cake-Round-Salted",
     "sourcePdfPhotos": [
       46,
@@ -1141,13 +1141,13 @@ window.KPI_PRODUCTS = [
     "originalName": "Corn Cake Salted",
     "imageOriginalUrl": "https://elisha.be/image/catalog/PICS 2019/corn cake salted (1).jpg",
     "imageBounds": [
-      0.04773561811505508,
-      0.0026001040041601664,
-      0.9583843329253366,
-      0.9901196047841914
+      0.05,
+      0.007,
+      0.95,
+      0.975
     ],
     "imageBeforeRefinement": "./images/elisha-17.jpg",
-    "imageEditNote": "Illustratieve AI bewerking van Elisha websitefoto: scherpte en helderheid verbeterd. Kleine tekst blijft uitsluitend illustratief.",
+    "imageEditNote": "Bewerking van de aangeleverde packshot. De randen zijn recht afgewerkt en de datum- en batchopdruk is verwijderd.",
     "kosherSourceNote": "Gebruikersbevestiging: deze vermelding toepassen op alle Elisha-wafels met dezelfde Antwerpse hechsher.",
     "nutrition": {
       "Energie": "1672 kJ / 394 kcal",
