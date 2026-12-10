@@ -13,3 +13,6 @@ exclude:
   - tests
   - AGENTS.md
   - README.md
+  - round-energy-20261105.py
+  - update-coffee-mayo-20261105.py
+  - energy-rounding-20261105.json
