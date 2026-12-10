@@ -1,0 +1,68 @@
+name: Publiceer catalogus en QR-pagina’s
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+concurrency:
+  group: github-pages
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Bouw de bestaande Jekyll-site
+        uses: actions/jekyll-build-pages@v1
+        with:
+          source: ./
+          destination: ./_site
+      - name: Controleer publicatiebestanden en meet omvang
+        shell: bash
+        run: |
+          cd _site
+          GIT_DIR="$GITHUB_WORKSPACE/.git" node "$GITHUB_WORKSPACE/scripts/verify-current-site.cjs"
+          git --git-dir="$GITHUB_WORKSPACE/.git" ls-files -z '*.html' |
+            while IFS= read -r -d '' page; do
+              case "$page" in
+                output/*) continue ;;
+              esac
+              test -s "$page" || { echo "Pagina ontbreekt: $page" >&2; exit 1; }
+            done
+          test -s CNAME
+          bytes=$(find . -type f -printf '%s\n' | awk '{total += $1} END {printf "%.0f", total}')
+          files=$(find . -type f -printf '.' | wc -c)
+          printf 'Website: %s bytes in %s bestanden.\n' "$bytes" "$files" | tee -a "$GITHUB_STEP_SUMMARY"
+          if (( bytes > 1000000000 )); then
+            echo 'De gebouwde website overschrijdt de GitHub Pages-limiet van 1 GB.' >&2
+            exit 1
+          fi
+      - name: Upload het Pages-artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: ./_site
+
+  deploy:
+    if: github.ref == 'refs/heads/main'
+    needs: build
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Publiceer naar GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
+        with:
+          timeout: 1800000
