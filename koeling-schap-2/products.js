@@ -2240,6 +2240,32 @@ window.KPI_PRODUCTS = [
     ]
   },
   {
+    "id": 95,
+    "name": "Manchego AOP 6 Maanden Gerijpt",
+    "brand": "La Cueva del Abuelo",
+    "category": "Kaas",
+    "variant": "150 g",
+    "ean": "8436025982762",
+    "ingredients": "Gepasteuriseerde schapenmelk, melkzuurculturen, calciumchloride, lysozym, Hannilase-stremmiddel en zout.",
+    "allergens": ["Melk"],
+    "notice": "Korst niet eetbaar.",
+    "kosher": "Rav Schlesinger Genève",
+    "image": "./images/manchego-la-cueva-6-maanden-150g.png",
+    "imageEdited": true,
+    "productInfo": {"Rijping": "Minimaal 6 maanden", "Herkomst": "Spanje"},
+    "nutritionUnit": "per 100 g",
+    "nutrition": {
+      "Energie": "1716 kJ / 415 kcal",
+      "Vetten": "36,5 g",
+      "Waarvan verzadigde vetzuren": "26,42 g",
+      "Koolhydraten": "< 1,00 g",
+      "Waarvan suikers": "< 0,50 g",
+      "Eiwitten": "21,50 g",
+      "Zout": "2,04 g"
+    },
+    "sourcePhotos": ["tmp/20261210-productfoto/manchego-6-1.png", "tmp/20261210-productfoto/manchego-6-2.png"]
+  },
+  {
     "id": 38,
     "name": "Emmentaler",
     "brand": "Vert Bosquet",
@@ -2363,31 +2389,28 @@ window.KPI_PRODUCTS = [
   {
     "id": 56,
     "name": "Grana Padano",
-    "brand": "Agriform",
+    "brand": "GranTerre",
     "category": "Kaas",
     "variant": "200 g",
     "ean": "8003518101469",
     "nutrition": { "Energie": "1654 kJ / 398 kcal", "Vetten": "29 g", "waarvan verzadigde vetzuren": "18 g", "Koolhydraten": "0 g", "waarvan suikers": "0 g", "Eiwitten": "33 g", "Zout": "1,5 g" },
     "nutritionUnit": "per 100 g",
-    "nutritionSource": "Fysiek etiket; bronfoto: source-labels/20261031-grana-padano/codex-clipboard-d87104f3-9f01-4b74-84cd-695c4625f673.jpg.",
-    "labelSources": ["source-labels/20261029-revisie/agriform-grana-padano-voedingswaarde.jpg"],
-    "ingredients": "MELK, zout, stremsel, conserveermiddel: lysozyme uit EI.",
+    "nutritionSource": "Fysiek etiket; tmp/20261210-productfoto/grana-padano-2.png",
+    "labelSources": ["tmp/20261210-productfoto/grana-padano-2.png"],
+    "ingredients": "Melk, zout, stremsel, conserveermiddel (lysozym uit ei).",
     "allergens": [
-      "MELK",
-      "EI"
+      "Melk",
+      "Ei"
     ],
     "allergensConfirmedAbsent": false,
     "kosher": "Rav Schlesinger Genève",
-    "image": "./images/grana-portie.webp?v=5d95eaff38f6",
+    "image": "./images/granterre-grana-padano-200g.png",
     "imageEdited": true,
     "detailsPending": false,
     "productInfo": {},
     "sources": [],
-    "sourcePhoto": "7b4f96c4-fc00-441f-91e9-83491470d254.jpg",
-    "kosherLines": [
-      "Rav Schlesinger",
-      "Genève"
-    ],
+    "sourcePhoto": "tmp/20261210-productfoto/grana-padano-1.png",
+    "kosherLines": ["Rav Schlesinger Genève"],
     "ingredientsComplete": true,
     "supplementalLabelSource": {
       "date": "2026-10-11",
@@ -2401,7 +2424,7 @@ window.KPI_PRODUCTS = [
   },
   {
     "nutrition": {
-      "Energie": "1665 kJ / 398 kcal",
+      "Energie": "1654 kJ / 398 kcal",
       "Vetten": "29 g",
       "waarvan verzadigde vetzuren": "18 g",
       "Koolhydraten": "0 g",
@@ -2410,29 +2433,30 @@ window.KPI_PRODUCTS = [
       "Zout": "1,5 g"
     },
     "nutritionUnit": "per 100 g",
-    "nutritionSource": "https://kohlenhydrate.de/produkt/granterre-grana-padano-gerieben; Exacte barcode; vergeleken met Greens Malta. De verzadigde-vetwaarde 0 bij Greens is niet overgenomen.",
+    "nutritionSource": "Fysiek etiket; tmp/20261210-productfoto/grana-geraspt-2.png",
     "id": 55,
     "name": "Geraspte Grana Padano",
-    "brand": "Agriform",
+    "brand": "GranTerre",
     "category": "Kaas",
     "variant": "100 g",
     "ean": "8003518100219",
-    "ingredients": "Melk, zout, stremsel, conserveermiddel (lysozym (uit ei)).",
+    "ingredients": "Melk, zout, stremsel, conserveermiddel (lysozym uit ei).",
     "allergens": [
-      "MELK",
-      "EI"
+      "Melk",
+      "Ei"
     ],
     "allergensConfirmedAbsent": false,
-    "kosher": "Rav Y. Schlesinger Genève",
-    "image": "./images/grana-geraspt.webp?v=c6d1a185b1e3",
+    "kosher": "Rav Schlesinger Genève",
+    "image": "./images/granterre-grana-padano-geraspt-100g.png",
     "imageEdited": true,
-    "detailsPending": true,
+    "detailsPending": false,
     "productInfo": {},
     "sources": [
       "https://www.greens.com.mt/productdetails?loc=MH&pid=8003518100219",
       "https://www.auchan.pt/pt/produtos-frescos/queijaria/queijo-ralado-e-para-culinaria/queijo-grana-padano-agriform-dop-ralado-100g/1106570.html"
     ],
-    "sourcePhoto": "7b4f96c4-fc00-441f-91e9-83491470d254.jpg"
+    "sourcePhoto": "tmp/20261210-productfoto/grana-geraspt-1.png",
+    "labelSources": ["tmp/20261210-productfoto/grana-geraspt-2.png", "tmp/20261210-productfoto/grana-geraspt-3.png", "tmp/20261210-productfoto/grana-geraspt-4.png"]
   },
   {
     "nutrition": {
@@ -2589,16 +2613,17 @@ window.KPI_PRODUCTS = [
   },
   {
     "nutrition": {
-      "Energie": "1460 kJ / 349 kcal",
+      "Energie": "1445 kJ / 349 kcal",
       "Vetten": "31 g",
       "waarvan verzadigde vetzuren": "22 g",
-      "Koolhydraten": "0,5 g",
-      "waarvan suikers": "0,5 g",
+      "Koolhydraten": "< 0,5 g",
+      "waarvan suikers": "< 0,5 g",
       "Eiwitten": "17 g",
-      "Zout": "1,5 g"
+      "Zout": "1,5 g",
+      "Calcium": "195 mg"
     },
     "nutritionUnit": "per 100 g",
-    "nutritionSource": "https://nutrifoodindex.com/product/camembert-grand-fermage; Publieke etiketdatabase; fabrikant Eurial-catalogus 2025 bevestigt barcode en 240 g.",
+    "nutritionSource": "Fysiek etiket; tmp/20261210-productfoto/grand-fermage-3.png. Verzadigde vetzuren behouden uit de eerdere productgegevens.",
     "id": 32,
     "name": "Camembert",
     "brand": "Grand Fermage",
@@ -2610,8 +2635,8 @@ window.KPI_PRODUCTS = [
       "MELK"
     ],
     "allergensConfirmedAbsent": false,
-    "kosher": "Nog te controleren",
-    "image": "./images/camembert-grand.webp?v=b9f06e29cd12",
+    "kosher": "Triangle K",
+    "image": "./images/grand-fermage-camembert-240g.png",
     "imageEdited": true,
     "detailsPending": true,
     "productInfo": {},
@@ -2619,7 +2644,33 @@ window.KPI_PRODUCTS = [
       "https://inter-agro.fr/produit/camembert-grand-fermage-240g",
       "https://www.grand-fermage.fr/en/camembert-240g/"
     ],
-    "sourcePhoto": "218_Camembert-Grand-Fermage-300x305.png"
+    "sourcePhoto": "tmp/20261210-productfoto/grand-fermage-1.png",
+    "labelSources": ["tmp/20261210-productfoto/grand-fermage-2.png", "tmp/20261210-productfoto/grand-fermage-3.png"]
+  },
+  {
+    "id": 94,
+    "name": "Camembert",
+    "brand": "Val de Saône",
+    "category": "Kaas",
+    "variant": "240 g",
+    "ean": "3324040112170",
+    "ingredients": "Gepasteuriseerde koemelk en room (herkomst Frankrijk), zout, microbieel stremsel, melkzuur- en rijpingsculturen, verstevigingsmiddel (calciumchloride).",
+    "allergens": ["Melk"],
+    "kosher": "BDF",
+    "image": "./images/val-de-saone-camembert-240g.png",
+    "imageEdited": true,
+    "productInfo": {"Vetgehalte": "45% in de droge stof, 27% in het eindproduct"},
+    "nutritionUnit": "per 100 g",
+    "nutrition": {
+      "Energie": "1392,5 kJ / 335,83 kcal",
+      "Vetten": "27,97 g",
+      "Waarvan verzadigde vetzuren": "23,22 g",
+      "Koolhydraten": "1,8 g",
+      "Waarvan suikers": "0,5 g",
+      "Eiwitten": "19,81 g",
+      "Zout": "1,372 g"
+    },
+    "sourcePhotos": ["tmp/20261210-productfoto/val-saone-1.png", "tmp/20261210-productfoto/val-saone-2.png"]
   },
   {
     "id": 33,
@@ -3909,3 +3960,31 @@ window.KPI_PRODUCTS = [
     delete product.imageFrame;
   }
 }());
+
+// Kader de kaasplakken op dezelfde zichtbare hoogte als de Amstelvelder Geitenkaas.
+{
+  const cheesePackBounds = {
+    17: [0.07, 0.035, 0.922, 0.965],
+    18: [0.07, 0.038, 0.918, 0.966],
+    19: [0.07, 0.023, 0.921, 0.974],
+    20: [0.07, 0.038, 0.918, 0.966],
+    21: [0.07, 0.023, 0.917, 0.977],
+    22: [0.07, 0.007, 0.922, 0.987],
+    23: [0.072, 0.033, 0.92, 0.967],
+    24: [0.072, 0.036, 0.919, 0.967],
+    68: [0.077, 0.038, 0.92, 0.964],
+    69: [0.094, 0.035, 0.906, 0.969],
+    70: [0.099, 0.043, 0.902, 0.958],
+    71: [0.071, 0.037, 0.929, 0.967],
+    72: [0.085, 0.044, 0.915, 0.957],
+    73: [0.133, 0.062, 0.864, 0.941],
+    82: [0.115, 0, 0.886, 0.991]
+  };
+  for (const product of window.KPI_PRODUCTS) {
+    const bounds = cheesePackBounds[product.id];
+    if (!bounds) continue;
+    product.imageBounds = bounds;
+    product.imageMargin = 8;
+    product.imageScale = 0.93;
+  }
+}

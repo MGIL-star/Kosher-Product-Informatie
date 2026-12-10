@@ -858,6 +858,34 @@ window.KPI_PRODUCTS = [
     "ingredientsComplete": true
   },
   {
+    "id": 78,
+    "name": "Hummus Naturel",
+    "brand": "Eden Gourmet",
+    "category": "Salades & dips",
+    "variant": "500 g",
+    "ean": "0746132001576",
+    "ingredients": "Gekookte kikkererwten (66,03%), sesampasta (14,63%), water (13,80%), zonnebloemolie, conserveermiddelen (kaliumsorbaat (E202), natriumbenzoaat (E211)), niet-gejodeerd zout, citroenzuur (E330), knoflookextract.",
+    "allergens": ["Sesam"],
+    "allergenNote": "Kan selderij en mosterd bevatten.",
+    "kosher": "Badatz Beit Yosef",
+    "image": "./images/eden-hummus-naturel-500g.png",
+    "imageEdited": true,
+    "imageBounds": [0.17, 0.045, 0.83, 0.97],
+    "imageScale": 0.94,
+    "nutritionUnit": "per 100 g",
+    "nutrition": {
+      "Energie": "749 kJ / 179 kcal",
+      "Vetten": "8,4 g",
+      "Waarvan verzadigde vetzuren": "1,3 g",
+      "Koolhydraten": "14,8 g",
+      "Waarvan suikers": "0 g",
+      "Vezels": "6,6 g",
+      "Eiwitten": "7,9 g",
+      "Zout": "1,0 g"
+    },
+    "sourcePhotos": ["tmp/20261210-productfoto/eden-hummus-1.png", "tmp/20261210-productfoto/eden-hummus-2.png", "tmp/20261210-productfoto/eden-hummus-3.png", "tmp/20261210-productfoto/eden-hummus-4.png"]
+  },
+  {
     "id": 50,
     "name": "Hummus Traditioneel",
     "brand": "Eden Gourmet",

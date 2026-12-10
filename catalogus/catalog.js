@@ -31,7 +31,7 @@
       source.data = source.data.split('?')[0] + '?v=20261103-energie';
     }
   }
-  for (const source of sources) source.data = source.data.split('?')[0] + (source.folder === 'meter-12' ? '?v=20261111-laatste-voedingswaarden' : source.folder === 'meter-8' ? '?v=20261207-marmelade' : source.folder === 'meter-9' ? '?v=20261110-rimon-front' : source.folder === 'meter-5' ? '?v=20261109-labels-5-9' : source.folder === 'meter-10' ? '?v=20261110-meter10-hadar' : '?v=20261106-salt-clean');
+  for (const source of sources) source.data = source.data.split('?')[0] + (source.folder === 'meter-12' ? '?v=20261111-laatste-voedingswaarden' : source.folder === 'meter-8' ? '?v=20261210-kruiden-marmelade' : source.folder === 'meter-9' ? '?v=20261210-rimon-rogelach' : source.folder === 'meter-5' ? '?v=20261109-labels-5-9' : source.folder === 'meter-10' ? '?v=20261110-meter10-hadar' : '?v=20261106-salt-clean');
   for (const source of sources) if (['diepvries-schap-2','meter-10'].includes(source.folder)) source.data = source.data.split('?')[0] + '?v=20261112-aanvulling';
   for (const source of sources) if (['meter-10','meter-12'].includes(source.folder)) source.data = source.data.split('?')[0] + '?v=20261112-packshots-snap';
   for (const source of sources) if (source.folder === 'meter-13') source.data = 'meter-13/products.js?v=20261112-meter13-batch4';
@@ -194,7 +194,7 @@
     // Product files remain the source; the bulk group is exclusive to this catalogue.
     renderCategories();render();const picks=[products.find(p=>p.key==='meter-8:56'),products.find(p=>p.key==='meter-6:48'),products.find(p=>p.key==='meter-13:1')].filter(p=>p?.image);if($('#hero-products'))$('#hero-products').innerHTML=picks.map(p=>image(p)).join('');
     for(const key of Object.keys(cart))if(!products.some(p=>p.key===key)&&!failures.length)delete cart[key];save();
-    await sharedScript(new URL('photo-layout.js?v=20261112-doritos-formaat',location.href).href);
+    await sharedScript(new URL('photo-layout.js?v=20261210-kaas',location.href).href);
     window.catalogActions={addToCart:add};
     window.catalogPreview={get products(){return products;},get cart(){return {...cart};},failures};if($('#cart-dialog').open)renderCart();
   }

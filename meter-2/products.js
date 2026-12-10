@@ -805,6 +805,45 @@ window.KPI_PRODUCTS = [
     ]
   },
   {
+    "id": 31,
+    "name": "Reserve Chardonnay 2024",
+    "brand": "Barkan",
+    "category": "Witte wijn",
+    "variant": "750 ml · 13,5%",
+    "ean": "7290000024240",
+    "ingredients": "Druiven, wijnsteenzuur (E334), carboxymethylcellulose (E466), stikstof.",
+    "allergens": ["Sulfieten"],
+    "warning": "Drink geen alcohol tijdens de zwangerschap.",
+    "kosher": "Badatz Edah HaChareidis Jeruzalem",
+    "image": "images/barkan-reserve-chardonnay-2024.png",
+    "imageEdited": true,
+    "imageBounds": [0.34, 0.06, 0.66, 0.96],
+    "sources": [{"label": "Israëlwinkel (oogstjaar en alcoholpercentage)", "url": "https://www.israelwinkel.nl/producten/barkan-reserve-chardonnay"}],
+    "isWine": true,
+    "productInfo": {
+      "Type": "Witte wijn",
+      "Wijnstijl": "Droog",
+      "Druiven": "Chardonnay",
+      "Serie": "Reserve",
+      "Herkomst": "Israël",
+      "Alcohol": "13,5%",
+      "Smaakomschrijving": "Gerijpt in eikenhouten vaten.",
+      "Serveertemperatuur": "8 tot 12 °C"
+    },
+    "nutritionUnit": "per 100 ml",
+    "nutrition": {
+      "Energie": "338 kJ / 81 kcal",
+      "Vetten": "0,5 g",
+      "Waarvan verzadigde vetzuren": "0,1 g",
+      "Koolhydraten": "1,8 g",
+      "Waarvan suikers": "0,5 g",
+      "Eiwitten": "0,5 g",
+      "Zout": "0,1 g"
+    },
+    "sourcePhotos": ["tmp/20261210-productfoto/chardonnay-1.png", "tmp/20261210-productfoto/chardonnay-2.png"],
+    "nutritionLabelSources": ["tmp/20261210-productfoto/chardonnay-3.png", "tmp/20261210-productfoto/chardonnay-4.png", "tmp/20261210-productfoto/chardonnay-5.png", "tmp/20261210-productfoto/chardonnay-6.png"]
+  },
+  {
     "id": 9,
     "name": "Classic Chardonnay",
     "brand": "Barkan",

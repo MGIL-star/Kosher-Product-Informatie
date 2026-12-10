@@ -40,7 +40,7 @@
       ratio=f?.aspectRatio || (r-l)*img.naturalWidth/((bottom-t)*img.naturalHeight);
     }
     if(!(ratio>0))return;
-    const margin=frame.clientWidth<150?10:18;
+    const margin=p.imageMargin ?? (frame.clientWidth<150?10:18);
     const height=Math.min(frame.clientHeight-2*margin,(frame.clientWidth-2*margin)/ratio)*(p.imageScale || 1);
     const width=height*ratio, left=(frame.clientWidth-width)/2, top=(frame.clientHeight-height)/2;
     // Render straight crops at their final size. A scaled 3D layer can soften

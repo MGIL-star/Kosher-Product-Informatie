@@ -740,7 +740,7 @@ window.KPI_PRODUCTS = [
   {
     "id": 68,
     "brand": "Aunt Berta",
-    "name": "Mandarijn-Sinaasappelmarmelade",
+    "name": "Mandarijn Sinaasappelmarmelade",
     "variant": "340 g",
     "category": "Spreads & Pasta’s",
     "ean": "7290018859537",
@@ -1323,6 +1323,36 @@ window.KPI_PRODUCTS = [
     "kosherChecked": "2026-10-09"
   },
   {
+    "id": 71,
+    "name": "Bagelkruidenmix",
+    "brand": "Ta’am Vareach",
+    "category": "Kruidenmixen",
+    "variant": "115 g",
+    "ean": "7290020046703",
+    "ingredients": "Wit sesamzaad, ui, knoflook, maanzaad, zwart sesamzaad, zout.",
+    "allergens": ["Sesam"],
+    "kosherLines": ["Badatz Edah HaChareidis", "Rabbinaat Petach Tikva", "OU (Orthodox Union)"],
+    "image": "images/taam-vareach-bagelkruidenmix-115g.png",
+    "imageEdited": true,
+    "imageBounds": [0.20, 0.05, 0.79, 0.94],
+    "sources": [{"label": "Ta’am Vareach (fabrikant)", "url": "https://www.tv-spices.co.il/product/%D7%91%D7%99%D7%99%D7%92%D7%9C/"}],
+    "nutritionUnit": "per 100 g",
+    "nutrition": {
+      "Energie": "445,5 kcal",
+      "Vetten": "29,4 g",
+      "Waarvan verzadigde vetzuren": "2,6 g",
+      "Waarvan transvetzuren": "< 0,5 g",
+      "Cholesterol": "0 mg",
+      "Koolhydraten": "24,3 g",
+      "Waarvan suikers": "2,2 g",
+      "Vezels": "11,6 g",
+      "Eiwitten": "15,1 g",
+      "Natrium": "4692,9 mg",
+      "Zout": "11,73 g"
+    },
+    "sourcePhotos": ["tmp/20261210-productfoto/bagel-1.png", "tmp/20261210-productfoto/bagel-2.png", "tmp/20261210-productfoto/bagel-3.png", "tmp/20261210-productfoto/bagel-4.png"]
+  },
+  {
     "id": 1,
     "name": "Italiaanse Mediterrane Kruidenmix",
     "nutrition": {
@@ -1518,7 +1548,7 @@ window.KPI_PRODUCTS = [
     "allergens": [],
     "kosher": "OU / Badatz Beit Yosef / Rabbinaat Petach Tikva (KLP) (Parve)",
     "kosherOriginalLabel": "OU; Badatz Beit Yosef / Rabbinaat Petach Tikva (Parve) · KLP (alleen voor wie kitniyot eet)",
-    "image": "images/67155.jpg",
+    "image": "images/taam-vareach-gemalen-koriander.png",
     "productInfo": {
       "Kenmerken": "Natuurlijk. Glutenvrij",
       "Bewaren": "Droog en koel bewaren.",
@@ -1533,10 +1563,10 @@ window.KPI_PRODUCTS = [
     "imageSource": "https://isreal-winkel.ams3.digitaloceanspaces.com/67155 kruiden Ground Coriander-01KC70TRQFSJB09HNKB0ET6953.jpg",
     "reviewNotes": "Ingrediënten, inhoud, barcode, bewaarinstructie en leesbare keurmerken gecontroleerd op nieuwe fysieke etiketfoto’s, 9 oktober 2026. Bestaande OU-vermelding uit gebruikersbevestiging behouden. Geen niet-zichtbare sporenwaarschuwing toegevoegd. KLP voor wie kitniyot eet expliciet vermeld onder toezicht van het Rabbinaat Petach Tikva.",
     "imageBounds": [
-      0.168689,
-      0.083594,
-      0.696602,
-      0.944531
+      0.16,
+      0.08,
+      0.68,
+      0.945
     ],
     "labelSources": [
       "source-labels/20261009-kruiden-07.jpg",
@@ -1568,7 +1598,8 @@ window.KPI_PRODUCTS = [
     "allergens": [],
     "kosher": "OU / Badatz Beit Yosef / Rabbinaat Petach Tikva (KLP) (Parve)",
     "kosherOriginalLabel": "OU; Badatz Beit Yosef / Rabbinaat Petach Tikva (Parve) · KLP (alleen voor wie kitniyot eet)",
-    "image": "images/67156.jpg",
+    "image": "images/taam-vareach-oosterse-komijn.png",
+    "imageEdited": true,
     "productInfo": {
       "Kenmerken": "Natuurlijk. Glutenvrij",
       "Bewaren": "Droog en koel bewaren.",
@@ -1583,10 +1614,10 @@ window.KPI_PRODUCTS = [
     "imageSource": "https://isreal-winkel.ams3.digitaloceanspaces.com/67156 Oriental cumin kruiden-01KC70TRQF58XA5EQTT9772PKC.jpg",
     "reviewNotes": "Ingrediënten, inhoud, barcode, bewaarinstructie en leesbare keurmerken gecontroleerd op nieuwe fysieke etiketfoto’s, 9 oktober 2026. Bestaande OU-vermelding uit gebruikersbevestiging behouden. Geen niet-zichtbare sporenwaarschuwing toegevoegd. KLP voor wie kitniyot eet expliciet vermeld onder toezicht van het Rabbinaat Petach Tikva.",
     "imageBounds": [
-      0.198328,
-      0.072311,
-      0.87386,
-      0.936047
+      0.19,
+      0.068,
+      0.884,
+      0.932
     ],
     "labelSources": [
       "source-labels/20261009-kruiden-09.jpg",
@@ -1630,7 +1661,8 @@ window.KPI_PRODUCTS = [
     "ingredients": "Specerijen, zout.",
     "allergens": [],
     "kosher": "OU / Badatz Edah HaChareidis / Rabbinaat Petach Tikva (Parve)",
-    "image": "images/67157.jpg",
+    "image": "images/taam-vareach-baharat.png",
+    "imageEdited": true,
     "productInfo": {
       "Gebruik": "Voor gehakt, kubbeh, cholent en oosterse gerechten.",
       "Bewaren": "Droog en koel bewaren.",
@@ -1645,10 +1677,10 @@ window.KPI_PRODUCTS = [
     "imageSource": "https://isreal-winkel.ams3.digitaloceanspaces.com/67157 baharat van voren-01KC70TRRJWMVF4SCGJDGEGA6M.jpg",
     "reviewNotes": "Ingrediënten, inhoud, gebruik en leesbare keurmerken gecontroleerd op aangeleverde fysieke etiketfoto’s, 9 oktober 2026. Bestaande OU-vermelding behouden. Geen sporenwaarschuwing zichtbaar op de aangeleverde etiketten.",
     "imageBounds": [
-      0.11233480176211454,
-      0.05553398058252427,
-      0.7878120411160059,
-      0.9809708737864078
+      0.105,
+      0.05,
+      0.77,
+      0.973
     ],
     "labelSources": [
       "source-labels/20261009-kruiden-b-01.jpg",
@@ -2514,7 +2546,7 @@ window.KPI_PRODUCTS = [
     "ingredients": "Sumak.",
     "allergens": [],
     "kosher": "PIG Amsterdam - Rabbijn Toledano",
-    "image": "images/albadya-sumak-photo-20261008.png",
+    "image": "images/albadya-sumak-zonder-schaduw.png",
     "imageIllustration": false,
     "productInfo": {},
     "reviewNotes": "Etiketfoto’s ontvangen op 9 oktober 2026. Sporenwaarschuwing en barcode rechtstreeks overgenomen. Hechser PIG Amsterdam door gebruiker bevestigd op 9 oktober 2026. Bestaande bewerkte productafbeelding behouden. Schapkaartje uitsluitend gebruikt voor de barcode; gewicht uit eerdere gebruikersopgave behouden.",
@@ -2544,7 +2576,7 @@ window.KPI_PRODUCTS = [
     "ingredients": "100% zoete paprika.",
     "allergens": [],
     "kosher": "PIG Amsterdam - Rabbijn Toledano",
-    "image": "images/albadya-paprika-photo-20261008.png",
+    "image": "images/albadya-paprika-zonder-schaduw.png",
     "imageIllustration": false,
     "productInfo": {},
     "reviewNotes": "Etiketfoto’s ontvangen op 9 oktober 2026. Sporenwaarschuwing en barcode rechtstreeks overgenomen. Hechser PIG Amsterdam door gebruiker bevestigd op 9 oktober 2026. Bestaande bewerkte productafbeelding behouden. Netto gewicht bevestigd op verpakkingsfoto. Bestaande samenstelling 100% zoete paprika behouden; geen afzonderlijke ingrediëntenregel zichtbaar op de nieuwe foto’s.",
@@ -2573,7 +2605,7 @@ window.KPI_PRODUCTS = [
       "Mosterd"
     ],
     "kosher": "PIG Amsterdam Rabbijn Toledano",
-    "image": "images/albadya-shoarma-photo-20261008.png",
+    "image": "images/albadya-shoarma-zonder-schaduw.png",
     "imageIllustration": false,
     "productInfo": {},
     "reviewNotes": "Etiketfoto’s ontvangen op 9 oktober 2026. Sporenwaarschuwing en barcode rechtstreeks overgenomen. Hechser PIG Amsterdam door gebruiker bevestigd op 9 oktober 2026. Bestaande bewerkte productafbeelding behouden. Schapkaartje uitsluitend gebruikt voor de barcode; gewicht uit eerdere gebruikersopgave behouden. Eerdere verwisseling met de ingrediënten van curry masala gecorrigeerd op basis van bij elkaar horende voor- en achteretiketten. Productspecificatie ontvangen op 16 november 2026: ingrediëntendeclaratie en voedingswaarden overgenomen. Bestaande productfoto, gewicht, barcode en sporenmelding van het etiket behouden. Allergenenmatrix in specificatie niet ingevuld; mosterd bevestigd door ingrediëntendeclaratie.",
@@ -2629,7 +2661,7 @@ window.KPI_PRODUCTS = [
     "ingredients": "Uienpoeder.",
     "allergens": [],
     "kosher": "PIG Amsterdam - Rabbijn Toledano",
-    "image": "images/albadya-ui-photo-20261008.png",
+    "image": "images/albadya-ui-zonder-schaduw.png",
     "imageIllustration": false,
     "productInfo": {},
     "reviewNotes": "Etiketfoto’s ontvangen op 9 oktober 2026. Sporenwaarschuwing en barcode rechtstreeks overgenomen. Hechser PIG Amsterdam door gebruiker bevestigd op 9 oktober 2026. Bestaande bewerkte productafbeelding behouden. Netto gewicht bevestigd op verpakkingsfoto.",
@@ -2661,7 +2693,7 @@ window.KPI_PRODUCTS = [
       "Tarwe (gluten)"
     ],
     "kosher": "PIG Amsterdam Rabbijn Toledano",
-    "image": "images/albadya-ras-photo-20261008.png",
+    "image": "images/albadya-ras-zonder-schaduw.png",
     "imageIllustration": false,
     "productInfo": {},
     "reviewNotes": "Etiketfoto’s ontvangen op 9 oktober 2026. Sporenwaarschuwing en barcode rechtstreeks overgenomen. Hechser PIG Amsterdam door gebruiker bevestigd op 9 oktober 2026. Bestaande bewerkte productafbeelding behouden. Gewicht 165 g uit eerdere gebruikersopgave behouden; nieuwe gewichtsaanduiding deels door reflectie bedekt. Productspecificatie ontvangen op 16 november 2026: ingrediëntendeclaratie en voedingswaarden overgenomen. Bestaande productfoto, gewicht, barcode en sporenmelding van het etiket behouden. Vraagtekens in allergenenmatrix niet toegelicht; bestaande sporenmelding niet vervangen.",
@@ -2717,7 +2749,7 @@ window.KPI_PRODUCTS = [
     "ingredients": "Pul biber / grove peper.",
     "allergens": [],
     "kosher": "PIG Amsterdam Rabbijn Toledano",
-    "image": "images/albadya-pulbiber-photo-20261008.png",
+    "image": "images/albadya-pulbiber-zonder-schaduw.png",
     "imageIllustration": false,
     "productInfo": {},
     "reviewNotes": "Etiketfoto’s ontvangen op 9 oktober 2026. Sporenwaarschuwing en barcode rechtstreeks overgenomen. Hechser PIG Amsterdam door gebruiker bevestigd op 9 oktober 2026. Bestaande bewerkte productafbeelding behouden. Netto gewicht bevestigd op verpakkingsfoto. Productspecificatie ontvangen op 16 november 2026: ingrediëntendeclaratie en voedingswaarden overgenomen. Bestaande productfoto, gewicht, barcode en sporenmelding van het etiket behouden. Vraagtekens in allergenenmatrix niet toegelicht; bestaande sporenmelding niet vervangen. Zoutwaarde ontbreekt in specificatie en is niet toegevoegd.",
@@ -2763,7 +2795,7 @@ window.KPI_PRODUCTS = [
       "MOSTERD"
     ],
     "kosher": "PIG Amsterdam - Rabbijn Toledano",
-    "image": "images/albadya-curry-photo-20261008.png",
+    "image": "images/albadya-curry-zonder-schaduw.png",
     "imageIllustration": false,
     "productInfo": {},
     "reviewNotes": "Etiketfoto’s ontvangen op 9 oktober 2026. Sporenwaarschuwing en barcode rechtstreeks overgenomen. Hechser PIG Amsterdam door gebruiker bevestigd op 9 oktober 2026. Bestaande bewerkte productafbeelding behouden. Netto gewicht bevestigd op verpakkingsfoto. Eerdere verwisseling met de ingrediënten van shoarma gecorrigeerd op basis van bij elkaar horende voor- en achteretiketten.",
@@ -2804,7 +2836,7 @@ window.KPI_PRODUCTS = [
     "ingredients": "Gemalen chilipepers.",
     "allergens": [],
     "kosher": "PIG Amsterdam - Rabbijn Toledano",
-    "image": "images/albadya-chili-photo-20261008.png",
+    "image": "images/albadya-chili-zonder-schaduw.png",
     "imageIllustration": false,
     "productInfo": {},
     "reviewNotes": "Etiketfoto’s ontvangen op 9 oktober 2026. Sporenwaarschuwing en barcode rechtstreeks overgenomen. Hechser PIG Amsterdam door gebruiker bevestigd op 9 oktober 2026. Bestaande bewerkte productafbeelding behouden. Netto gewicht bevestigd op verpakkingsfoto.",
@@ -2845,7 +2877,7 @@ window.KPI_PRODUCTS = [
     "ingredients": "Gemalen koriander.",
     "allergens": [],
     "kosher": "PIG Amsterdam - Rabbijn Toledano",
-    "image": "images/albadya-koriander-photo-20261008.png",
+    "image": "images/albadya-koriander-zonder-schaduw.png",
     "imageIllustration": false,
     "productInfo": {},
     "reviewNotes": "Etiketfoto’s ontvangen op 9 oktober 2026. Sporenwaarschuwing en barcode rechtstreeks overgenomen. Hechser PIG Amsterdam door gebruiker bevestigd op 9 oktober 2026. Bestaande bewerkte productafbeelding behouden. Netto gewicht bevestigd op verpakkingsfoto.",
@@ -3063,7 +3095,7 @@ window.KPI_PRODUCTS = [
       "Rabbinaat Petach Tikva",
       "Badatz Beit Yosef"
     ],
-    "image": "images/keter-harimon-granaatappelsiroop-750ml.png",
+    "image": "images/keter-harimon-granaatappelsiroop-750ml-retouche.png",
     "imageEdited": true,
     "imageBounds": [
       0.382,

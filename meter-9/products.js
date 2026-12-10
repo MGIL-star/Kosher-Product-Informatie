@@ -435,6 +435,32 @@ window.KPI_PRODUCTS = [
     "ingredientsNote": "Het cacaopercentage is op de foto niet betrouwbaar leesbaar."
   },
   {
+    "id": 35,
+    "name": "Mini Chocolade Rogelach",
+    "brand": "Rimon",
+    "category": "Cake en gebak",
+    "variant": "400 g",
+    "ean": "7290020012302",
+    "ingredients": "Geraffineerde soja, water, cacaopoeder (5%), maïszetmeel, palmvet, emulgatoren (E322 (sojalecithine), E471, E476, E481), rijstmeel, sojameel, aardappelzetmeel, bevochtigingsmiddelen (E422, E1520), keukenzout, gist, tarwegluten, dadelpasta, antiklontermiddel (E170), zuurteregelaars (E330, E338), conserveermiddelen (E282, E200, E202), dextrose, aroma’s, antioxidant (E300), vulstof (E460ii), bakenzymen.",
+    "allergens": ["Tarwe (gluten)", "Soja"],
+    "mayContain": "Kan rogge, gerst, haver, ei en sesam bevatten.",
+    "kosher": "OU (Orthodox Union)",
+    "image": "images/rimon-mini-chocolade-rogelach-400g.png",
+    "imageEdited": true,
+    "imageBounds": [0.0, 0.065, 1.0, 0.92],
+    "nutritionUnit": "per 100 g",
+    "nutrition": {
+      "Energie": "1753,10 kJ / 419 kcal",
+      "Vetten": "20,7 g",
+      "Waarvan verzadigde vetzuren": "6,7 g",
+      "Koolhydraten": "52,6 g",
+      "Waarvan suikers": "26 g",
+      "Eiwitten": "4,4 g",
+      "Zout": "0,254 g"
+    },
+    "sourcePhotos": ["tmp/20261210-productfoto/rimon-1.png", "tmp/20261210-productfoto/rimon-2.png"]
+  },
+  {
     "id": 12,
     "brand": "Osem",
     "name": "Wafels met Chocoladesmaak",
