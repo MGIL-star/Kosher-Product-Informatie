@@ -562,6 +562,7 @@ window.KPI_PRODUCTS = [
     "ean": "7290006681560",
     "image": "images/strauss-krembo-mokka-200g-aangeleverd.jpg",
     "imageEdited": true,
+    "imageScale": 0.954,
     "imagePresentation": {
       "corners": [[0.013, 0.393], [0.715, 0.214], [0.962, 0.464], [0.249, 0.663]],
       "aspectRatio": 1.91
@@ -674,6 +675,7 @@ window.KPI_PRODUCTS = [
     "ean": "7290006681553",
     "image": "images/strauss-krembo-vanille-200g-aangeleverd.jpg",
     "imageEdited": true,
+    "imageScale": 0.954,
     "imagePresentation": {
       "corners": [[0.011, 0.473], [0.696, 0.123], [0.968, 0.306], [0.278, 0.625]],
       "aspectRatio": 1.91
