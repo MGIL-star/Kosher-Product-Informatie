@@ -2552,6 +2552,8 @@ window.KPI_PRODUCTS = [
     "brand": "Eden Gourmet",
     "category": "Vleeswaren",
     "variant": "110 g",
+    "ean": "3760059041993",
+    "barcodeSource": "Door gebruiker aangeleverd.",
     "ingredients": "Rundvlees (80%), water, zout, aardappelzetmeel, stabilisatoren (natriumdi- en trifosfaten (E450, E451)), voedingszuur (glucono-delta-lacton (E575)), specerijen, dextrose, knoflookpoeder, antioxidant (natriumascorbaat (E301)), specerijen- en kruidenextracten, conserveermiddel (natriumnitriet (E250)).",
     "ingredientsComplete": true,
     "allergens": [],

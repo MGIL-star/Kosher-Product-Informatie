@@ -70,3 +70,11 @@
 - Verwijderd op gebruikersverzoek van 3 december 2026: Kineret Agro Knoflookblokjes / Crème d’ail frais gourmet 200 g, meter 5 ID 32. Niet meer tonen in catalogus of QR-overzicht; hergebruik ID 32 niet.
 
 - Opruimafspraak 3 december 2026: bewaar alle huidige catalogus- en QR-foto’s, verpakkingsvarianten en bijbehorende productgegevens. De eerder aangeleverde bronfoto’s voor packshots en vervangen/ongebruikte foto’s mogen worden verwijderd. Verliesvrije bestandscompressie van huidige foto’s is toegestaan met controle dat de gedecodeerde pixels gelijk blijven. Product-ID’s en QR-adressen blijven behouden.
+
+## Permanente werkinstructie voor productfoto’s en publicatie
+
+- Pas deze instructie bij elke toekomstige fotowijziging toe, ook in nieuwe Codex-chats. Optimaliseer iedere nieuwe of vervangen productfoto standaard als onderdeel van de voorbereiding, vóór opname in de catalogus en QR-productpagina’s en vóór publicatie. Gebruik de beproefde methode in `scripts/optimize-pages-photos.py` met een manifest van de nieuwe en vervangen fotopaden. Beperk de bewerking tot die foto’s en bewaar de originele bronfoto ongewijzigd.
+- Gebruik de kwaliteitscontroles en rapportage van het script. Verlaag een onnodig hoge resolutie alleen als de verpakking op de gebruikelijke weergavegrootte even scherp blijft. Vergelijk met de bron en controleer ook de leesbaarheid van kleine verpakkingsteksten. Gebruik alleen een kleinere versie als die zonder zichtbaar kwaliteitsverlies door de controles komt. Gebruik anders de bronversie.
+- Sla de foto’s lokaal in de repository op en laad ze vanaf de eigen website. Gebruik dezelfde foto in QR en catalogus. Behoud bestaande foto-URL’s, QR-adressen en product-ID’s, evenals de vormgeving en afmetingen van de productkaarten.
+- Controleer bij elke publicatie vóór het live zetten of alle productfoto’s in de gebouwde website bestaan en laden. Controleer na de deployment of alle productfoto-URL’s op de live website bereikbaar zijn en controleer de weergave in QR en catalogus op desktop en mobiel.
+- Meet bij elke publicatie de totale uitgepakte websitegrootte. Gebruik de meting van `_site` uit de bestaande GitHub Pages-workflow en geef een expliciete waarschuwing zodra de omvang boven 750 MB (750.000.000 bytes) uitkomt.
