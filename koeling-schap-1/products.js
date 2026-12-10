@@ -2559,7 +2559,7 @@ window.KPI_PRODUCTS = [
     "allergensConfirmedAbsent": false,
     "kosher": "London Board for Shechita",
     "kosherSource": "Volgens gebruikersopgave dezelfde hechsjer als de andere Eden Gourmet-vleeswaren.",
-    "image": "./images/eden-runderchorizo-110g.png",
+    "image": "./images/eden-runderchorizo-110g-heldere-tray.png",
     "imageEdited": true,
     "imageBounds": [0.095, 0.043, 0.9, 0.972],
     "nutritionUnit": "per 100 g",
