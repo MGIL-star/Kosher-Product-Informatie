@@ -2548,6 +2548,36 @@ window.KPI_PRODUCTS = [
     "nutritionSource": "Fysiek etiket; bronfoto: source-labels/20261029-nutrition-batch/codex-clipboard-a0bc2d58-3a66-4cc3-a2e9-02714dc9c9c0.jpg."
   },
   {
+    "id": 79,
+    "name": "Runderchorizo",
+    "brand": "Eden Gourmet",
+    "category": "Vleeswaren",
+    "variant": "110 g",
+    "ingredients": "Rundvlees (80%), water, zout, aardappelzetmeel, stabilisatoren (natriumdi- en trifosfaten (E450, E451)), voedingszuur (glucono-delta-lacton (E575)), specerijen, dextrose, knoflookpoeder, antioxidant (natriumascorbaat (E301)), specerijen- en kruidenextracten, conserveermiddel (natriumnitriet (E250)).",
+    "ingredientsComplete": true,
+    "allergens": [],
+    "allergensConfirmedAbsent": false,
+    "kosher": "London Board for Shechita",
+    "kosherSource": "Volgens gebruikersopgave dezelfde hechsjer als de andere Eden Gourmet-vleeswaren.",
+    "image": "./images/eden-runderchorizo-110g.png",
+    "imageEdited": true,
+    "imageBounds": [0.095, 0.043, 0.9, 0.972],
+    "nutritionUnit": "per 100 g",
+    "nutrition": {
+      "Energie": "893 kJ / 215 kcal",
+      "Vetten": "16,5 g",
+      "Waarvan verzadigde vetzuren": "7,1 g",
+      "Koolhydraten": "2,3 g",
+      "Waarvan suikers": "0,3 g",
+      "Eiwitten": "14,4 g",
+      "Zout": "3,1 g"
+    },
+    "ingredientsSource": "Gebruikerstranscriptie van het Franse etiket.",
+    "nutritionSource": "Gebruikerstranscriptie van de tabel per 100 g.",
+    "storageOriginal": "Gekoeld bewaren tussen 0 °C en 5 °C. Na opening binnen twee dagen consumeren. Verpakt onder beschermende atmosfeer.",
+    "sourcePhotos": ["tmp/20261210-productfoto/chorizo-1.png"]
+  },
+  {
     "brand": "Gulliver",
     "ingredientsComplete": true,
     "allergensConfirmedAbsent": false,
