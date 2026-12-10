@@ -3095,13 +3095,14 @@ window.KPI_PRODUCTS = [
       "Rabbinaat Petach Tikva",
       "Badatz Beit Yosef"
     ],
-    "image": "images/keter-harimon-granaatappelsiroop-750ml-retouche.png",
+    "image": "images/keter-harimon-granaatappelsiroop-750ml-handgreep.png",
     "imageEdited": true,
+    "imageIllustration": true,
     "imageBounds": [
-      0.382,
-      0.081,
-      0.619,
-      0.918
+      0.265,
+      0.036,
+      0.718,
+      0.969
     ],
     "nutritionUnit": "per 100 ml",
     "nutrition": {
