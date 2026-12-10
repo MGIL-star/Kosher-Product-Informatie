@@ -7,7 +7,8 @@ for(let folder of folders){let data=folder+'/products.js';if(folder==='meter-3')
  const c={window:{},URL,document:{baseURI:`https://site.test/${folder}/`,currentScript:{src:'https://site.test/assets/js/apply-photo-layout.js'}}};
  vm.runInNewContext(text,c);const before=JSON.parse(JSON.stringify(c.window.KPI_PRODUCTS));vm.runInNewContext(layout,c);vm.runInNewContext(apply,c);
  assert.deepStrictEqual(Array.from(c.window.KPI_PRODUCTS,p=>p.id),before.map(p=>p.id));
- function inspect(o){if(!o||typeof o!=='object')return;for(const[k,v]of Object.entries(o)){if(k==='image'&&typeof v==='string'&&v){const url=new URL(v,c.document.baseURI);if(url.hostname==='site.test'){const file=decodeURIComponent(url.pathname.slice(1));photos++;if(!fs.existsSync(file))missing.push({folder,file});}}else if(v&&typeof v==='object')inspect(v);}}
+ // Historical label crops are review metadata. Both views render the hechsjer as text.
+ function inspect(o){if(!o||typeof o!=='object')return;for(const[k,v]of Object.entries(o)){if(k==='kosherMark')continue;if(k==='image'&&typeof v==='string'&&v){const url=new URL(v,c.document.baseURI);if(url.hostname==='site.test'){const file=decodeURIComponent(url.pathname.slice(1));photos++;if(!fs.existsSync(file))missing.push({folder,file});}}else if(v&&typeof v==='object')inspect(v);}}
  c.window.KPI_PRODUCTS.forEach(inspect);count+=before.length;
  console.log(`${folder}: ${before.length} producten, gegevens en IDs behouden.`);
 }
