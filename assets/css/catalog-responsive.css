@@ -37,14 +37,19 @@
 .packaging-variants img { display: block; width: 100%; max-height: 220px; object-fit: contain; background: #fff; }
 .packaging-variants figcaption { margin-top: 8px; font-weight: 600; }
 @media (max-width: 639px) {
+ :root {
+   --mobile-card-photo-height: 218px;
+   --mobile-card-photo-padding-top: 48px;
+   --mobile-card-photo-padding: 10px;
+ }
  .catalog-main { padding-inline: 10px; }
- .card-text { padding: 9px 7px 7px; }
- .card-text strong { font-size: 13px; hyphens: none; text-wrap: balance; word-break: normal; }
+ .card-text { padding: 12px 7px 8px; }
+ .card-text strong { font-size: 13px; line-height: 1.45; hyphens: none; text-wrap: balance; word-break: normal; }
  .card-text small { font-size: 10px; }
  .card-text > span { font-size: 10px; }
  .card-action { padding: 8px 7px; font-size: 10px; gap: 3px; }
- .product-card .product-visual { height: 120px; }
- .product-card .product-visual img { padding: 8px; }
+ .product-card .product-visual { height: var(--mobile-card-photo-height); }
+ .product-card .product-visual img { padding: var(--mobile-card-photo-padding-top) var(--mobile-card-photo-padding) var(--mobile-card-photo-padding); }
 }
 @media (min-width: 640px) {
  .catalog-main { padding: 36px 28px 64px; }

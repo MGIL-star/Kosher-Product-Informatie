@@ -3994,6 +3994,7 @@ window.KPI_PRODUCTS = [
     if (!bounds) continue;
     product.imageBounds = bounds;
     product.imageMargin = 8;
-    product.imageScale = 0.93;
+    // Corrigeer voor de verhouding van de uitsnede zodat beide pakjes even breed worden getoond.
+    product.imageScale = product.id === 82 ? 0.843885 : 0.93;
   }
 }

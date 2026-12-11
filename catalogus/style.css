@@ -83,7 +83,7 @@ html[dir="rtl"] h1,html[dir="rtl"] h2,html[dir="rtl"] h3,
 html[dir="rtl"] .hebrew-blessing{font-family:'Assistant',Arial,sans-serif}
 /* Wider mobile cards with the basket action inside the product photo. */
 @media(max-width:639px){
-  .photo{height:218px;padding:48px 10px 10px}
+  .photo{height:var(--mobile-card-photo-height);padding:var(--mobile-card-photo-padding-top) var(--mobile-card-photo-padding) var(--mobile-card-photo-padding)}
   .product-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
   .card-copy{padding:12px 7px 8px}
   .card-copy h3{font-size:13px;line-height:1.45;text-wrap:balance;word-break:normal;hyphens:none;overflow-wrap:anywhere}

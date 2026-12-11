@@ -560,13 +560,10 @@ window.KPI_PRODUCTS = [
     "category": "Koek en schuimgebak",
     "variant": "8 × 25 g (200 g)",
     "ean": "7290006681560",
-    "image": "images/strauss-krembo-mokka-200g-scherp.png",
+    "image": "images/strauss-krembo-mokka-200g.png",
     "imageEdited": true,
     "imageScale": 0.954,
-    "imagePresentation": {
-      "corners": [[0.013, 0.393], [0.715, 0.214], [0.962, 0.464], [0.249, 0.663]],
-      "aspectRatio": 1.91
-    },
+    "imageBounds": [0.1375, 0.18225, 0.86, 0.81775],
     "ingredients": "Cemacao (30%), suiker, biscuit (17%) (bevat gluten uit tarwe en soja), water, glucosestroop, dextrose, gedroogd eiwit, gebrande suikerstroop, aroma’s, stabilisator (E406).",
     "allergens": [
       "Tarwe (gluten)",

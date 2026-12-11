@@ -20,6 +20,7 @@ window.KPI_PRODUCTS = [
     "kosher": "",
     "ean": "8710701001160",
     "image": "images/cooymans-advocaat-original.jpg",
+    "warning": "Drink geen alcohol tijdens de zwangerschap.",
     "isWine": false,
     "productInfo": {
       "Product": "Advocaat bereid met scharreleieren",
@@ -90,6 +91,7 @@ window.KPI_PRODUCTS = [
     "ean": "7290018165010",
     "image": "images/barkan-gold-edition-gewurztraminer.png",
     "isWine": true,
+    "warning": "Drink geen alcohol tijdens de zwangerschap.",
     "productInfo": {
       "Type": "Witte wijn",
       "Wijnstijl": "Halfdroog",
@@ -163,6 +165,7 @@ window.KPI_PRODUCTS = [
     "ean": "7290000025001",
     "image": "images/barkan-classic-emerald-riesling-colombard.jpg",
     "isWine": true,
+    "warning": "Drink geen alcohol tijdens de zwangerschap.",
     "productInfo": {
       "Type": "Witte wijn",
       "Wijnstijl": "Halfdroog",
@@ -235,6 +238,7 @@ window.KPI_PRODUCTS = [
     "ean": "7290000023823",
     "image": "images/barkan-classic-sauvignon-blanc.jpg",
     "isWine": true,
+    "warning": "Drink geen alcohol tijdens de zwangerschap.",
     "productInfo": {
       "Type": "Witte wijn",
       "Wijnstijl": "Droog",
@@ -346,6 +350,7 @@ window.KPI_PRODUCTS = [
     "ean": "7290000023816",
     "image": "images/barkan-classic-emerald-riesling.jpg",
     "isWine": true,
+    "warning": "Drink geen alcohol tijdens de zwangerschap.",
     "productInfo": {
       "Type": "Witte wijn",
       "Wijnstijl": "Halfdroog",
@@ -419,6 +424,7 @@ window.KPI_PRODUCTS = [
     "ean": "7290012576614",
     "image": "images/barkan-premieur-emerald-riesling-colombard.png",
     "isWine": true,
+    "warning": "Drink geen alcohol tijdens de zwangerschap.",
     "productInfo": {
       "Type": "Witte wijn",
       "Wijnstijl": "Halfdroog",
@@ -496,6 +502,7 @@ window.KPI_PRODUCTS = [
     "ean": "7290000023830",
     "image": "images/barkan-classic-rose.jpg",
     "isWine": true,
+    "warning": "Drink geen alcohol tijdens de zwangerschap.",
     "productInfo": {
       "Type": "Rosé",
       "Wijnstijl": "Halfdroog",
@@ -569,6 +576,7 @@ window.KPI_PRODUCTS = [
     "ean": "087752027516",
     "image": "images/zmora-emerald-riesling-en-colombard.png",
     "isWine": true,
+    "warning": "Drink geen alcohol tijdens de zwangerschap.",
     "productInfo": {
       "Type": "Witte wijn",
       "Wijnstijl": "Halfzoet volgens productinformatie",
@@ -638,6 +646,7 @@ window.KPI_PRODUCTS = [
       "Sulfieten"
     ],
     "isWine": true,
+    "warning": "Drink geen alcohol tijdens de zwangerschap.",
     "year": null,
     "volume": "750 ml",
     "ingredients": "Druiven, stikstof.",
@@ -726,6 +735,7 @@ window.KPI_PRODUCTS = [
     "ean": "7290019220725",
     "image": "images/barkan-gold-edition-chardonnay.png",
     "isWine": true,
+    "warning": "Drink geen alcohol tijdens de zwangerschap.",
     "productInfo": {
       "Type": "Witte wijn",
       "Wijnstijl": "Droog",
@@ -813,19 +823,18 @@ window.KPI_PRODUCTS = [
     "ean": "7290000024240",
     "ingredients": "Druiven, wijnsteenzuur (E334), carboxymethylcellulose (E466), stikstof.",
     "allergens": ["Sulfieten"],
-    "warning": "Drink geen alcohol tijdens de zwangerschap.",
     "kosher": "Badatz Edah HaChareidis Jeruzalem",
     "image": "images/barkan-reserve-chardonnay-aangeleverd.webp",
     "imageEdited": false,
     "imageBounds": [0.375, 0.045, 0.626, 0.955],
     "sources": [{"label": "Israëlwinkel (oogstjaar en alcoholpercentage)", "url": "https://www.israelwinkel.nl/producten/barkan-reserve-chardonnay"}],
     "isWine": true,
+    "warning": "Drink geen alcohol tijdens de zwangerschap.",
     "productInfo": {
       "Type": "Witte wijn",
       "Wijnstijl": "Droog",
       "Druiven": "Chardonnay",
       "Serie": "Reserve",
-      "Oogstjaar op de foto": "2019",
       "Herkomst": "Israël",
       "Alcohol": "13,5%",
       "Smaakomschrijving": "Gerijpt in eikenhouten vaten.",
@@ -858,6 +867,7 @@ window.KPI_PRODUCTS = [
     "ean": "087752006115",
     "image": "images/barkan-classic-chardonnay.jpg",
     "isWine": true,
+    "warning": "Drink geen alcohol tijdens de zwangerschap.",
     "productInfo": {
       "Type": "Witte wijn",
       "Wijnstijl": "Droog",
@@ -931,6 +941,7 @@ window.KPI_PRODUCTS = [
     "ean": "087752008164",
     "image": "images/ben-ami-3.jpg",
     "isWine": true,
+    "warning": "Drink geen alcohol tijdens de zwangerschap.",
     "productInfo": {
       "Type": "Witte wijn",
       "Wijnstijl": "Droog",
@@ -1007,6 +1018,7 @@ window.KPI_PRODUCTS = [
     "ean": "7290000521015",
     "image": "images/segal-droge-witte-wijn.png",
     "isWine": true,
+    "warning": "Drink geen alcohol tijdens de zwangerschap.",
     "productInfo": {
       "Type": "Witte wijn",
       "Wijnstijl": "Droog",
@@ -1080,6 +1092,7 @@ window.KPI_PRODUCTS = [
       "Sulfieten"
     ],
     "isWine": true,
+    "warning": "Drink geen alcohol tijdens de zwangerschap.",
     "year": null,
     "volume": "750 ml",
     "ingredients": "Druiven, suiker, wijnsteenzuur (E334), stikstof.",
@@ -1153,6 +1166,7 @@ window.KPI_PRODUCTS = [
     "ean": "087752008867",
     "image": "images/barkan-classic-shiraz.jpg",
     "isWine": true,
+    "warning": "Drink geen alcohol tijdens de zwangerschap.",
     "productInfo": {
       "Type": "Rode wijn",
       "Wijnstijl": "Droog",
@@ -1226,6 +1240,7 @@ window.KPI_PRODUCTS = [
     "ean": "087752013663",
     "image": "images/barkan-classic-merlot-argaman.png",
     "isWine": true,
+    "warning": "Drink geen alcohol tijdens de zwangerschap.",
     "productInfo": {
       "Type": "Rode wijn",
       "Wijnstijl": "Droog",
@@ -1301,6 +1316,7 @@ window.KPI_PRODUCTS = [
     "ean": "087752029305",
     "image": "images/barkan-classic-argaman.jpg",
     "isWine": true,
+    "warning": "Drink geen alcohol tijdens de zwangerschap.",
     "productInfo": {
       "Type": "Rode wijn",
       "Wijnstijl": "Droog",
@@ -1374,6 +1390,7 @@ window.KPI_PRODUCTS = [
     "ean": "087752016909",
     "image": "images/barkan-classic-malbec.jpg",
     "isWine": true,
+    "warning": "Drink geen alcohol tijdens de zwangerschap.",
     "productInfo": {
       "Type": "Rode wijn",
       "Wijnstijl": "Droog",
@@ -1447,6 +1464,7 @@ window.KPI_PRODUCTS = [
     "ean": "087752006108",
     "image": "images/barkan-classic-cabernet-sauvignon.jpg",
     "isWine": true,
+    "warning": "Drink geen alcohol tijdens de zwangerschap.",
     "productInfo": {
       "Type": "Rode wijn",
       "Wijnstijl": "Droog",
@@ -1524,6 +1542,7 @@ window.KPI_PRODUCTS = [
     "ean": "087752011102",
     "image": "images/barkan-classic-pinot-noir.png",
     "isWine": true,
+    "warning": "Drink geen alcohol tijdens de zwangerschap.",
     "productInfo": {
       "Type": "Rode wijn",
       "Wijnstijl": "Droog",
@@ -1602,6 +1621,7 @@ window.KPI_PRODUCTS = [
     "ean": "7290000023915",
     "image": "images/barkan-classic-cabernet-mini.png",
     "isWine": true,
+    "warning": "Drink geen alcohol tijdens de zwangerschap.",
     "productInfo": {
       "Type": "Rode wijn",
       "Wijnstijl": "Droog",
@@ -1681,6 +1701,7 @@ window.KPI_PRODUCTS = [
     "ean": "7290000521008",
     "image": "images/segal-droge-rode-wijn.jpg",
     "isWine": true,
+    "warning": "Drink geen alcohol tijdens de zwangerschap.",
     "productInfo": {
       "Type": "Rode wijn",
       "Wijnstijl": "Droog",
@@ -1768,6 +1789,7 @@ window.KPI_PRODUCTS = [
     "ean": "087752008157",
     "image": "images/ben-ami-1.jpg",
     "isWine": true,
+    "warning": "Drink geen alcohol tijdens de zwangerschap.",
     "productInfo": {
       "Type": "Rode wijn",
       "Wijnstijl": "Droog",
@@ -1844,6 +1866,7 @@ window.KPI_PRODUCTS = [
     "ean": "087752008171",
     "image": "images/ben-ami-2.jpg",
     "isWine": true,
+    "warning": "Drink geen alcohol tijdens de zwangerschap.",
     "productInfo": {
       "Type": "Rode wijn",
       "Wijnstijl": "Droog",
@@ -1917,6 +1940,7 @@ window.KPI_PRODUCTS = [
     "ean": "087752013236",
     "image": "images/zmora-cabernet-sauvignon.jpg",
     "isWine": true,
+    "warning": "Drink geen alcohol tijdens de zwangerschap.",
     "productInfo": {
       "Type": "Rode wijn",
       "Wijnstijl": "Halfzoet",
@@ -2005,6 +2029,7 @@ window.KPI_PRODUCTS = [
     "ean": "7290000024202",
     "image": "images/barkan-reserve-cabernet-sauvignon.jpg",
     "isWine": true,
+    "warning": "Drink geen alcohol tijdens de zwangerschap.",
     "productInfo": {
       "Type": "Rode wijn",
       "Wijnstijl": "Droog",
@@ -2094,6 +2119,7 @@ window.KPI_PRODUCTS = [
     "ean": "7290000024264",
     "image": "images/barkan-reserve-merlot.jpg",
     "isWine": true,
+    "warning": "Drink geen alcohol tijdens de zwangerschap.",
     "productInfo": {
       "Type": "Rode wijn",
       "Wijnstijl": "Droog",
@@ -2184,6 +2210,7 @@ window.KPI_PRODUCTS = [
     "ean": "087752030622",
     "image": "images/barkan-platinum-cabernet-sauvignon-zonder-schaduw.png",
     "isWine": true,
+    "warning": "Drink geen alcohol tijdens de zwangerschap.",
     "productInfo": {
       "Type": "Rode wijn",
       "Wijnstijl": "Droog",
@@ -2254,6 +2281,7 @@ window.KPI_PRODUCTS = [
     "ean": "9310489001773",
     "image": "images/7th-day-sacramental-kinor.jpg",
     "isWine": true,
+    "warning": "Drink geen alcohol tijdens de zwangerschap.",
     "productInfo": {
       "Type": "Rode wijn",
       "Wijnstijl": "Zoet",

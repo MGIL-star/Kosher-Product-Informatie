@@ -504,6 +504,7 @@ window.KPI_PRODUCTS = [
       }
     ],
     "alcoholLabel": "4,9% vol.",
+    "warning": "Drink geen alcohol tijdens de zwangerschap.",
     "nutritionUnit": "per 100 ml",
     "nutrition": {
       "Energie": "176 kJ / 42 kcal",
@@ -549,6 +550,7 @@ window.KPI_PRODUCTS = [
       }
     ],
     "alcoholLabel": "max. 0,5% vol.",
+    "warning": "Drink geen alcohol tijdens de zwangerschap.",
     "nutritionUnit": "per 330 ml",
     "nutrition": {
       "Energie": "377 kJ / 90 kcal",
