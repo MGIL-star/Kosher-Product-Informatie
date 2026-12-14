@@ -1030,6 +1030,47 @@ window.KPI_PRODUCTS = [
     ]
   },
   {
+    "id": 57,
+    "brand": "Nestlé",
+    "name": "Dunne Crackers met Rode Quinoa en Zaden",
+    "originalName": "Fitness Thin Multi Seeds Cracker",
+    "category": "Crackers",
+    "variant": "140 g",
+    "ean": "077544003828",
+    "barcodeSource": "Exportverpakking met overeenkomende naam, gewicht en zichtbare barcodeprefix; volledige UPC bevestigd via https://www.shoprite.com/sm/delivery/rsid/315/product/nestl-fitness-thin-multi-seeds-cracker-49-oz-id-00077544003828",
+    "ingredients": "Volkoren tarwemeel (31%), rijstmeel (26%), tarwebloem (17%), zonnebloemolie, volkoren rijstmeel (7%), tarwegluten, rijstzetmeel, gedroogde rode quinoa (2,5%), sesamzaad (2,5%), gist, nigellazaad (1,5%), zeezout, suiker, gedroogde knoflook, meelverbeteraar (natriummetabisulfiet).",
+    "ingredientsComplete": true,
+    "ingredientsSource": "Aangeleverde fysieke verpakking, 14 december 2026.",
+    "allergens": [
+      "Tarwe (gluten)",
+      "Sesam",
+      "Sulfieten"
+    ],
+    "mayContain": "Kan sesam, noten en soja bevatten.",
+    "warning": "Kan harde stukjes quinoa bevatten.",
+    "kosher": "Badatz Edah HaChareidis Jeruzalem",
+    "kosherLines": [
+      "Badatz Edah HaChareidis Jeruzalem",
+      "Hoofdrabbinaat Yokneam",
+      "Orthodox Union"
+    ],
+    "image": "images/fitness-thin-rode-quinoa-zaden-140g.webp",
+    "imageEdited": true,
+    "nutritionUnit": "per 100 g",
+    "nutritionSource": "Aangeleverde verpakking. Hoofdtabel per 100 g, natrium omgerekend uit 90 mg per portie van 22 g. Hoofdtabel vermeldt 1,0 g zout.",
+    "nutrition": {
+      "Energie": "1948 kJ / 464 kcal",
+      "Vetten": "17 g",
+      "Waarvan verzadigde vetzuren": "2 g",
+      "Koolhydraten": "63 g",
+      "Waarvan suikers": "6,6 g",
+      "Vezels": "5,5 g",
+      "Eiwitten": "12 g",
+      "Natrium": "409,09 mg",
+      "Zout": "1,02 g"
+    }
+  },
+  {
     "id": 15,
     "brand": "Elisha",
     "name": "Dunne Rijstwafels met Zout",

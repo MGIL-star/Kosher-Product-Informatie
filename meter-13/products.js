@@ -2051,6 +2051,123 @@ window.KPI_PRODUCTS = [
     "nutritionChecked": "2026-11-12"
   },
   {
+    "id": 125,
+    "name": "Fitness Meergranensnack met Milde Chili",
+    "ean": "7290112965707",
+    "kosher": "Badatz Edah HaChareidis Jeruzalem",
+    "image": "images/fitness-meergranen-chili-25g.webp",
+    "ingredients": "Volkoren maïsmeel (39%), zonnebloemolie, rijstmeel (15%), tarwemeel (bevat gluten) (15%), volkoren havermeel (bevat gluten) (11%), suiker, tarwezemelen (3,5%), zout, specerijen, gedroogde groenten (rode paprika, tomaat), gistextract, gedroogde gist, koolzaadolie, gedroogde citroen, specerijenextracten (peper, paprika).",
+    "brand": "Nestlé",
+    "category": "Zoute snacks",
+    "variant": "25 g",
+    "allergens": [
+      "Tarwe (gluten)",
+      "Haver (gluten)"
+    ],
+    "mayContain": "Kan soja en mosterd bevatten.",
+    "warning": "Jonge kinderen moeten deze snack zittend en onder toezicht van een volwassene eten.",
+    "kosherLines": [
+      "Badatz Edah HaChareidis Jeruzalem",
+      "Rabbinaat Sderot"
+    ],
+    "ingredientsComplete": true,
+    "ingredientsSource": "Aangeleverde fysieke verpakking, 14 december 2026.",
+    "imageEdited": true,
+    "nutritionUnit": "per 100 g",
+    "nutritionSource": "Tabel per 100 g op de aangeleverde verpakking.",
+    "nutrition": {
+      "Energie": "478 kcal",
+      "Vetten": "22,3 g",
+      "Waarvan verzadigde vetzuren": "2,5 g",
+      "Transvetten": "< 0,5 g",
+      "Cholesterol": "0 mg",
+      "Koolhydraten": "60 g",
+      "Waarvan suikers": "7 g",
+      "Vezels": "5,5 g",
+      "Eiwitten": "6,5 g",
+      "Natrium": "380 mg",
+      "Zout": "0,95 g"
+    }
+  },
+  {
+    "id": 126,
+    "name": "Fitness Meergranensnack met Kruiden",
+    "ean": "7290112965684",
+    "kosher": "Badatz Edah HaChareidis Jeruzalem",
+    "image": "images/fitness-meergranen-kruiden-25g.webp",
+    "ingredients": "Volkoren maïsmeel (39%), zonnebloemolie, rijstmeel (15%), tarwemeel (bevat gluten) (15%), volkoren havermeel (bevat gluten) (11%), suiker, tarwezemelen (3,5%), zout, specerijen, gedroogde groenten (tomaat, peterselieblad), gistextract, gedroogde gist, kruidenextracten (oregano, basilicum), olijfolie, gedroogde citroen.",
+    "brand": "Nestlé",
+    "category": "Zoute snacks",
+    "variant": "25 g",
+    "allergens": [
+      "Tarwe (gluten)",
+      "Haver (gluten)"
+    ],
+    "mayContain": "Kan soja en mosterd bevatten.",
+    "warning": "Jonge kinderen moeten deze snack zittend en onder toezicht van een volwassene eten.",
+    "kosherLines": [
+      "Badatz Edah HaChareidis Jeruzalem",
+      "Rabbinaat Sderot"
+    ],
+    "ingredientsComplete": true,
+    "ingredientsSource": "Aangeleverde fysieke verpakking, 14 december 2026.",
+    "imageEdited": true,
+    "nutritionUnit": "per 100 g",
+    "nutritionSource": "Tabel per 100 g op de aangeleverde verpakking.",
+    "nutrition": {
+      "Energie": "478 kcal",
+      "Vetten": "22,3 g",
+      "Waarvan verzadigde vetzuren": "2,5 g",
+      "Transvetten": "< 0,5 g",
+      "Cholesterol": "0 mg",
+      "Koolhydraten": "60 g",
+      "Waarvan suikers": "7 g",
+      "Vezels": "5,5 g",
+      "Eiwitten": "6,5 g",
+      "Natrium": "380 mg",
+      "Zout": "0,95 g"
+    }
+  },
+  {
+    "id": 127,
+    "name": "Fitness Meergranensnack met Zeezout en Peper",
+    "ean": "7290112965660",
+    "kosher": "Badatz Edah HaChareidis Jeruzalem",
+    "image": "images/fitness-meergranen-zeezout-peper-25g.webp",
+    "ingredients": "Volkoren maïsmeel (39%), zonnebloemolie, rijstmeel (15%), tarwemeel (bevat gluten) (14%), volkoren havermeel (bevat gluten) (10%), suiker, tarwezemelen (3,5%), zout, zwarte peper, gistextract, gedroogde gist, koolzaadolie, extract van zwarte peper.",
+    "brand": "Nestlé",
+    "category": "Zoute snacks",
+    "variant": "25 g",
+    "allergens": [
+      "Tarwe (gluten)",
+      "Haver (gluten)"
+    ],
+    "mayContain": "Kan soja en mosterd bevatten.",
+    "warning": "Jonge kinderen moeten deze snack zittend en onder toezicht van een volwassene eten.",
+    "kosherLines": [
+      "Badatz Edah HaChareidis Jeruzalem",
+      "Rabbinaat Sderot"
+    ],
+    "ingredientsComplete": true,
+    "ingredientsSource": "Aangeleverde fysieke verpakking, 14 december 2026.",
+    "imageEdited": true,
+    "nutritionUnit": "per 100 g",
+    "nutritionSource": "Tabel per 100 g op de aangeleverde verpakking.",
+    "nutrition": {
+      "Energie": "478 kcal",
+      "Vetten": "22,3 g",
+      "Waarvan verzadigde vetzuren": "2,5 g",
+      "Transvetten": "< 0,5 g",
+      "Cholesterol": "0 mg",
+      "Koolhydraten": "60 g",
+      "Waarvan suikers": "7 g",
+      "Vezels": "5,5 g",
+      "Eiwitten": "6,5 g",
+      "Natrium": "380 mg",
+      "Zout": "0,95 g"
+    }
+  },
+  {
     "id": 111,
     "brand": "Elisha",
     "name": "Sprinkles Geel",
@@ -3005,3 +3122,19 @@ for (const product of window.KPI_PRODUCTS) {
   const index = products.findIndex(product => product.id === 42);
   products.splice(index + 1, 0, ...added);
 })();
+
+// Schapfoto 14 december 2026. Volg de planken van links naar rechts en behoud lege plekken bij hun productfamilie.
+{
+  const shelfOrder = [
+    1, 6, 3, 9, 12,
+    15, 18, 21, 24, 27, 30,
+    33, 36, 39, 42, 76,
+    64, 61, 55, 58, 124, 123, 52, 49, 45,
+    79, 82, 85, 88, 91, 122, 97, 94,
+    74, 72, 67, 70, 125, 126, 127,
+    111, 113, 114, 115, 116, 117, 118, 119,
+    100, 102, 120, 121, 105, 107
+  ];
+  const shelfRank = new Map(shelfOrder.map((id, index) => [id, index]));
+  window.KPI_PRODUCTS.sort((a, b) => (shelfRank.get(a.id) ?? Infinity) - (shelfRank.get(b.id) ?? Infinity));
+}
