@@ -1782,34 +1782,13 @@ window.KPI_PRODUCTS = [
     ],
     "mayContain": "Kan soja, mosterd, hazelnoten, pinda’s en amandelen bevatten.",
     "kosher": "Badatz Edah Hachareidis",
-    "image": "images/product-85-supplied.png",
+    "image": "images/product-85-sesamcocktail.webp",
     "sourcePhotos": [
       "85.jpg",
       "86.jpg",
       "87.jpg"
     ],
     "productInfo": {},
-    "imagePresentation": {
-      "corners": [
-        [
-          0.255,
-          0.056666666666666664
-        ],
-        [
-          0.795,
-          0.056666666666666664
-        ],
-        [
-          0.795,
-          0.9416666666666667
-        ],
-        [
-          0.255,
-          0.9416666666666667
-        ]
-      ],
-      "aspectRatio": 0.6101694915254238
-    },
     "nutrition": {
       "Energie": "2159 kJ / 516 kcal",
       "Vetten": "25,1 g",
