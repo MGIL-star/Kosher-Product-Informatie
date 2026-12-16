@@ -2898,3 +2898,144 @@ window.KPI_PRODUCTS = [
  const index=window.KPI_PRODUCTS.findIndex(p=>p.id===19);
  window.KPI_PRODUCTS.splice(index+1,0,product);
 }());
+
+// Schapvolgorde van de aangeleverde foto.
+(() => {
+  const products = window.KPI_PRODUCTS;
+  const additions = [
+    {
+      "id": 49,
+      "brand": "Ayeka",
+      "name": "Instant Noedels met Rundvleessmaak",
+      "variant": "68 g",
+      "ean": "3770021861610",
+      "ingredients": "noedels (85%) (tarwebloem, palmolie, cassavezetmeel, zout, stabilisatoren (guargom (E412), xanthaangom (E415), natriumtripolyfosfaat (E451), natriumhexametafosfaat (E452), tetranatriumpyrofosfaat (E450))), kruidenmengsel (10%) (zout, smaakversterker (mononatriumglutamaat (E621)), suiker, kunstmatig rundvleesaroma, knoflookpoeder, zwartepeperpoeder, gemberpoeder, uienpoeder, sojasauspoeder, smaakversterker (E635), maltodextrine, kleurstof (karamel (E150d))), gedroogde groenten (5%) (wortel, kool, lente-ui).",
+      "allergens": [
+        "Tarwe (gluten)",
+        "Soja"
+      ],
+      "mayContain": "Kan sesam en selderij bevatten.",
+      "kosher": "Rabbi M. Weissmandl Nitra Monsey",
+      "image": "images/ayeka-rundvlees.webp",
+      "imageEdited": true,
+      "nutritionUnit": "per 100 g",
+      "nutrition": {
+        "Energie": "1913 kJ / 457 kcal",
+        "Vetten": "18,2 g",
+        "Waarvan verzadigde vetzuren": "8,4 g",
+        "Transvetten": "0 g",
+        "Cholesterol": "0 mg",
+        "Natrium": "1600 mg",
+        "Zout": "4 g",
+        "Koolhydraten": "57,4 g",
+        "Waarvan suikers": "2,35 g",
+        "Vezels": "3,24 g",
+        "Eiwitten": "12,79 g"
+      }
+    },
+    {
+      "id": 50,
+      "brand": "Ayeka",
+      "name": "Instant Noedels met Champignonsmaak",
+      "variant": "68 g",
+      "ean": "3760448240075",
+      "ingredients": "noedels (58 g) (tarwebloem, palmolie, cassavezetmeel, zout, stabilisatoren (guargom (E412), xanthaangom (E415), natriumtripolyfosfaat (E451), natriumhexametafosfaat (E452), tetranatriumpyrofosfaat (E450))), kruidenmengsel (7 g) (zout, mononatriumglutamaat (E621), suiker, champignonpoeder, uienpoeder, sojasauspoeder, komijnpoeder, knoflookpoeder, wittepeperpoeder, gehydrolyseerd plantaardig eiwitpoeder, gistextract, steranijspoeder, smaakversterker (E635), maltodextrine), gedroogde groenten (3 g) (wortel, kool, lente-ui, champignongranulaat).",
+      "allergens": [
+        "Tarwe (gluten)",
+        "Soja"
+      ],
+      "mayContain": "Kan schaaldieren en selderij bevatten.",
+      "kosher": "Rabbi M. Weissmandl Nitra Monsey",
+      "image": "images/ayeka-champignons.webp",
+      "imageEdited": true,
+      "nutritionUnit": "per 100 g",
+      "nutrition": {
+        "Energie": "1700 kJ / 406 kcal",
+        "Vetten": "16,5 g",
+        "Waarvan verzadigde vetzuren": "8,7 g",
+        "Transvetten": "0 g",
+        "Cholesterol": "0 mg",
+        "Natrium": "1650 mg",
+        "Zout": "4,13 g",
+        "Koolhydraten": "52,65 g",
+        "Waarvan suikers": "2 g",
+        "Vezels": "3,82 g",
+        "Eiwitten": "11,32 g"
+      }
+    },
+    {
+      "id": 51,
+      "brand": "Ayeka",
+      "name": "Instant Noedels met Kipsmaak",
+      "variant": "5 × 75 g (375 g)",
+      "ean": "3760448240198",
+      "ingredients": "noedels (70 g) (tarwebloem, palmolie, cassavezetmeel, zout, stabilisatoren (guargom (E412), xanthaangom (E415), natriumtripolyfosfaat (E451), natriumhexametafosfaat (E452), tetranatriumpyrofosfaat (E450))), kruidenmengsel (5 g) (zout, suiker, mononatriumglutamaat (E621), maltodextrine, gistextract, uienpoeder, smaakversterker (E635), knoflookpoeder, peperpoeder, gemberpoeder, kunstmatig kiparoma, kerriepoeder, kurkumapoeder).",
+      "allergens": [
+        "Tarwe (gluten)",
+        "Soja"
+      ],
+      "mayContain": "Kan sesam en selderij bevatten.",
+      "kosher": "Rabbi M. Weissmandl Nitra Monsey",
+      "image": "images/ayeka-kip-multipack.webp",
+      "imageEdited": true,
+      "nutritionUnit": "per 100 g",
+      "nutrition": {
+        "Energie": "1852,12 kJ / 442,67 kcal",
+        "Vetten": "18,67 g",
+        "Waarvan verzadigde vetzuren": "8,4 g",
+        "Transvetten": "0 g",
+        "Cholesterol": "0 mg",
+        "Zout": "4,65 g",
+        "Koolhydraten": "54,27 g",
+        "Waarvan suikers": "2,27 g",
+        "Vezels": "3,47 g",
+        "Eiwitten": "12,53 g"
+      }
+    }
+  ];
+  const chicken = products.find(product => product.id === 37);
+  const vegetable = products.find(product => product.id === 38);
+  products.splice(products.indexOf(chicken), 1);
+  products.splice(products.indexOf(vegetable), 1);
+  const milk = products.findIndex(product => product.id === 39);
+  products.splice(milk + 1, 0, additions[0], chicken, additions[1], vegetable, additions[2]);
+})();
+
+
+// Schapvolgorde van de aangeleverde foto.
+(() => {
+  const products = window.KPI_PRODUCTS;
+  const index = products.findIndex(product => product.id === 47);
+  products.splice(index + 1, 0, ...[
+    {
+      "id": 52,
+      "brand": "Davidovich",
+      "name": "Ronde Ptitim",
+      "variant": "500 g",
+      "category": "Pasta en couscous",
+      "ean": "7290004762063",
+      "ingredients": "Wit tarwemeel (gluten), water.",
+      "allergens": [
+        "Tarwe (gluten)"
+      ],
+      "mayContain": "Kan soja, sesam, amandelen, pecannoten en walnoten bevatten.",
+      "kosher": "Badatz Edah HaChareidis Jeruzalem / Rabbinaat Kirjat Ata",
+      "kosherLines": [
+        "Badatz Edah HaChareidis Jeruzalem",
+        "Rabbinaat Kirjat Ata"
+      ],
+      "nutrition": {
+        "Energie": "390 kcal",
+        "Vetten": "1,7 g",
+        "Natrium": "11 mg",
+        "Zout": "0,03 g",
+        "Koolhydraten": "81 g",
+        "Waarvan suikers": "2,7 g",
+        "Eiwitten": "10,8 g"
+      },
+      "image": "images/davidovich-ronde-ptitim.webp",
+      "imageEdited": true,
+      "nutritionUnit": "per 100 g"
+    }
+  ]);
+})();

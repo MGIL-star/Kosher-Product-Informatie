@@ -3088,3 +3088,41 @@ window.KPI_PRODUCTS = window.KPI_PRODUCTS.filter(product => product.id !== 32);
   "nutritionChecked": "2026-12-04"
 });
 })();
+
+
+// Schapvolgorde van de aangeleverde foto.
+(() => {
+  const products = window.KPI_PRODUCTS;
+  const index = products.findIndex(product => product.id === 2);
+  products.splice(index + 1, 0, ...[
+    {
+      "id": 60,
+      "brand": "Al Arz",
+      "name": "Fine Tahini in Knijpfles",
+      "variant": "311 g",
+      "category": "Tahini",
+      "ean": "7290001216729",
+      "kosher": "Badatz Edah HaChareidis Jeruzalem",
+      "ingredients": "Geroosterd sesamzaad.",
+      "allergens": [
+        "Sesam"
+      ],
+      "nutrition": {
+        "Energie": "666,67 kcal",
+        "Vetten": "60 g",
+        "Waarvan verzadigde vetzuren": "10 g",
+        "Natrium": "183,33 mg",
+        "Zout": "0,46 g",
+        "Koolhydraten": "3,33 g",
+        "Vezels": "6,67 g",
+        "Eiwitten": "23,33 g",
+        "Calcium": "133,33 mg",
+        "IJzer": "7,67 mg",
+        "Kalium": "480 mg"
+      },
+      "image": "images/al-arz-fine-tahini.webp",
+      "imageEdited": true,
+      "nutritionUnit": "per 100 g"
+    }
+  ]);
+})();

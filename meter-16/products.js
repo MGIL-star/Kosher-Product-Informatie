@@ -3423,3 +3423,246 @@ window.KPI_PRODUCTS = [
 for (const product of window.KPI_PRODUCTS) {
   if ([48, 49, 50, 51, 52].includes(product.id)) product.temporarilyHidden = true;
 }
+
+
+// Schapvolgorde van de aangeleverde foto.
+(() => {
+  const products = window.KPI_PRODUCTS;
+  const index = products.findIndex(product => product.id === 16);
+  products.splice(index, 0, ...[
+    {
+      "brand": "Aluma",
+      "name": "Boekweitwafels met Linzen",
+      "variant": "160 g",
+      "ean": "7290013116062",
+      "ingredients": "Boekweit (87,4%), linzen (rode, groene en zwarte) (12%), zeezout.",
+      "allergens": [],
+      "mayContain": "Kan amandelen, andere noten en sesam bevatten. Kan ook sporen van nigellazaad, lijnzaad, chiazaad en zwarte linzen bevatten.",
+      "kosherLines": [
+        "Badatz Edah HaChareidis Jeruzalem",
+        "Rabbinaat Mateh Yehuda",
+        "Badatz Beit Yosef"
+      ],
+      "nutritionUnit": "per 100 g",
+      "nutrition": {
+        "Energie": "391 kcal",
+        "Vetten": "2,5 g",
+        "Waarvan verzadigde vetzuren": "0,6 g",
+        "Transvetten": "< 0,5 g",
+        "Cholesterol": "0 mg",
+        "Natrium": "250 mg",
+        "Zout": "0,63 g",
+        "Koolhydraten": "72 g",
+        "Waarvan suikers": "0 g",
+        "Vezels": "12 g",
+        "Eiwitten": "14 g"
+      },
+      "image": "images/aluma-7290013116062.webp",
+      "id": 53,
+      "category": "Wafels en maïssnacks",
+      "kosher": "Badatz Edah HaChareidis Jeruzalem / Rabbinaat Mateh Yehuda / Badatz Beit Yosef",
+      "imageEdited": true
+    },
+    {
+      "brand": "Aluma",
+      "name": "Boekweitwafels Natriumarm",
+      "variant": "160 g",
+      "ean": "7290013116031",
+      "ingredients": "Boekweit (100%).",
+      "allergens": [],
+      "mayContain": "Kan amandelen, andere noten en sesam bevatten. Kan ook sporen van nigellazaad, lijnzaad, chiazaad en zwarte linzen bevatten.",
+      "kosherLines": [
+        "Badatz Edah HaChareidis Jeruzalem",
+        "Rabbinaat Mateh Yehuda",
+        "Badatz Beit Yosef"
+      ],
+      "nutritionUnit": "per 100 g",
+      "nutrition": {
+        "Energie": "399 kcal",
+        "Vetten": "2,6 g",
+        "Waarvan verzadigde vetzuren": "0,6 g",
+        "Transvetten": "< 0,5 g",
+        "Cholesterol": "0 mg",
+        "Natrium": "5 mg",
+        "Zout": "0,01 g",
+        "Koolhydraten": "75 g",
+        "Waarvan suikers": "0 g",
+        "Vezels": "12 g",
+        "Eiwitten": "13 g"
+      },
+      "image": "images/aluma-7290013116031.webp",
+      "id": 54,
+      "category": "Wafels en maïssnacks",
+      "kosher": "Badatz Edah HaChareidis Jeruzalem / Rabbinaat Mateh Yehuda / Badatz Beit Yosef",
+      "imageEdited": true
+    },
+    {
+      "brand": "Aluma",
+      "name": "Boekweitwafels met Amandelen",
+      "variant": "160 g",
+      "ean": "7290013116048",
+      "ingredients": "Boekweit (97,4%), amandelen (2%), zeezout.",
+      "allergens": [
+        "Amandelen"
+      ],
+      "mayContain": "Kan andere noten en sesam bevatten. Kan ook sporen van nigellazaad, lijnzaad, chiazaad en zwarte linzen bevatten.",
+      "kosherLines": [
+        "Badatz Edah HaChareidis Jeruzalem",
+        "Rabbinaat Mateh Yehuda",
+        "Badatz Beit Yosef"
+      ],
+      "warning": "Bevat stukjes amandel. Toezicht van een volwassene is vereist bij het eten door kinderen jonger dan 5 jaar.",
+      "nutritionUnit": "per 100 g",
+      "nutrition": {
+        "Energie": "400 kcal",
+        "Vetten": "3,5 g",
+        "Waarvan verzadigde vetzuren": "0,66 g",
+        "Transvetten": "< 0,5 g",
+        "Cholesterol": "0 mg",
+        "Natrium": "250 mg",
+        "Zout": "0,63 g",
+        "Koolhydraten": "73 g",
+        "Waarvan suikers": "0 g",
+        "Vezels": "12 g",
+        "Eiwitten": "13 g"
+      },
+      "image": "images/aluma-7290013116048.webp",
+      "id": 55,
+      "category": "Wafels en maïssnacks",
+      "kosher": "Badatz Edah HaChareidis Jeruzalem / Rabbinaat Mateh Yehuda / Badatz Beit Yosef",
+      "imageEdited": true
+    },
+    {
+      "brand": "Aluma",
+      "name": "Licht Gezouten Boekweitwafels",
+      "variant": "160 g",
+      "ean": "7290013116024",
+      "ingredients": "Boekweit (99,4%), zeezout.",
+      "allergens": [],
+      "mayContain": "Kan amandelen, andere noten en sesam bevatten. Kan ook sporen van nigellazaad, lijnzaad, chiazaad en zwarte linzen bevatten.",
+      "kosherLines": [
+        "Badatz Edah HaChareidis Jeruzalem",
+        "Rabbinaat Mateh Yehuda",
+        "Badatz Beit Yosef"
+      ],
+      "nutritionUnit": "per 100 g",
+      "nutrition": {
+        "Energie": "399 kcal",
+        "Vetten": "2,6 g",
+        "Waarvan verzadigde vetzuren": "0,6 g",
+        "Transvetten": "< 0,5 g",
+        "Cholesterol": "0 mg",
+        "Natrium": "250 mg",
+        "Zout": "0,63 g",
+        "Koolhydraten": "75 g",
+        "Waarvan suikers": "0 g",
+        "Vezels": "12 g",
+        "Eiwitten": "13 g"
+      },
+      "image": "images/aluma-7290013116024.webp",
+      "id": 56,
+      "category": "Wafels en maïssnacks",
+      "kosher": "Badatz Edah HaChareidis Jeruzalem / Rabbinaat Mateh Yehuda / Badatz Beit Yosef",
+      "imageEdited": true
+    },
+    {
+      "brand": "Aluma",
+      "name": "Licht Gezouten Mini Maïsdriehoekjes",
+      "variant": "40 g",
+      "ean": "7290013116154",
+      "ingredients": "Maïs (99%), zeezout (1%).",
+      "allergens": [],
+      "mayContain": "Kan amandelen, andere noten en sesam bevatten.",
+      "kosherLines": [
+        "Badatz Edah HaChareidis Jeruzalem",
+        "Rabbinaat Mateh Yehuda",
+        "Badatz Beit Yosef"
+      ],
+      "nutritionUnit": "per 100 g",
+      "nutrition": {
+        "Energie": "388 kcal",
+        "Vetten": "0,6 g",
+        "Natrium": "380 mg",
+        "Zout": "0,95 g",
+        "Koolhydraten": "86 g",
+        "Waarvan suikers": "0 g",
+        "Vezels": "2,3 g",
+        "Eiwitten": "8,4 g"
+      },
+      "image": "images/aluma-7290013116154.webp",
+      "id": 57,
+      "category": "Wafels en maïssnacks",
+      "kosher": "Badatz Edah HaChareidis Jeruzalem / Rabbinaat Mateh Yehuda / Badatz Beit Yosef",
+      "imageEdited": true
+    },
+    {
+      "brand": "Aluma",
+      "name": "Mini Maïsdriehoekjes met Amandelen",
+      "variant": "40 g",
+      "ean": "7290019116165",
+      "ingredients": "Maïs (96%), amandelen (3%), zeezout.",
+      "allergens": [
+        "Amandelen"
+      ],
+      "mayContain": "Kan andere noten en sesam bevatten.",
+      "kosherLines": [
+        "Badatz Edah HaChareidis Jeruzalem",
+        "Rabbinaat Mateh Yehuda",
+        "Badatz Beit Yosef"
+      ],
+      "nutritionUnit": "per 100 g",
+      "nutrition": {
+        "Energie": "389 kcal",
+        "Vetten": "1,6 g",
+        "Natrium": "380 mg",
+        "Zout": "0,95 g",
+        "Koolhydraten": "83 g",
+        "Waarvan suikers": "0 g",
+        "Vezels": "3,1 g",
+        "Eiwitten": "9,1 g"
+      },
+      "image": "images/aluma-7290019116165.webp",
+      "id": 58,
+      "category": "Wafels en maïssnacks",
+      "kosher": "Badatz Edah HaChareidis Jeruzalem / Rabbinaat Mateh Yehuda / Badatz Beit Yosef",
+      "imageEdited": true
+    },
+    {
+      "brand": "Aluma",
+      "name": "Mini Maïsdriehoekjes met Sesam",
+      "variant": "40 g",
+      "ean": "7290013116178",
+      "ingredients": "Maïs (96%), sesam (3%), zeezout.",
+      "allergens": [
+        "Sesam"
+      ],
+      "mayContain": "Kan amandelen en andere noten bevatten. Kan ook sporen van nigellazaad, lijnzaad, chiazaad en zwarte linzen bevatten.",
+      "kosherLines": [
+        "Badatz Edah HaChareidis Jeruzalem",
+        "Rabbinaat Mateh Yehuda",
+        "Badatz Beit Yosef"
+      ],
+      "nutritionUnit": "per 100 g",
+      "nutrition": {
+        "Energie": "397 kcal",
+        "Vetten": "3,1 g",
+        "Waarvan verzadigde vetzuren": "0,9 g",
+        "Transvetten": "< 0,5 g",
+        "Cholesterol": "0 mg",
+        "Natrium": "380 mg",
+        "Zout": "0,95 g",
+        "Koolhydraten": "82 g",
+        "Waarvan suikers": "0 g",
+        "Vezels": "2,7 g",
+        "Eiwitten": "9 g"
+      },
+      "image": "images/aluma-7290013116178.webp",
+      "id": 59,
+      "category": "Wafels en maïssnacks",
+      "kosher": "Badatz Edah HaChareidis Jeruzalem / Rabbinaat Mateh Yehuda / Badatz Beit Yosef",
+      "imageEdited": true
+    }
+  ]);
+})();
+
+window.KPI_PRODUCTS.find(product => product.id === 36).temporarilyHidden = true;

@@ -3075,3 +3075,79 @@ for (const product of window.KPI_PRODUCTS) {
   const shelfRank = new Map(shelfOrder.map((id, index) => [id, index]));
   window.KPI_PRODUCTS.sort((a, b) => (shelfRank.get(a.id) ?? Infinity) - (shelfRank.get(b.id) ?? Infinity));
 }
+
+
+// Schapvolgorde van de aangeleverde foto.
+(() => {
+  const products = window.KPI_PRODUCTS;
+  const index = products.findIndex(product => product.id === 42);
+  products.splice(index + 1, 0, ...[
+    {
+      "id": 128,
+      "brand": "Beigel & Beigel",
+      "name": "Cracker Crisps met Zure Room en Uiensmaak",
+      "variant": "60 g",
+      "category": "Crackers",
+      "ean": "084685000609",
+      "ingredients": "tarwebloem, gedroogde aardappelvlokken, palmolie, maïszetmeel (genetisch gemodificeerd), rijstmeel, zout, havervezels, suiker, gerstemoutextract, aroma’s (soja), rijsmiddelen (E500(ii), E503(ii)), emulgator (koolzaadlecithine), smaakversterkers (E621, E631, E627), kleurstof (bètacaroteen).",
+      "allergens": [
+        "Tarwe (gluten)",
+        "Haver (gluten)",
+        "Gerst (gluten)",
+        "Soja"
+      ],
+      "mayContain": "Kan pinda’s, amandelen, hazelnoten, sesamzaad en mosterd bevatten.",
+      "kosherLines": [
+        "OU (Orthodox Union)",
+        "Rabbinaat Safed"
+      ],
+      "kosher": "OU (Orthodox Union) / Rabbinaat Safed",
+      "nutrition": {
+        "Energie": "2035 kJ / 486 kcal",
+        "Vetten": "24 g",
+        "Waarvan verzadigde vetzuren": "10 g",
+        "Koolhydraten": "59 g",
+        "Waarvan suikers": "7 g",
+        "Eiwitten": "7,5 g",
+        "Zout": "2,5 g"
+      },
+      "image": "images/nash-nush-zure-room-ui-60g.webp",
+      "imageEdited": true,
+      "nutritionUnit": "per 100 g"
+    },
+    {
+      "id": 129,
+      "brand": "Beigel & Beigel",
+      "name": "Dag Dag Gezouten Visvormige Crackers",
+      "variant": "50 g",
+      "category": "Crackers",
+      "ean": "7290116536415",
+      "ingredients": "tarwebloem (gluten), plantaardige olie, glucosestroop, gerstemout (gluten), suiker, zout, gist, emulgator (E472e).",
+      "allergens": [
+        "Tarwe (gluten)",
+        "Gerst (gluten)"
+      ],
+      "mayContain": "Kan haver (gluten), soja, sesam, mosterd, hazelnoten, pinda’s en amandelen bevatten.",
+      "kosherLines": [
+        "Badatz Edah Hachareidis"
+      ],
+      "kosher": "Badatz Edah Hachareidis",
+      "nutrition": {
+        "Energie": "459 kcal",
+        "Vetten": "14,9 g",
+        "Waarvan verzadigde vetzuren": "6,8 g",
+        "Transvetten": "< 0,5 g",
+        "Cholesterol": "0 mg",
+        "Natrium": "606 mg",
+        "Zout": "1,52 g",
+        "Koolhydraten": "70,7 g",
+        "Waarvan suikers": "4,3 g",
+        "Eiwitten": "10,4 g"
+      },
+      "warning": "Aanbevolen wordt dat jonge kinderen dit product onder toezicht van een volwassene eten.",
+      "image": "images/dag-dag-50g.webp",
+      "imageEdited": true,
+      "nutritionUnit": "per 100 g"
+    }
+  ]);
+})();

@@ -1048,3 +1048,347 @@ window.KPI_PRODUCTS = [
     }
   }
 ];
+
+// Schapvolgorde van de aangeleverde foto.
+(() => {
+  const additions = [
+    {
+      "brand": "Golden Cookies",
+      "variant": "400 g",
+      "category": "Cake",
+      "ingredients": "Tarwemeel (bevat gluten), water, geraffineerde sojaolie, witte suiker, gepasteuriseerd eipoeder, cacaopoeder, maïszetmeel, emulgatoren (E481, E471), stabilisatoren (xanthaangom, polydextrose), bevochtigingsmiddel (E422), zout, rijsmiddelen (natriumbicarbonaat, natriumzuurpyrofosfaat, E341i), conserveermiddelen (E202, E200), zuurteregelaars (E300, E330), natuurlijke en kunstmatige aroma’s.",
+      "allergens": [
+        "Tarwe (gluten)",
+        "Soja",
+        "Ei"
+      ],
+      "mayContain": "Kan gerst (gluten), rogge (gluten), haver (gluten), sesam, walnoten, amandelen, paranoten, cashewnoten, kastanjes, hazelnoten, kokosnoot, macadamianoten, pecannoten, pijnboompitten, pistachenoten, pinda’s en sulfieten bevatten.",
+      "kosherLines": [
+        "Badatz Edah HaChareidis Jeruzalem",
+        "Rabbinaat Mateh Yehuda"
+      ],
+      "nutritionUnit": "per 100 g",
+      "nutrition": {
+        "Energie": "407 kcal",
+        "Vetten": "23 g",
+        "Waarvan verzadigde vetzuren": "3,5 g",
+        "Transvetten": "< 0,5 g",
+        "Cholesterol": "74 mg",
+        "Natrium": "58 mg",
+        "Zout": "0,15 g",
+        "Koolhydraten": "45 g",
+        "Waarvan suikers": "26 g",
+        "Vezels": "1 g",
+        "Eiwitten": "5 g"
+      },
+      "name": "Cake met Chocoladesmaak",
+      "ean": "7290010473229",
+      "image": "images/golden-cookies-chocolade.webp",
+      "id": 36,
+      "imageEdited": true,
+      "kosher": "Badatz Edah HaChareidis Jeruzalem / Rabbinaat Mateh Yehuda"
+    },
+    {
+      "brand": "Golden Cookies",
+      "variant": "400 g",
+      "category": "Cake",
+      "ingredients": "Tarwemeel (bevat gluten), water, geraffineerde sojaolie, witte suiker, gepasteuriseerd eipoeder, maïszetmeel, stukjes met chocoladesmaak (plantaardig vet (soja), suiker, cacaopoeder, cacaoboter, emulgator (E322), natuurlijke en kunstmatige aroma’s), emulgatoren (E481, E471), stabilisatoren (xanthaangom, polydextrose), bevochtigingsmiddel (E422), zout, rijsmiddelen (natriumbicarbonaat, natriumzuurpyrofosfaat, E341i), conserveermiddelen (E202, E200), zuurteregelaars (E300, E330), natuurlijke en kunstmatige aroma’s.",
+      "allergens": [
+        "Tarwe (gluten)",
+        "Soja",
+        "Ei"
+      ],
+      "mayContain": "Kan gerst (gluten), rogge (gluten), haver (gluten), sesam, walnoten, amandelen, paranoten, cashewnoten, kastanjes, hazelnoten, kokosnoot, macadamianoten, pecannoten, pijnboompitten, pistachenoten, pinda’s en sulfieten bevatten.",
+      "kosherLines": [
+        "Badatz Edah HaChareidis Jeruzalem",
+        "Rabbinaat Mateh Yehuda"
+      ],
+      "nutritionUnit": "per 100 g",
+      "nutrition": {
+        "Energie": "398 kcal",
+        "Vetten": "20,9 g",
+        "Waarvan verzadigde vetzuren": "3,9 g",
+        "Transvetten": "< 0,5 g",
+        "Cholesterol": "72 mg",
+        "Natrium": "51 mg",
+        "Zout": "0,13 g",
+        "Koolhydraten": "47,2 g",
+        "Waarvan suikers": "28,3 g",
+        "Vezels": "0,5 g",
+        "Eiwitten": "5 g"
+      },
+      "name": "Vanillecake met Chocoladestukjes",
+      "ean": "7290010473199",
+      "image": "images/golden-cookies-vanille-chips.webp",
+      "id": 37,
+      "imageEdited": true,
+      "kosher": "Badatz Edah HaChareidis Jeruzalem / Rabbinaat Mateh Yehuda"
+    },
+    {
+      "brand": "Golden Cookies",
+      "variant": "400 g",
+      "category": "Cake",
+      "ingredients": "Tarwemeel (bevat gluten), water, geraffineerde sojaolie, witte suiker, gepasteuriseerd eipoeder, maïszetmeel, emulgatoren (E481, E471), cacaopoeder, stabilisatoren (xanthaangom, polydextrose), bevochtigingsmiddel (E422), zout, rijsmiddelen (natriumbicarbonaat, natriumzuurpyrofosfaat, E341i), conserveermiddelen (E202, E200), zuurteregelaars (E300, E330), natuurlijke en kunstmatige aroma’s.",
+      "allergens": [
+        "Tarwe (gluten)",
+        "Soja",
+        "Ei"
+      ],
+      "mayContain": "Kan gerst (gluten), rogge (gluten), haver (gluten), sesam, walnoten, amandelen, paranoten, cashewnoten, kastanjes, hazelnoten, kokosnoot, macadamianoten, pecannoten, pijnboompitten, pistachenoten, pinda’s en sulfieten bevatten.",
+      "kosherLines": [
+        "Badatz Edah HaChareidis Jeruzalem",
+        "Rabbinaat Mateh Yehuda"
+      ],
+      "nutritionUnit": "per 100 g",
+      "nutrition": {
+        "Energie": "397 kcal",
+        "Vetten": "20,7 g",
+        "Waarvan verzadigde vetzuren": "3,5 g",
+        "Transvetten": "< 0,5 g",
+        "Cholesterol": "74 mg",
+        "Natrium": "53 mg",
+        "Zout": "0,13 g",
+        "Koolhydraten": "46,8 g",
+        "Waarvan suikers": "27,6 g",
+        "Vezels": "0,5 g",
+        "Eiwitten": "5 g"
+      },
+      "name": "Marmercake",
+      "ean": "7290010473205",
+      "image": "images/golden-cookies-marmer.webp",
+      "id": 38,
+      "imageEdited": true,
+      "kosher": "Badatz Edah HaChareidis Jeruzalem / Rabbinaat Mateh Yehuda"
+    },
+    {
+      "brand": "Golden Cookies",
+      "variant": "400 g",
+      "category": "Cake",
+      "ingredients": "Tarwemeel (bevat gluten), water, geraffineerde sojaolie, witte suiker, gepasteuriseerd eipoeder, maïszetmeel, emulgatoren (E481, E471), stabilisatoren (xanthaangom, polydextrose), bevochtigingsmiddel (E422), citroenzuur, zout, rijsmiddelen (natriumbicarbonaat, natriumpyrofosfaat, E341i), conserveermiddelen (E202, E200), zuurteregelaars (E300, E330), natuurlijke en kunstmatige aroma’s.",
+      "allergens": [
+        "Tarwe (gluten)",
+        "Soja",
+        "Ei"
+      ],
+      "mayContain": "Kan gerst (gluten), rogge (gluten), haver (gluten), sesam, walnoten, amandelen, paranoten, cashewnoten, kastanjes, hazelnoten, kokosnoot, macadamianoten, pecannoten, pijnboompitten, pistachenoten, pinda’s en sulfieten bevatten.",
+      "kosherLines": [
+        "Badatz Edah HaChareidis Jeruzalem",
+        "Rabbinaat Mateh Yehuda"
+      ],
+      "nutritionUnit": "per 100 g",
+      "nutrition": {
+        "Energie": "385 kcal",
+        "Vetten": "20,3 g",
+        "Waarvan verzadigde vetzuren": "3,5 g",
+        "Transvetten": "< 0,5 g",
+        "Cholesterol": "65 mg",
+        "Natrium": "51 mg",
+        "Zout": "0,13 g",
+        "Koolhydraten": "45,2 g",
+        "Waarvan suikers": "29,1 g",
+        "Vezels": "0,5 g",
+        "Eiwitten": "5 g"
+      },
+      "name": "Cake met Vanillesmaak",
+      "ean": "7290010473304",
+      "image": "images/golden-cookies-vanille.webp",
+      "id": 39,
+      "imageEdited": true,
+      "kosher": "Badatz Edah HaChareidis Jeruzalem / Rabbinaat Mateh Yehuda"
+    },
+    {
+      "brand": "Golden Cookies",
+      "variant": "400 g",
+      "category": "Cake",
+      "ingredients": "Tarwemeel (bevat gluten), water, geraffineerde sojaolie, witte suiker, gepasteuriseerd eipoeder, maïszetmeel, emulgatoren (E481, E471), stabilisatoren (xanthaangom, polydextrose), bevochtigingsmiddel (E422), citroenzuur, zout, rijsmiddelen (natriumbicarbonaat, natriumpyrofosfaat, E341i), conserveermiddelen (E202, E200), zuurteregelaars (E300, E330), natuurlijke en kunstmatige aroma’s.",
+      "allergens": [
+        "Tarwe (gluten)",
+        "Soja",
+        "Ei"
+      ],
+      "mayContain": "Kan gerst (gluten), rogge (gluten), haver (gluten), sesam, walnoten, amandelen, paranoten, cashewnoten, kastanjes, hazelnoten, kokosnoot, macadamianoten, pecannoten, pijnboompitten, pistachenoten, pinda’s en sulfieten bevatten.",
+      "kosherLines": [
+        "Badatz Edah HaChareidis Jeruzalem"
+      ],
+      "nutritionUnit": "per 100 g",
+      "nutrition": {
+        "Energie": "385 kcal",
+        "Vetten": "20,3 g",
+        "Waarvan verzadigde vetzuren": "3,5 g",
+        "Transvetten": "< 0,5 g",
+        "Cholesterol": "65 mg",
+        "Natrium": "51 mg",
+        "Zout": "0,13 g",
+        "Koolhydraten": "45,2 g",
+        "Waarvan suikers": "29,1 g",
+        "Vezels": "0,5 g",
+        "Eiwitten": "5 g"
+      },
+      "name": "Cake met Citroensmaak",
+      "ean": "7290010473243",
+      "image": "images/golden-cookies-citroen.webp",
+      "id": 40,
+      "imageEdited": true,
+      "kosher": "Badatz Edah HaChareidis Jeruzalem"
+    },
+    {
+      "brand": "Golden Cookies",
+      "variant": "400 g",
+      "category": "Cake",
+      "ingredients": "Tarwemeel (bevat gluten), water, geraffineerde sojaolie, witte suiker, gepasteuriseerd eipoeder, maïszetmeel, emulgatoren (E481, E471), stabilisatoren (xanthaangom, polydextrose), bevochtigingsmiddel (E422), citroenzuur, zout, rijsmiddelen (natriumbicarbonaat, natriumpyrofosfaat, E341i), conserveermiddelen (E202, E200), zuurteregelaars (E300, E330), natuurlijke en kunstmatige aroma’s.",
+      "allergens": [
+        "Tarwe (gluten)",
+        "Soja",
+        "Ei"
+      ],
+      "mayContain": "Kan gerst (gluten), rogge (gluten), haver (gluten), sesam, walnoten, amandelen, paranoten, cashewnoten, kastanjes, hazelnoten, kokosnoot, macadamianoten, pecannoten, pijnboompitten, pistachenoten, pinda’s en sulfieten bevatten.",
+      "kosherLines": [
+        "Badatz Edah HaChareidis Jeruzalem",
+        "Rabbinaat Mateh Yehuda"
+      ],
+      "nutritionUnit": "per 100 g",
+      "nutrition": {
+        "Energie": "385 kcal",
+        "Vetten": "20,3 g",
+        "Waarvan verzadigde vetzuren": "3,5 g",
+        "Transvetten": "< 0,5 g",
+        "Cholesterol": "65 mg",
+        "Natrium": "51 mg",
+        "Zout": "0,13 g",
+        "Koolhydraten": "45,2 g",
+        "Waarvan suikers": "29,1 g",
+        "Vezels": "0,5 g",
+        "Eiwitten": "5 g"
+      },
+      "name": "Cake met Sinaasappelsmaak",
+      "ean": "7290010473212",
+      "image": "images/golden-cookies-sinaasappel.webp",
+      "id": 41,
+      "imageEdited": true,
+      "kosher": "Badatz Edah HaChareidis Jeruzalem / Rabbinaat Mateh Yehuda"
+    },
+    {
+      "brand": "Golden Cookies",
+      "variant": "400 g",
+      "category": "Cake",
+      "ingredients": "Tarwemeel (bevat gluten), water, geraffineerde sojaolie, witte suiker, gepasteuriseerd eipoeder, gekonfijt fruit (blokjes sinaasappelschil, papaja, ananas, kers, conserveermiddel (zwaveldioxide), glucosestroop, zuurteregelaar (citroenzuur), kleurstof (tartrazine)), maïszetmeel, emulgatoren (E481, E471), stabilisatoren (xanthaangom, polydextrose), bevochtigingsmiddel (E422), citroenzuur, zout, rijsmiddelen (natriumbicarbonaat, natriumzuurpyrofosfaat, E341i), conserveermiddelen (E202, E200), zuurteregelaars (E300, E330), natuurlijke en kunstmatige aroma’s.",
+      "allergens": [
+        "Tarwe (gluten)",
+        "Soja",
+        "Ei",
+        "Sulfieten"
+      ],
+      "mayContain": "Kan gerst (gluten), rogge (gluten), haver (gluten), sesam, walnoten, amandelen, paranoten, cashewnoten, kastanjes, hazelnoten, kokosnoot, macadamianoten, pecannoten, pijnboompitten, pistachenoten en pinda’s bevatten.",
+      "kosherLines": [
+        "Badatz Edah HaChareidis Jeruzalem",
+        "Rabbinaat Mateh Yehuda"
+      ],
+      "nutritionUnit": "per 100 g",
+      "nutrition": {
+        "Energie": "397 kcal",
+        "Vetten": "20,7 g",
+        "Waarvan verzadigde vetzuren": "3,5 g",
+        "Transvetten": "< 0,5 g",
+        "Cholesterol": "74 mg",
+        "Natrium": "53 mg",
+        "Zout": "0,13 g",
+        "Koolhydraten": "46,8 g",
+        "Waarvan suikers": "27,6 g",
+        "Vezels": "0,5 g",
+        "Eiwitten": "5 g"
+      },
+      "name": "Engelse Fruitcake",
+      "ean": "7290010473236",
+      "image": "images/golden-cookies-fruit.webp",
+      "id": 42,
+      "imageEdited": true,
+      "kosher": "Badatz Edah HaChareidis Jeruzalem / Rabbinaat Mateh Yehuda"
+    },
+    {
+      "brand": "Golden Cookies",
+      "variant": "350 g",
+      "category": "Cake",
+      "ingredients": "Wit tarwemeel (bevat gluten), water, vulling met chocoladesmaak (40%) (witte suiker, geraffineerde sojaolie, cacaopoeder, cacaomassa, dadelpasta voor gebak, maïszetmeel, verdikkingsmiddelen (E1442, E1412, E460ii), stabilisatoren (E415, E412), zuurteregelaars (ascorbinezuur, citroenzuur, E327), aroma’s), margarine (water, plantaardig palmvet, emulgatoren (E471, E481, E477, E435, E475), stabilisator (E464), zuurteregelaars (E339ii, E331iii)), tafelzout, poedersuiker, bakpoeder (natriumbicarbonaat, natriumpyrofosfaat), conserveermiddel (E202).",
+      "allergens": [
+        "Tarwe (gluten)",
+        "Soja"
+      ],
+      "mayContain": "Kan noten, pinda’s, ei, sulfieten, sesam en kokosnoot bevatten.",
+      "kosherLines": [
+        "Badatz Edah HaChareidis Jeruzalem",
+        "Rabbinaat Mateh Yehuda"
+      ],
+      "nutritionUnit": "per 100 g",
+      "nutrition": {
+        "Energie": "435 kcal",
+        "Vetten": "21 g",
+        "Waarvan verzadigde vetzuren": "9 g",
+        "Transvetten": "< 0,5 g",
+        "Cholesterol": "< 2,5 mg",
+        "Natrium": "234 mg",
+        "Zout": "0,59 g",
+        "Koolhydraten": "54 g",
+        "Waarvan suikers": "24 g",
+        "Vezels": "1,5 g",
+        "Eiwitten": "5 g"
+      },
+      "name": "Rugelach met Chocoladesmaak",
+      "ean": "7290002769514",
+      "image": "images/golden-cookies-rugelach.webp",
+      "warning": "Verstikkingsgevaar voor kinderen jonger dan 5 jaar.",
+      "id": 43,
+      "imageEdited": true,
+      "kosher": "Badatz Edah HaChareidis Jeruzalem / Rabbinaat Mateh Yehuda"
+    },
+    {
+      "brand": "Elite",
+      "name": "Baflot Lange Wafels met Chocoladesmaak",
+      "variant": "200 g",
+      "category": "Wafels",
+      "ean": "7290107951104",
+      "ingredients": "Poedersuiker, tarwemeel (gluten), plantaardige oliën en vetten, mager cacaopoeder (3%), sojameel, emulgator (sojalecithine), aroma’s, rijsmiddel (E500ii), zout.",
+      "allergens": [
+        "Tarwe (gluten)",
+        "Hazelnoten",
+        "Soja"
+      ],
+      "kosherLines": [
+        "Badatz Edah HaChareidis Jeruzalem",
+        "Rabbinaat Beit Shemesh"
+      ],
+      "nutritionUnit": "per 100 g",
+      "nutrition": {
+        "Energie": "503 kcal",
+        "Vetten": "22 g",
+        "Waarvan verzadigde vetzuren": "10,5 g",
+        "Transvetten": "< 0,5 g",
+        "Cholesterol": "0 mg",
+        "Natrium": "103 mg",
+        "Zout": "0,26 g",
+        "Koolhydraten": "70 g",
+        "Waarvan suikers": "41 g",
+        "Eiwitten": "5 g"
+      },
+      "image": "images/elite-baflot.webp",
+      "id": 44,
+      "imageEdited": true,
+      "kosher": "Badatz Edah HaChareidis Jeruzalem / Rabbinaat Beit Shemesh"
+    }
+  ];
+
+  const existing = window.KPI_PRODUCTS;
+  const [chocolate, vanillaChips, marble, vanilla, lemon, orange, fruit, rugelach, baflot] = additions;
+  const byId = id => existing.find(product => product.id === id);
+  const babka = existing.find(product => product.id === 29 && product.brand === 'Rimon');
+  const milkChocolateLeaves = existing.find(product => product.id === 29 && product.brand === 'Gross & Co');
+  const shelfOrder = [
+    chocolate, vanillaChips, marble,
+    vanilla, lemon, orange, fruit,
+    rugelach, babka, byId(11), byId(10), byId(9),
+    byId(5), byId(6), byId(7), byId(4),
+    baflot, byId(12), byId(16), byId(17), byId(14), byId(15),
+    byId(18), byId(19), byId(21), byId(20), byId(22),
+    byId(33), milkChocolateLeaves, byId(31), byId(32), byId(34), byId(30)
+  ];
+  window.KPI_PRODUCTS = [...shelfOrder, ...existing.filter(product => !shelfOrder.includes(product))];
+})();

@@ -594,3 +594,57 @@ window.KPI_PRODUCTS = [
   product.nutrition = ordered;
  }
 }());
+
+
+// Schapvolgorde van de aangeleverde foto.
+(() => {
+  const products = window.KPI_PRODUCTS;
+  const index = products.findIndex(product => product.id === 20);
+  products.splice(index + 1, 0, ...[
+    {
+      "id": 36,
+      "brand": "Thai Coco",
+      "name": "Kokoswater",
+      "variant": "1L",
+      "category": "Dranken",
+      "ean": "8850227021140",
+      "ingredients": "Kokoswater (100%).",
+      "allergens": [],
+      "mayContain": "",
+      "warning": "",
+      "kosher": "OU (Parve)",
+      "sources": [],
+      "image": "../meter-16/images/thai-coco-coconut-water.png",
+      "imageOriginal": "images/imageOriginal/thai-coco-front.jpg",
+      "imageRetouched": true,
+      "englishName": "100% Coconut Water",
+      "ingredientsComplete": true,
+      "detailsPending": false,
+      "ingredientsSource": "Fysieke verpakking, aangeleverde foto’s.",
+      "supplementalLabelSource": {
+        "date": "2026-10-15",
+        "photos": [
+          "images/imageOriginal/thai-coco-back.jpg",
+          "images/imageOriginal/thai-coco-kosher-mark.jpg"
+        ]
+      },
+      "kosherStatus": "Parve",
+      "kosherLines": [
+        "OU (Parve)"
+      ],
+      "productInfo": {},
+      "nutrition": {
+        "Energie": "78 kJ / 18 kcal",
+        "Vetten": "0 g",
+        "Waarvan verzadigde vetzuren": "0 g",
+        "Koolhydraten": "4,4 g",
+        "Waarvan suikers": "2,5 g",
+        "Eiwitten": "0 g",
+        "Zout": "0,08 g"
+      },
+      "nutritionUnit": "per 100 ml",
+      "nutritionSource": "source-labels/20261114-sauzen-overig/17.jpg",
+      "nutritionChecked": "2026-11-14"
+    }
+  ]);
+})();

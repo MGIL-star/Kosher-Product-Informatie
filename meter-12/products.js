@@ -4458,3 +4458,80 @@ window.KPI_PRODUCTS = [
     "nutritionChecked": "2026-11-11"
   }
 ];
+
+// Schapvolgorde van de aangeleverde foto.
+(() => {
+  const products = window.KPI_PRODUCTS;
+  const additions = [
+    {
+      "brand": "Al Arz",
+      "name": "Halva met Chocolade en Vanillesmaak",
+      "variant": "300 g",
+      "ean": "7290001216125",
+      "ingredients": "Sesamtahin (51%), glucose, suiker, cacaopoeder (1%), emulgator (E471), schuimmiddel (zeepwortelextract), aroma (vanilline), zuurteregelaar (citroenzuur).",
+      "allergens": [
+        "Sesam"
+      ],
+      "mayContain": null,
+      "kosherLines": [
+        "Badatz Edah HaChareidis Jeruzalem",
+        "Regionaal Rabbinaat Emek Yizrael"
+      ],
+      "nutritionUnit": "per 100 g",
+      "nutrition": {
+        "Energie": "536 kcal",
+        "Vetten": "32,9 g",
+        "Waarvan verzadigde vetzuren": "6,1 g",
+        "Transvetten": "< 0,5 g",
+        "Cholesterol": "0 mg",
+        "Natrium": "110 mg",
+        "Zout": "0,28 g",
+        "Koolhydraten": "45,6 g",
+        "Waarvan suikers": "31 g",
+        "Vezels": "5,4 g",
+        "Eiwitten": "11,7 g"
+      },
+      "image": "images/al-arz-halva-chocolade-vanille.webp",
+      "id": 78,
+      "category": "Halva",
+      "imageEdited": true,
+      "kosher": "Badatz Edah HaChareidis Jeruzalem / Regionaal Rabbinaat Emek Yizrael"
+    },
+    {
+      "brand": "Al Arz",
+      "name": "Halva met Vanillesmaak",
+      "variant": "300 g",
+      "ean": "7290001216118",
+      "ingredients": "Sesamtahin (52%), glucose, suiker, emulgator (E471), schuimmiddel (zeepwortelextract), aroma (vanilline), zuurteregelaar (citroenzuur).",
+      "allergens": [
+        "Sesam"
+      ],
+      "mayContain": null,
+      "kosherLines": [
+        "Badatz Edah HaChareidis Jeruzalem",
+        "Regionaal Rabbinaat Emek Yizrael"
+      ],
+      "nutritionUnit": "per 100 g",
+      "nutrition": {
+        "Energie": "537 kcal",
+        "Vetten": "31,2 g",
+        "Waarvan verzadigde vetzuren": "5,6 g",
+        "Transvetten": "< 0,5 g",
+        "Cholesterol": "0 mg",
+        "Natrium": "130 mg",
+        "Zout": "0,33 g",
+        "Koolhydraten": "50,9 g",
+        "Waarvan suikers": "31,4 g",
+        "Vezels": "4 g",
+        "Eiwitten": "11,2 g"
+      },
+      "image": "images/al-arz-halva-vanille.webp",
+      "id": 79,
+      "category": "Halva",
+      "imageEdited": true,
+      "kosher": "Badatz Edah HaChareidis Jeruzalem / Regionaal Rabbinaat Emek Yizrael"
+    }
+  ];
+  const fingers = products.findIndex(product => product.id === 64);
+  products.splice(fingers + 1, 0, ...additions);
+})();
