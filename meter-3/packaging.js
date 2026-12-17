@@ -22,7 +22,7 @@
         image.src = variant.image;
         image.alt = variant.imageAlt;
         card.querySelector('.card-text strong').textContent = product.name + ' Sixpack';
-        card.querySelector('.card-text > span').textContent = variant.quantity + ' × ' + variant.unitContent;
+        card.querySelector('.card-text > span').textContent = variant.quantity + ' × ' + variant.unitContent + (product.alcoholLabel ? ' · ' + product.alcoholLabel : '');
         packagingCards.push({ productId: product.id, card });
         extra++;
       }
@@ -49,7 +49,7 @@
         image.src = selected.image;
         image.alt = selected.imageAlt;
         container.querySelector('#dialog-title').textContent = product.name + ' Sixpack';
-        container.querySelector('.dialog-heading > span').textContent = selected.quantity + ' × ' + selected.unitContent;
+        container.querySelector('.dialog-heading > span').textContent = selected.quantity + ' × ' + selected.unitContent + (product.alcoholLabel ? ' · ' + product.alcoholLabel : '');
       }
     }
   });

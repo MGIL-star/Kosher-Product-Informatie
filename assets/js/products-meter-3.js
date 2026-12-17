@@ -482,7 +482,7 @@ window.KPI_PRODUCTS = [
     "brand": "Goldstar",
     "name": "Donker Lagerbier Original",
     "englishName": "",
-    "variant": "330 ml",
+    "variant": "330 ml · 4,9% vol.",
     "category": "Dranken",
     "ingredients": "Water, gerstemout, hop.",
     "allergens": [
@@ -503,6 +503,7 @@ window.KPI_PRODUCTS = [
         "barcodeSource": "Op verzoek van gebruiker dezelfde barcode als de losse fles; geen afzonderlijk geverifieerde omverpakkingscode."
       }
     ],
+    "alcoholLabel": "4,9% vol.",
     "productInfo": { "Alcohol": "4,9% vol." },
     "warning": "Drink geen alcohol tijdens de zwangerschap.",
     "nutritionUnit": "per 100 ml",

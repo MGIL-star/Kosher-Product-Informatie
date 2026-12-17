@@ -3064,7 +3064,6 @@ window.KPI_PRODUCTS = window.KPI_PRODUCTS.filter(product => product.id !== 32);
   ],
   "image": "images/har-bracha-tahini-500g.png",
   "imageBounds": [0.20, 0.06, 0.80, 0.97],
-  "imageScale": 0.77,
   "imageEdited": true,
   "nutritionUnit": "per 100 g",
   "nutrition": {
@@ -3124,6 +3123,8 @@ window.KPI_PRODUCTS = window.KPI_PRODUCTS.filter(product => product.id !== 32);
         "Kalium": "480 mg"
       },
       "image": "images/al-arz-fine-tahini.webp",
+      "imageBounds": [0.313, 0.118, 0.690, 0.887],
+      "imageScale": 1.08,
       "imageEdited": true,
       "nutritionUnit": "per 100 g"
     }

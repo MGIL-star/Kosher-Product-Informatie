@@ -2455,13 +2455,7 @@ window.KPI_PRODUCTS = [
     "kosherVerification": "label",
     "imageSource": "Bestaande productfoto op verzoek recht van voren gemaakt met imagegen op 27 september 2026",
     "imageSourceChecked": "2026-09-27",
-    "imageFrame": {
-      "x": 0.1354723707664884,
-      "y": 0.17403708987161198,
-      "width": 0.7299465240641712,
-      "height": 0.6854493580599144,
-      "aspectRatio": 0.8522372528616025
-    },
+    "imageBounds": [0.0789, 0.1136, 0.9211, 0.9098],
     "imageEdited": true,
     "productSources": [
       "https://www.broadwaycandy.com/products/aye101",
@@ -2526,13 +2520,7 @@ window.KPI_PRODUCTS = [
     "kosherVerification": "label",
     "imageSource": "Bestaande productfoto op verzoek recht van voren gemaakt met imagegen op 27 september 2026",
     "imageSourceChecked": "2026-09-27",
-    "imageFrame": {
-      "x": 0.13279857397504458,
-      "y": 0.1718972895863053,
-      "width": 0.7344028520499108,
-      "height": 0.7039942938659058,
-      "aspectRatio": 0.8348530901722391
-    },
+    "imageBounds": [0.0798, 0.1144, 0.9193, 0.9106],
     "imageEdited": true,
     "productSources": [
       "https://www.broadwaycandy.com/products/aye103",
@@ -2917,7 +2905,7 @@ window.KPI_PRODUCTS = [
       "mayContain": "Kan sesam en selderij bevatten.",
       "kosher": "Rabbi M. Weissmandl Nitra Monsey",
       "image": "images/ayeka-rundvlees.webp",
-      "imageBounds": [0.069, 0.056, 0.930, 0.943],
+      "imageBounds": [0.0809, 0.0972, 0.9173, 0.9064],
       "imageEdited": true,
       "nutritionUnit": "per 100 g",
       "nutrition": {
@@ -2948,7 +2936,7 @@ window.KPI_PRODUCTS = [
       "mayContain": "Kan schaaldieren en selderij bevatten.",
       "kosher": "Rabbi M. Weissmandl Nitra Monsey",
       "image": "images/ayeka-champignons.webp",
-      "imageBounds": [0.064, 0.055, 0.937, 0.944],
+      "imageBounds": [0.0798, 0.1136, 0.9193, 0.9091],
       "imageEdited": true,
       "nutritionUnit": "per 100 g",
       "nutrition": {
@@ -2979,6 +2967,7 @@ window.KPI_PRODUCTS = [
       "mayContain": "Kan sesam en selderij bevatten.",
       "kosher": "Rabbi M. Weissmandl Nitra Monsey",
       "image": "images/ayeka-kip-multipack.webp",
+      "imageBounds": [0.103, 0.0519, 0.8955, 0.9559],
       "imageEdited": true,
       "nutritionUnit": "per 100 g",
       "nutrition": {

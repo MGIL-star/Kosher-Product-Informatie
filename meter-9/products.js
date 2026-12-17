@@ -370,6 +370,7 @@ window.KPI_PRODUCTS = [
     "kosher": "Badatz Edah HaChareidis (Parve)",
     "category": "Koekjes en wafels",
     "image": "images/12.png",
+    "imageScale": 0.90,
     "imageEdited": true,
     "productInfo": {},
     "sourcePhotos": [
@@ -377,42 +378,6 @@ window.KPI_PRODUCTS = [
       "source-labels/5ac1d14d-d612-4d18-8151-40dd96a902a8.jpg",
       "source-labels/9929488c-92f4-4ca1-8314-16a5f99a1cbe.jpg"
     ]
-  },
-  {
-    "id": 13,
-    "nutritionUnit": "per 100 g",
-    "nutrition": {
-      "Energie": "1952 kJ / 465 kcal",
-      "Vetten": "17,2 g",
-      "Waarvan verzadigde vetzuren": "9,9 g",
-      "Koolhydraten": "68,8 g",
-      "Waarvan suikers": "29,8 g",
-      "Vezels": "4,2 g",
-      "Eiwitten": "6,6 g",
-      "Transvetten": "0,1 g",
-      "Cholesterol": "0 mg",
-      "Zout": "0,84 g"
-    },
-    "brand": "Shneider’s",
-    "name": "Koekrolletjes met Chocoladevulling",
-    "variant": "300 g",
-    "ean": "838948007108",
-    "ingredients": "Tarwebloem (52,9%), suiker, palmvet, glucosestroop, mager cacaopoeder (5,8%), palmpitvet, rijsmiddelen (ammoniumcarbonaten, natriumcarbonaten, difosfaten), zout, natuurlijk aroma.",
-    "allergens": [
-      "Tarwe (gluten)"
-    ],
-    "mayContain": "",
-    "kosher": "STAR-K (Parve)",
-    "category": "Koekjes en wafels",
-    "image": "images/13.png",
-    "imageEdited": true,
-    "productInfo": {},
-    "sourcePhotos": [
-      "source-labels/e6dc6a61-503e-4573-a5ed-df5465b1b8d5.jpg",
-      "source-labels/e37163b8-6760-4ee1-9d72-ef75f632d42a.jpg",
-      "source-labels/d3abcf35-13aa-4753-a2d5-d082aa23eaa9.jpg"
-    ],
-    "allergenNote": "Gemaakt in een fabriek die ei en melk gebruikt."
   },
   {
     "id": 14,
@@ -699,6 +664,7 @@ window.KPI_PRODUCTS = [
     "kosher": "OU-D",
     "category": "Koekjes en wafels",
     "image": "images/20.png",
+    "imageScale": 0.945,
     "imageEdited": true,
     "productInfo": {},
     "sourcePhotos": [
@@ -1279,8 +1245,8 @@ window.KPI_PRODUCTS = [
   const shelfOrder = [
     chocolate, vanillaChips, marble,
     vanilla, lemon, orange, fruit,
-    rugelach, babka, byId(11), byId(10), byId(9),
-    byId(5), byId(6), byId(7), byId(4),
+    rugelach, babka, byId(11), byId(35), byId(10), byId(9),
+    byId(5), byId(6), byId(7), byId(4), byId(1),
     baflot, byId(12), byId(16), byId(17), byId(14), byId(15),
     byId(18), byId(19), byId(21), byId(20), byId(22),
     byId(33), milkChocolateLeaves, byId(31), byId(32), byId(34), byId(30)
