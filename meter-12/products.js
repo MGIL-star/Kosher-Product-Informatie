@@ -4532,6 +4532,10 @@ window.KPI_PRODUCTS = [
       "kosher": "Badatz Edah HaChareidis Jeruzalem / Regionaal Rabbinaat Emek Yizrael"
     }
   ];
-  const fingers = products.findIndex(product => product.id === 64);
-  products.splice(fingers + 1, 0, ...additions);
+  // De halva's nemen de twee Blondie-plaatsen in. Bewaar de oorspronkelijke ID's.
+  const firstBlondie = products.findIndex(product => product.id === 36);
+  for (const product of products) {
+    if (product.id === 36 || product.id === 37) product.temporarilyHidden = true;
+  }
+  products.splice(firstBlondie, 0, ...additions);
 })();

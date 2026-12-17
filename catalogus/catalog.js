@@ -73,7 +73,7 @@
   for (const source of sources) if (['meter-13', 'meter-15'].includes(source.folder)) source.data = source.data.split('?')[0] + '?v=20261209-doritos-foto';
   for (const source of sources) if (source.folder === 'meter-6') source.data = source.data.split('?')[0] + '?v=20261214-fitness';
   for (const source of sources) if (source.folder === 'meter-13') source.data = source.data.split('?')[0] + '?v=20261215-poco-loco';
-  for (const source of sources) if (['meter-7', 'meter-12'].includes(source.folder)) source.data = source.data.split('?')[0] + '?v=20261216-ayeka-halva';
+  for (const source of sources) if (source.folder === 'meter-12') source.data = source.data.split('?')[0] + '?v=20261217-halva';
   for (const source of sources) if (['meter-1', 'meter-5', 'meter-7', 'meter-13', 'meter-16'].includes(source.folder)) source.data = source.data.split('?')[0] + '?v=20261216-schapplaatsingen';
   for (const source of sources) if (source.folder === 'meter-5') source.data = 'meter-5/products.js?v=20261217-har-bracha-formaat';
   for (const source of sources) if (source.folder === 'meter-7') source.data = 'meter-7/products.js?v=20261217-ayeka-presentatie';
