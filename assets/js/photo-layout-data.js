@@ -524,22 +524,6 @@ window.KPI_PHOTO_LAYOUT = {
       0.77831
     ]
   },
-  "meter-9/images/02.png": {
-    "imageBounds": [
-      0.01435,
-      0.25598,
-      0.98565,
-      0.70096
-    ]
-  },
-  "meter-9/images/03.png": {
-    "imageBounds": [
-      0.00957,
-      0.28788,
-      0.98963,
-      0.68341
-    ]
-  },
   "meter-9/images/04.png": {
     "imageBounds": [
       0.21132,
@@ -570,14 +554,6 @@ window.KPI_PHOTO_LAYOUT = {
       0.01116,
       0.75997,
       0.97448
-    ]
-  },
-  "meter-9/images/08.png": {
-    "imageBounds": [
-      0.27592,
-      0.01675,
-      0.72408,
-      0.97289
     ]
   },
   "meter-9/images/09.png": {
@@ -2341,7 +2317,6 @@ window.KPI_CURRENT_PHOTO_FILES = {
   "meter-16/images/honey-bbq-strak.png": "assets/images/current/6ad9be1ea8a2830d70fd.webp",
   "meter-17/images/clean/product-21-v45.png": "assets/images/current/220ae1eb4a96c1fdb457.webp",
   "meter-17/images/edited-20261011/argan-shampoo.png": "assets/images/current/b120c31c415b7172cc7a.webp",
-  "meter-9/images/08.png": "assets/images/current/0f53bfc8db07011801f8.webp",
   "meter-16/images/kettle-original-strak.png": "assets/images/current/a7070f1a53fed2e486e8.webp",
   "meter-9/images/chocolate-leaves-caramel-with-sea-salt-front.png": "assets/images/current/23d1ed35df6aed2fcd1b.webp",
   "assets/images/front/product-8-50.png": "assets/images/current/f53e9413fd82c284a6c9.webp",
@@ -2363,7 +2338,6 @@ window.KPI_CURRENT_PHOTO_FILES = {
   "meter-12/images/elite-coffee-mousse-snapshot.png": "assets/images/current/5e07718ca6789acd91b8.webp",
   "meter-8/images/aunt-charoset-sharp.png": "assets/images/current/2eef593685ad8e77d0e6.webp",
   "meter-9/images/05.png": "assets/images/current/ba8d1490a0a6e1b17ee2.webp",
-  "meter-9/images/02.png": "assets/images/current/2628ee0419484e40b67d.webp",
   "meter-12/images/product-88-edited.png": "assets/images/current/e34512490eeecf3c3ea3.webp",
   "meter-14/images/pecan-single-temporary.png": "assets/images/current/70bbe60ac5fdb853d5f8.webp",
   "assets/images/front/product-5-29.png": "assets/images/current/f32fc6633b4db96410b3.webp",
@@ -2396,7 +2370,6 @@ window.KPI_CURRENT_PHOTO_FILES = {
   "assets/images/front/product-11-7.png": "assets/images/current/6ec25781f9dadf2713c5.webp",
   "meter-17/images/clean/pinuk-classic-shower-packshot-20261027.png": "assets/images/current/704a6d41ecb9abc91234.webp",
   "assets/images/meter-3/elisha-canola-oil-1l-sharp-20261203.png": "assets/images/current/3498b6bf7532e578eb85.webp",
-  "meter-9/images/03.png": "assets/images/current/edb000f9835a68b9e782.webp",
   "meter-5/images/52-sweet-chilli.png": "assets/images/current/5516f5cfc51f73094b04.webp",
   "meter-9/images/13.png": "assets/images/current/460387ea7dc888d6ab5f.webp",
   "meter-8/images/hatov-original-sharp.png": "assets/images/current/2f0abe1f06892688e361.webp",

@@ -37,78 +37,6 @@ window.KPI_PRODUCTS = [
     ]
   },
   {
-    "id": 2,
-    "nutritionUnit": "per 100 g",
-    "nutrition": {
-      "Energie": "1556 kJ / 372 kcal",
-      "Vetten": "13 g",
-      "Waarvan verzadigde vetzuren": "5,6 g",
-      "Koolhydraten": "61 g",
-      "Waarvan suikers": "29 g",
-      "Vezels": "0 g",
-      "Eiwitten": "3,7 g",
-      "Zout": "0,9 g"
-    },
-    "brand": "Agadata",
-    "name": "Klassieke Briochecake met Chocolade",
-    "variant": "350 g",
-    "ean": "7290119045921",
-    "ingredients": "Crème met chocoladesmaak (40%) [suiker, water, plantaardige olie, cacaopoeder, gemodificeerd aardappelzetmeel (E1442), sojameel, voedingsvezels, palmvet, stabilisator (E460), verdikkingsmiddel (E466), conserveermiddel (E202), emulgator (sojalecithine), aroma’s, zout], tarwebloem (bevat gluten), suiker, gepasteuriseerd eipoeder, water, palmolie, margarine [conserveermiddel (sorbinezuur), kleurstof (E160a(ii))], bevochtigingsmiddel (glycerine), gist, invertsuiker, glucose (bevat sulfiet), broodverbetermiddel [maïszetmeel, antiklontermiddelen (E170, E551), emulgator (E481), sojameel, antioxidant (vitamine C), enzymen] (bevat soja), gemodificeerd tarwezetmeel, oblaat [water, emulgatoren (E471, E477, E433), bevochtigingsmiddel (E1520), stabilisator (E570), verdikkingsmiddel (E422), zuurteregelaar (E525), conserveermiddel (E202)], zout, gluten (afkomstig van tarwe), rijsmiddel (E500(ii)), aroma’s, stabilisator (E415), emulgator (gedistilleerde monoglyceriden), alcohol, conserveermiddelen (E200, E282), zuurteregelaar (E300), antioxidant (rozemarijnextract).",
-    "allergens": [
-      "Tarwe (gluten)",
-      "Soja",
-      "Ei",
-      "Sulfieten"
-    ],
-    "mayContain": "Kan pinda’s, sesam, visgelatine (vis), haver, rogge, kokosnoot, amandelen, pijnboompitten, cashewnoten, pistachenoten, pecannoten, hazelnoten, walnoten, paranoten en macadamianoten bevatten.",
-    "kosher": "Badatz Edah HaChareidis (Parve)",
-    "category": "Cake en gebak",
-    "image": "images/02.png",
-    "imageEdited": true,
-    "productInfo": {},
-    "sourcePhotos": [
-      "source-labels/5e0ebb14-4a04-4853-a189-a637054a4ecc.jpg",
-      "source-labels/913c1f95-2e1d-475e-a5e8-163e0c09f80e.jpg",
-      "source-labels/871b5996-0608-4b17-adf2-1866c5d96bf2.jpg"
-    ]
-  },
-  {
-    "id": 3,
-    "nutritionUnit": "per 100 g",
-    "nutrition": {
-      "Energie": "1556 kJ / 372 kcal",
-      "Vetten": "13 g",
-      "Waarvan verzadigde vetzuren": "5,6 g",
-      "Koolhydraten": "61 g",
-      "Waarvan suikers": "29 g",
-      "Vezels": "0 g",
-      "Eiwitten": "3,7 g",
-      "Zout": "0,9 g"
-    },
-    "brand": "Agadata",
-    "name": "Opgerolde Chocoladecake",
-    "variant": "350 g",
-    "ean": "7290119046362",
-    "ingredients": "Crème met chocoladesmaak (40%) [suiker, water, plantaardige olie, cacaopoeder, gemodificeerd aardappelzetmeel (E1442), sojameel, voedingsvezels, palmvet, stabilisator (E460), verdikkingsmiddel (E466), conserveermiddel (E202), emulgator (sojalecithine), aroma’s, zout], tarwebloem (bevat gluten), suiker, gepasteuriseerd eipoeder, water, palmolie, margarine [conserveermiddel (sorbinezuur), kleurstof (E160a(ii))], bevochtigingsmiddel (glycerine), gist, invertsuiker, glucose (bevat sulfiet), broodverbetermiddel [maïszetmeel, antiklontermiddelen (E170, E551), emulgator (E481), sojameel, antioxidant (vitamine C), enzymen] (bevat soja), gemodificeerd maïszetmeel, oblaat [water, emulgatoren (E471, E477, E433), bevochtigingsmiddel (E1520), stabilisator (E570), verdikkingsmiddel (E422), zuurteregelaar (E525), conserveermiddel (E202)], zout, gluten (afkomstig van tarwe), rijsmiddel (E500(ii)), aroma’s, stabilisator (E415), emulgator (gedistilleerde monoglyceriden), alcohol, conserveermiddelen (E200, E282), zuurteregelaar (E300), antioxidant (rozemarijnextract).",
-    "allergens": [
-      "Tarwe (gluten)",
-      "Soja",
-      "Ei",
-      "Sulfieten"
-    ],
-    "mayContain": "Kan pinda’s, sesam, visgelatine (vis), haver, rogge, kokosnoot, amandelen, pijnboompitten, cashewnoten, pistachenoten, pecannoten, hazelnoten, walnoten, paranoten en macadamianoten bevatten.",
-    "kosher": "Badatz Edah HaChareidis (Parve)",
-    "category": "Cake en gebak",
-    "image": "images/03.png",
-    "imageEdited": true,
-    "productInfo": {},
-    "sourcePhotos": [
-      "source-labels/a2166859-8eec-4a4f-ac2e-5afe87633fad.jpg",
-      "source-labels/75ffdf9b-2ecf-420a-aa1a-2a2e7d013fd9.jpg",
-      "source-labels/e1309d07-d180-4460-aaed-78ab9e70edb4.jpg"
-    ]
-  },
-  {
     "id": 4,
     "nutritionUnit": "per 100 g",
     "nutrition": {
@@ -265,39 +193,6 @@ window.KPI_PRODUCTS = [
       "source-labels/c057991a-1ff0-438c-94e6-dfa34f82fdb2.jpg",
       "source-labels/5798a9f9-c5d0-4187-857d-c804e254972c.jpg",
       "source-labels/1ccd4f73-ee6c-4ca0-8d6b-a244fae12b3c.jpg"
-    ]
-  },
-  {
-    "id": 8,
-    "nutritionUnit": "per 100 g",
-    "nutrition": {
-      "Energie": "1923 kJ / 460 kcal",
-      "Vetten": "25,8 g",
-      "Waarvan verzadigde vetzuren": "11,5 g",
-      "Koolhydraten": "49,4 g",
-      "Waarvan suikers": "30,6 g",
-      "Eiwitten": "8,5 g",
-      "Zout": "0,88 g"
-    },
-    "brand": "Rimon",
-    "name": "Vanillewafels met Chocolade",
-    "variant": "252 g (8 stuks)",
-    "ean": "5425024681700",
-    "ingredients": "Tarwebloem, margarine (20,9%) [plantaardige oliën en vetten (palm, raapzaad), water, emulgator (E471), voedingszuur (E330)], suiker, gepasteuriseerde scharreleieren, chocolade (12,5%) [cacaomassa, suiker, cacaoboter, emulgator (E322 soja)], natuurlijk vanillearoma, invertsuikerstroop, sojameel, zout, vanilline (0,04%).",
-    "allergens": [
-      "Tarwe (gluten)",
-      "Ei",
-      "Soja"
-    ],
-    "mayContain": "",
-    "kosher": "Av Beit Din Den Haag",
-    "category": "Cake en gebak",
-    "image": "images/08.png",
-    "imageEdited": true,
-    "productInfo": {},
-    "sourcePhotos": [
-      "source-labels/44e03376-442f-42f0-a7e1-53c280aabc69.jpg",
-      "source-labels/2f6b921c-8198-4c91-b897-054fbfefacd1.jpg"
     ]
   },
   {
