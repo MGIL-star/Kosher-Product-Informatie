@@ -5,7 +5,7 @@
   const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
   const normalize = s => String(s ?? '').toLocaleLowerCase('nl').normalize('NFD').replace(/[\u0300-\u036f]/g, '');
   const icons = {all:'Alles',drinks:'Dranken',pantry:'Voorraadkast',tea:'Koffie & thee',treats:'Koek & chocolade',snacks:'Snacks',bread:'Brood & brioche',home:'Verzorging & huishouden',refrigerated:'Koeling',frozen:'Diepvries'};
-  const sources = Array.from({length:17}, (_, i) => ({n:i+1, folder:i===3?'meter-4-tafelzuur':`meter-${i+1}`, data:i===2?'assets/js/products-meter-3.js?v=20261203-oil-sharp':i===3?'assets/js/products-meter-4.js?v=20261104-nutrition':i===4?'meter-5/products.js?v=20261106-salt-clean':i===8?'meter-9/products.js?v=20261104-babka':i===9?'meter-10/products.js?v=20261022-kopernik-name-fix':i===11?'meter-12/products.js?v=20261015-para-crunch-white-biscuit':i===13?'meter-14/products.js?v=20261104-bamba-placement':i===14?'meter-15/products.js?v=20261104-bamba-placement':i===15?'meter-16/products.js?v=20261022-pretzel-name':`meter-${i+1}/products.js`}));
+  const sources = Array.from({length:17}, (_, i) => ({n:i+1, folder:i===3?'meter-4-tafelzuur':`meter-${i+1}`, data:i===2?'assets/js/products-meter-3.js?v=20261217-alcohol-details':i===3?'assets/js/products-meter-4.js?v=20261104-nutrition':i===4?'meter-5/products.js?v=20261106-salt-clean':i===8?'meter-9/products.js?v=20261104-babka':i===9?'meter-10/products.js?v=20261022-kopernik-name-fix':i===11?'meter-12/products.js?v=20261015-para-crunch-white-biscuit':i===13?'meter-14/products.js?v=20261104-bamba-placement':i===14?'meter-15/products.js?v=20261104-bamba-placement':i===15?'meter-16/products.js?v=20261022-pretzel-name':`meter-${i+1}/products.js`}));
   for(let n=1;n<=3;n++) sources.push({n:17+n,folder:`diepvries-schap-${n}`,data:`diepvries-schap-${n}/products.js?v=20261031-tilapiafilets-voedingswaarden`});
   for (const source of sources) {
     if (['meter-1', 'meter-2', 'diepvries-schap-2', 'koeling-schap-2'].includes(source.folder)) source.data = source.data.split('?')[0] + '?v=' + (source.folder === 'meter-2' ? '20261102-advocaat-voedingswaarden' : '20261102-etiket-voedingswaarden');
@@ -75,7 +75,8 @@
   for (const source of sources) if (source.folder === 'meter-13') source.data = source.data.split('?')[0] + '?v=20261215-poco-loco';
   for (const source of sources) if (['meter-7', 'meter-12'].includes(source.folder)) source.data = source.data.split('?')[0] + '?v=20261216-ayeka-halva';
   for (const source of sources) if (['meter-1', 'meter-5', 'meter-7', 'meter-13', 'meter-16'].includes(source.folder)) source.data = source.data.split('?')[0] + '?v=20261216-schapplaatsingen';
-  for (const source of sources) if (source.folder === 'meter-5') source.data = 'meter-5/products.js?v=20261216-fine-tahini-hechsjer';
+  for (const source of sources) if (source.folder === 'meter-5') source.data = 'meter-5/products.js?v=20261217-tahini-fotos';
+  for (const source of sources) if (source.folder === 'meter-7') source.data = 'meter-7/products.js?v=20261217-ayeka-fotos';
   let products=[], active='all', activeMeter='all', failures=[];
   const translatedSearch = new Map();
   let cart={};
@@ -186,7 +187,7 @@
               if(!pack.image)return;
               const {packagingVariants,imageFrame,imageBounds,imagePresentation,imageScale,...details}=product;
               products.push({...details,key:`${product.key}:pack:${index}`,name:`${product.name} Sixpack`,
-                variant:`${pack.quantity} × ${pack.unitContent}${product.alcoholLabel?' · Alcohol: '+product.alcoholLabel:''}`,
+                variant:`${pack.quantity} × ${pack.unitContent}`,
                 image:pack.image,ean:pack.barcode||product.ean});
             });
           }

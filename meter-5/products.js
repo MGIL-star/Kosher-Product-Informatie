@@ -259,6 +259,7 @@ window.KPI_PRODUCTS = [
     "allergens": ["Sesam"],
     "category": "Tahini",
     "image": "images/53-har-bracha.png",
+    "imageBounds": [0.19, 0.05, 0.80, 0.975],
     "imageEdited": true,
     "productInfo": {},
     "nutritionUnit": "per 28 g (2 eetlepels)",
@@ -3062,6 +3063,8 @@ window.KPI_PRODUCTS = window.KPI_PRODUCTS.filter(product => product.id !== 32);
     "Sesam"
   ],
   "image": "images/har-bracha-tahini-500g.png",
+  "imageBounds": [0.20, 0.06, 0.80, 0.97],
+  "imageScale": 0.77,
   "imageEdited": true,
   "nutritionUnit": "per 100 g",
   "nutrition": {

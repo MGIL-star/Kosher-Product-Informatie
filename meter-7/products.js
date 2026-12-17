@@ -2917,6 +2917,7 @@ window.KPI_PRODUCTS = [
       "mayContain": "Kan sesam en selderij bevatten.",
       "kosher": "Rabbi M. Weissmandl Nitra Monsey",
       "image": "images/ayeka-rundvlees.webp",
+      "imageBounds": [0.069, 0.056, 0.930, 0.943],
       "imageEdited": true,
       "nutritionUnit": "per 100 g",
       "nutrition": {
@@ -2947,6 +2948,7 @@ window.KPI_PRODUCTS = [
       "mayContain": "Kan schaaldieren en selderij bevatten.",
       "kosher": "Rabbi M. Weissmandl Nitra Monsey",
       "image": "images/ayeka-champignons.webp",
+      "imageBounds": [0.064, 0.055, 0.937, 0.944],
       "imageEdited": true,
       "nutritionUnit": "per 100 g",
       "nutrition": {

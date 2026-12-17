@@ -482,7 +482,7 @@ window.KPI_PRODUCTS = [
     "brand": "Goldstar",
     "name": "Donker Lagerbier Original",
     "englishName": "",
-    "variant": "330 ml · Alcohol: 4,9% vol.",
+    "variant": "330 ml",
     "category": "Dranken",
     "ingredients": "Water, gerstemout, hop.",
     "allergens": [
@@ -503,7 +503,7 @@ window.KPI_PRODUCTS = [
         "barcodeSource": "Op verzoek van gebruiker dezelfde barcode als de losse fles; geen afzonderlijk geverifieerde omverpakkingscode."
       }
     ],
-    "alcoholLabel": "4,9% vol.",
+    "productInfo": { "Alcohol": "4,9% vol." },
     "warning": "Drink geen alcohol tijdens de zwangerschap.",
     "nutritionUnit": "per 100 ml",
     "nutrition": {
@@ -528,7 +528,7 @@ window.KPI_PRODUCTS = [
     "brand": "Nesher",
     "name": "Moutdrank",
     "englishName": "",
-    "variant": "330 ml · Alcohol: max. 0,5% vol.",
+    "variant": "330 ml",
     "category": "Dranken",
     "ingredients": "Water, gemoute gerst, fructose, suiker, koolzuur, hop.",
     "allergens": [
@@ -549,7 +549,7 @@ window.KPI_PRODUCTS = [
         "barcodeSource": "Op verzoek van gebruiker dezelfde barcode als de losse fles; geen afzonderlijk geverifieerde omverpakkingscode."
       }
     ],
-    "alcoholLabel": "max. 0,5% vol.",
+    "productInfo": { "Alcohol": "max. 0,5% vol." },
     "warning": "Drink geen alcohol tijdens de zwangerschap.",
     "nutritionUnit": "per 330 ml",
     "nutrition": {
