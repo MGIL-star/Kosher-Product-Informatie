@@ -16,3 +16,40 @@ exclude:
   - round-energy-20261105.py
   - update-coffee-mayo-20261105.py
   - energy-rounding-20261105.json
+
+  # Oude bronversies en verwijderde artikelen. De actuele fotopaden worden bij de build gecontroleerd.
+  - assets/images/current/21e57f931235b71b6a4d.webp
+  - assets/images/current/6ad9be1ea8a2830d70fd.webp
+  - assets/images/current/d2583c332b446cca737b.webp
+  - assets/images/current/fe220fc1172822d6ecbc.webp
+  - assets/images/doritos-spicy-sour-185g.jpg
+  - koeling-schap-1/images/tasty-auberginedip-closed.png
+  - koeling-schap-1/images/tasty-auberginepate-closed.png
+  - koeling-schap-1/images/tasty-auberginesalade-closed.png
+  - koeling-schap-1/images/tasty-babaganoush-closed.png
+  - koeling-schap-1/images/tasty-gegrilde-auberginedip-closed.png
+  - koeling-schap-1/images/tasty-groene-shug-closed.png
+  - koeling-schap-1/images/tasty-haring-closed.png
+  - koeling-schap-1/images/tasty-hummus-closed.png
+  - koeling-schap-1/images/tasty-matbucha-closed.png
+  - koeling-schap-1/images/tasty-rode-shug-closed.png
+  - koeling-schap-1/images/tasty-rodekoolsalade-closed.png
+  - koeling-schap-1/images/tasty-tahin-closed.png
+  - koeling-schap-1/images/tasty-tonijn-bosui-closed.png
+  - koeling-schap-1/images/tasty-tonijn-ei-closed.png
+  - koeling-schap-1/images/tasty-zalmspread-closed.png
+  - koeling-schap-1/images/tasty-zoetzure-aubergine-closed.png
+  - koeling-schap-2/images/amstelvelder-gerookte-gouda-125g.png
+  - koeling-schap-2/images/mini-geit-naturel-gelijk.png
+  - koeling-schap-2/images/shefa-roomkaas-olijven-150g.png
+  - meter-12/images/elite-black-white-biscuit-snapshot.png
+  - meter-12/images/elite-coffee-mousse-snapshot.png
+  - meter-16/images/product-16.png
+  - meter-16/images/product-23.png
+  - meter-16/images/product-24.jpg
+  - meter-16/images/product-26.jpg
+  - meter-16/images/product-27.jpg
+  - meter-7/images/product-14.png
+  - meter-7/images/product-15.png
+  - meter-7/images/product-16.png
+  - meter-7/images/product-42-online.png

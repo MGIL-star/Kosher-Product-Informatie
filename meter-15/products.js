@@ -563,7 +563,7 @@ window.KPI_PRODUCTS = [
     "image": "images/strauss-krembo-mokka-200g.png",
     "imageEdited": true,
     "imageScale": 0.954,
-    "imageBounds": [0.1375, 0.18225, 0.86, 0.81775],
+    "imageBounds": [0.05, 0.165, 0.953, 0.855],
     "ingredients": "Cemacao (30%), suiker, biscuit (17%) (bevat gluten uit tarwe en soja), water, glucosestroop, dextrose, gedroogd eiwit, gebrande suikerstroop, aroma’s, stabilisator (E406).",
     "allergens": [
       "Tarwe (gluten)",
@@ -673,7 +673,7 @@ window.KPI_PRODUCTS = [
     "image": "images/strauss-krembo-vanille-200g-scherp.png",
     "imageEdited": true,
     "imageScale": 0.954,
-    "imageBounds": [0.02, 0.22, 0.981, 0.78],
+    "imageBounds": [0.05, 0.165, 0.953, 0.855],
     "ingredients": "Cemacao (30%), suiker, biscuit (17%) (bevat gluten uit tarwe en soja), water, glucosestroop, dextrose, gedroogd eiwit, aroma’s, stabilisator (E406).",
     "allergens": [
       "Tarwe (gluten)",

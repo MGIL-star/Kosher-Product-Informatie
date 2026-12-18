@@ -80,3 +80,5 @@
 - Meet bij elke publicatie de totale uitgepakte websitegrootte. Gebruik de meting van `_site` uit de bestaande GitHub Pages-workflow en geef een expliciete waarschuwing zodra de omvang boven 750 MB (750.000.000 bytes) uitkomt.
 
 - Pas alle wijzigingen, inclusief verwijderingen, altijd toe in zowel de QR-weergave als de catalogus. Controleer beide. Verwijderde ID’s blijven gereserveerd.
+
+- Lieber’s Hele Palmharten (043427201353) uitsluitend bij tafelzuur op meter 4, ID 8. Niet op meter 16.

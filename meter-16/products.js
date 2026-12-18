@@ -3666,3 +3666,6 @@ for (const product of window.KPI_PRODUCTS) {
 })();
 
 window.KPI_PRODUCTS.find(product => product.id === 36).temporarilyHidden = true;
+
+// Verwijderd uit QR en catalogus. ID’s blijven gereserveerd.
+window.KPI_PRODUCTS = window.KPI_PRODUCTS.filter(p=>![19, 21, 22, 23, 24, 26, 27, 28].includes(p.id));

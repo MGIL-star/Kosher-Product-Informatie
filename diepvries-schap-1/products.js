@@ -660,3 +660,10 @@ window.KPI_PRODUCTS = [
   product.nutrition = ordered;
  }
 }());
+
+// Zelfde zichtbare zakmaat als de vissticks en tilapianuggets.
+for (const product of window.KPI_PRODUCTS) {
+  if (product.id === 17) product.imageBounds = [0.21, 0.26, 0.815, 0.74];
+  if (product.id === 3) product.imageBounds = [0.20, 0.104, 0.81, 0.898];
+  if (product.id === 4) product.imageBounds = [0.19, 0.116, 0.81, 0.906];
+}
