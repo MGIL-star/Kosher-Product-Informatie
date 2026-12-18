@@ -978,3 +978,6 @@ for (const product of window.KPI_PRODUCTS) {
  const product=window.KPI_PRODUCTS.find(p=>p.id===12);
  product.movedTo="../meter-13/?product=122";
 }());
+
+// Verwijderd uit QR en catalogus. Houd deze product-ID’s gereserveerd.
+window.KPI_PRODUCTS = window.KPI_PRODUCTS.filter(p=>![8, 12].includes(p.id));

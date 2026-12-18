@@ -40,6 +40,7 @@
       ratio=f?.aspectRatio || (r-l)*img.naturalWidth/((bottom-t)*img.naturalHeight);
     }
     if(!(ratio>0))return;
+    if(p.imageContrast) img.style.filter = `contrast(${p.imageContrast})`;
     const margin=p.imageMargin ?? (frame.clientWidth<150?10:18);
     const topMargin=frame.classList.contains('photo') && matchMedia('(max-width:639px)').matches ? 48 : margin;
     const height=Math.min(frame.clientHeight-topMargin-margin,(frame.clientWidth-2*margin)/ratio)*(p.imageScale || 1);

@@ -77,6 +77,7 @@
   for (const source of sources) if (['meter-1', 'meter-5', 'meter-7', 'meter-13', 'meter-16'].includes(source.folder)) source.data = source.data.split('?')[0] + '?v=20261216-schapplaatsingen';
   for (const source of sources) if (source.folder === 'meter-5') source.data = 'meter-5/products.js?v=20261217-al-arz-formaat';
   for (const source of sources) if (source.folder === 'meter-7') source.data = 'meter-7/products.js?v=20261218-ptitim';
+  for (const source of sources) if (['meter-12','meter-13','meter-14','meter-15'].includes(source.folder)) source.data = source.folder + "/products.js?v=20261218-beide";
   for (const source of sources) if (source.folder === 'meter-10') source.data = 'meter-10/products.js?v=20261217-ringkoekjes';
   let products=[], active='all', activeMeter='all', failures=[];
   const translatedSearch = new Map();
@@ -201,7 +202,7 @@
     // Product files remain the source; the bulk group is exclusive to this catalogue.
     renderCategories();render();const picks=[products.find(p=>p.key==='meter-8:56'),products.find(p=>p.key==='meter-6:48'),products.find(p=>p.key==='meter-13:1')].filter(p=>p?.image);if($('#hero-products'))$('#hero-products').innerHTML=picks.map(p=>image(p)).join('');
     for(const key of Object.keys(cart))if(!products.some(p=>p.key===key)&&!failures.length)delete cart[key];save();
-    await sharedScript(new URL('photo-layout.js?v=20261210-kaas',location.href).href);
+    await sharedScript(new URL('photo-layout.js?v=20261218-snacks',location.href).href);
     window.catalogActions={addToCart:add};
     window.catalogPreview={get products(){return products;},get cart(){return {...cart};},failures};if($('#cart-dialog').open)renderCart();
   }

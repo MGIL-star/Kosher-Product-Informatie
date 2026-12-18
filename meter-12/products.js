@@ -2741,6 +2741,8 @@ window.KPI_PRODUCTS = [
     "mayContain": "Kan pinda’s, andere noten, ei en sesam bevatten.",
     "kosher": "Badatz Edah Hachareidis of Jerusalem",
     "image": "images/product-104-user.png",
+    "imageMargin": 6,
+    "imageContrast": 1.08,
     "sourcePhotos": [
       "104.jpg",
       "105.jpg"
@@ -2805,6 +2807,8 @@ window.KPI_PRODUCTS = [
     "mayContain": "Kan pinda’s, andere noten, ei en sesam bevatten.",
     "kosher": "Badatz Edah Hachareidis of Jerusalem",
     "image": "images/product-106-user.png",
+    "imageMargin": 6,
+    "imageContrast": 1.08,
     "sourcePhotos": [
       "106.jpg",
       "107.jpg",
@@ -2943,6 +2947,8 @@ window.KPI_PRODUCTS = [
     "mayContain": "Kan pinda’s, amandelen, hazelnoten, pecannoten, ei, soja, gerst (gluten) en sesam bevatten.",
     "kosher": "Badatz Edah Hachareidis of Jerusalem",
     "image": "images/product-110-web.jpg",
+    "imageMargin": 6,
+    "imageContrast": 1.08,
     "sourcePhotos": [
       "110.jpg",
       "111.jpg",
@@ -3001,6 +3007,8 @@ window.KPI_PRODUCTS = [
     "mayContain": "Kan pinda’s, noten, ei, soja en sesam bevatten.",
     "kosher": "Badatz Edah Hachareidis of Jerusalem",
     "image": "images/product-113-web.jpg",
+    "imageMargin": 6,
+    "imageContrast": 1.08,
     "sourcePhotos": [
       "113.jpg",
       "114.jpg",

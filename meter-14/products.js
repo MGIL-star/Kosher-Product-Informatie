@@ -1238,3 +1238,7 @@ window.KPI_PRODUCTS = [
  p.imageEdited=true;
  for(const key of ["imageBounds","imageFrame","imagePresentation","imageScale"])delete p[key];
 }());
+window.KPI_PRODUCTS.find(p=>p.id===1).imageBounds = [0.221,0.09,0.779,0.896];
+
+// Verwijderd uit QR en catalogus. Houd deze product-ID’s gereserveerd.
+window.KPI_PRODUCTS = window.KPI_PRODUCTS.filter(p=>![11].includes(p.id));

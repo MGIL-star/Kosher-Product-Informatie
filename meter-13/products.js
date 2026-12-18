@@ -979,7 +979,7 @@ window.KPI_PRODUCTS = [
           0.975
         ]
       ],
-      "aspectRatio": 0.568421052631579
+      "aspectRatio": 0.6871794871794872
     },
     "imageEdited": true,
     "kosherLines": [
@@ -3151,3 +3151,6 @@ for (const product of window.KPI_PRODUCTS) {
     }
   ]);
 })();
+
+// Verwijderd uit QR en catalogus. Houd deze product-ID’s gereserveerd.
+window.KPI_PRODUCTS = window.KPI_PRODUCTS.filter(p=>![122, 102].includes(p.id));
