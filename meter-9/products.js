@@ -345,7 +345,8 @@ window.KPI_PRODUCTS = [
     "kosher": "OU (Orthodox Union)",
     "image": "images/rimon-mini-chocolade-rogelach-400g-zonder-sticker.png",
     "imageEdited": true,
-    "imageBounds": [0.10, 0.04, 0.89, 0.93],
+    "imageBounds": [0.109, 0.047, 0.881, 0.922],
+    "imageScale": 1.03,
     "nutritionUnit": "per 100 g",
     "nutrition": {
       "Energie": "1753,10 kJ / 419 kcal",

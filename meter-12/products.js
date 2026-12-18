@@ -4532,13 +4532,14 @@ window.KPI_PRODUCTS = [
       "kosher": "Badatz Edah HaChareidis Jeruzalem / Regionaal Rabbinaat Emek Yizrael"
     }
   ];
-  // Na de tabletten komen beide halva's, gevolgd door de wafelreep van 45 g.
+  // De 18 aangeleverde foto's van links naar rechts, daarna de drie Crunch-varianten.
   const shelves = [
     [26, 27, 28, 29, 75, 63, 30, 31, 32, 33, 34, 35],
-    [38, 39, 40, 72, 73, 74, 70, 71, 69, 68],
+    [38, 39, 40, 71, 68, 69, 70],
+    [65, 64, 66, 67],
     [78, 79],
-    [41, 42, 76, 43, 44],
-    [67, 66, 65, 64]
+    [41, 42, 43, 44, 76],
+    [72, 73, 74]
   ];
   // De twee halva's vervangen Blondie. Bewaar beide Blondie-ID's.
   for (const product of products) {

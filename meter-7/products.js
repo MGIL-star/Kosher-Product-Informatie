@@ -1755,16 +1755,7 @@ window.KPI_PRODUCTS = [
       "source-labels/83cbbab2-7d99-4cae-95d4-b1462596be16.jpg",
       "source-labels/6823b73c-2f2c-4f76-88d0-881805ab6238.jpg"
     ],
-    "imageSource": "https://www.osem-nestleusa.com/osem-croutons-breadcrumbs/osem-mini-mandel-croutons-141-oz",
-    "imageSourceUrl": "https://www.osem-nestleusa.com/sites/default/files/2023-01/Mini%20Mandel%2014%20Front.png",
-    "imageSourceChecked": "2026-09-27",
-    "imageFrame": {
-      "x": 0.39661016949152544,
-      "y": 0.12307692307692308,
-      "width": 0.1694915254237288,
-      "height": 0.7897435897435897,
-      "aspectRatio": 0.3246753246753247
-    },
+    "imageSource": "Door gebruiker aangeleverde productfoto",
     "kosherChecked": "2026-09-27",
     "kosherVerification": "label",
     "nutrition": {
@@ -1842,15 +1833,8 @@ window.KPI_PRODUCTS = [
       "source-labels/1c84b853-646e-44f5-a53a-afa7f451d4d1.jpg",
       "source-labels/ec602a3d-f217-45f6-b1f8-b1a56cc6cb0a.jpg"
     ],
-    "imageSource": "Gebruikersfoto bewerkt met de ingebouwde imagegen-tool op 27 september 2026",
-    "imageSourceChecked": "2026-09-27",
-    "imageFrame": {
-      "x": 0.11039558417663294,
-      "y": 0.009675190048375951,
-      "width": 0.7920883164673413,
-      "height": 0.9765031098825155,
-      "aspectRatio": 0.6093418259023354
-    },
+    "imageSource": "Door gebruiker aangeleverde productfoto",
+    "imageBounds": [0.225, 0.023, 0.775, 0.977],
     "imageEdited": true,
     "kosherChecked": "2026-09-27",
     "kosherVerification": "label",

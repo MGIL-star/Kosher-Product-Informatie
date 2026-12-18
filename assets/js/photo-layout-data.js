@@ -1668,13 +1668,7 @@ window.KPI_PHOTO_LAYOUT = {
     ]
   },
   "meter-7/images/product-25-full.png": {
-    "image": "assets/images/front/product-7-25.png",
-    "imageBounds": [
-      0.4031108230719378,
-      0.08930323846908735,
-      0.5962410887880751,
-      0.9136408243375859
-    ]
+    "image": "assets/images/front/product-7-25.png"
   },
   "meter-10/images/hadar-animals-kayco-180g-edited.png": {
     "image": "assets/images/front/product-10-3-frontal.png",
@@ -1702,7 +1696,7 @@ window.KPI_PHOTO_LAYOUT = {
     }
   },
   "meter-10/images/berman-filled-packshot-20261112.png": {
-    "imageFrame": {"x":0.132868,"y":0.080259,"width":0.721933,"height":0.832074,"aspectRatio":0.742}
+    "imageFrame": {"x":0.065863,"y":0.011784,"width":0.869644,"height":0.964031,"aspectRatio":0.742}
   },
   "meter-10/images/berman-carmel-front.webp": {
     "imageFrame": {"x":0.065863,"y":0.011784,"width":0.869644,"height":0.964031,"aspectRatio":0.742}
