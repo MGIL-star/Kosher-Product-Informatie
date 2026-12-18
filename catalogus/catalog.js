@@ -76,7 +76,7 @@
   for (const source of sources) if (source.folder === 'meter-12') source.data = source.data.split('?')[0] + '?v=20261217-halva';
   for (const source of sources) if (['meter-1', 'meter-5', 'meter-7', 'meter-13', 'meter-16'].includes(source.folder)) source.data = source.data.split('?')[0] + '?v=20261216-schapplaatsingen';
   for (const source of sources) if (source.folder === 'meter-5') source.data = 'meter-5/products.js?v=20261217-har-bracha-formaat';
-  for (const source of sources) if (source.folder === 'meter-7') source.data = 'meter-7/products.js?v=20261217-ayeka-presentatie';
+  for (const source of sources) if (source.folder === 'meter-7') source.data = 'meter-7/products.js?v=20261217-osem400';
   for (const source of sources) if (source.folder === 'meter-10') source.data = 'meter-10/products.js?v=20261217-koekrolletjes';
   let products=[], active='all', activeMeter='all', failures=[];
   const translatedSearch = new Map();

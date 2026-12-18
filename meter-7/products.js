@@ -436,13 +436,7 @@ window.KPI_PRODUCTS = [
     ],
     "imageSource": "Gebruikersfoto bewerkt met de ingebouwde imagegen-tool op 27 september 2026",
     "imageSourceChecked": "2026-09-27",
-    "imageFrame": {
-      "x": 0.13996316758747698,
-      "y": 0.060082872928176795,
-      "width": 0.7209944751381215,
-      "height": 0.8908839779005525,
-      "aspectRatio": 0.6069767441860465
-    },
+    "imageBounds": [0.16864,0.01952,0.83136,0.96134],
     "imageEdited": true,
     "searchName": "Consommé",
     "kosherChecked": "2026-10-09",
@@ -704,7 +698,7 @@ window.KPI_PRODUCTS = [
     "nutritionChecked": "2026-12-09",
     "nutritionSource": "Fysiek etiket per 100 g, foto van 9 december 2026.",
     "imageEdited": true,
-    "imageBounds": [0.2125, 0.13472222222222222, 0.7875, 0.8652777777777778]
+    "imageBounds": [0.16146,0.01872,0.83774,0.97889]
   },
   {
     "brand": "Osem",

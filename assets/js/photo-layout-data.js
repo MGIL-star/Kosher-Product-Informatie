@@ -1018,19 +1018,7 @@ window.KPI_PHOTO_LAYOUT = {
   },
   "meter-7/images/product-9-full.png": {
     "image": "assets/images/front/product-7-9.png",
-    "imageBounds": [
-      0.277382,
-      0.082434,
-      0.679844,
-      0.928361
-    ],
-    "imageFrame": {
-      "x": 0.277382,
-      "y": 0.082434,
-      "width": 0.402462,
-      "height": 0.845927,
-      "aspectRatio": 0.71
-    }
+    "imageBounds": [0.16146,0.01952,0.83614,0.97889]
   },
   "meter-7/images/product-10-full.png": {
     "image": "assets/images/front/product-7-10.png",
@@ -1050,35 +1038,11 @@ window.KPI_PHOTO_LAYOUT = {
   },
   "meter-7/images/product-11-full.png": {
     "image": "assets/images/front/product-7-11.png",
-    "imageBounds": [
-      0.308007,
-      0.040261,
-      0.683811,
-      0.972797
-    ],
-    "imageFrame": {
-      "x": 0.308007,
-      "y": 0.040261,
-      "width": 0.37580399999999997,
-      "height": 0.932536,
-      "aspectRatio": 0.71
-    }
+    "imageBounds": [0.15987,0.01952,0.83774,0.9757]
   },
   "meter-7/images/product-12-full.png": {
     "image": "assets/images/front/product-7-12.png",
-    "imageBounds": [
-      0.294565,
-      0.039173,
-      0.702513,
-      0.980413
-    ],
-    "imageFrame": {
-      "x": 0.294565,
-      "y": 0.039173,
-      "width": 0.40794800000000003,
-      "height": 0.94124,
-      "aspectRatio": 0.71
-    }
+    "imageBounds": [0.15907,0.01713,0.84013,0.95257]
   },
   "meter-7/images/product-39-online.jpg": {
     "image": "assets/images/front/product-7-39.png",
