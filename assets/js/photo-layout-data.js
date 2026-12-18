@@ -566,10 +566,10 @@ window.KPI_PHOTO_LAYOUT = {
   },
   "meter-9/images/10.png": {
     "imageBounds": [
-      0.01435,
-      0.01276,
-      0.97927,
-      0.97767
+      0.003,
+      0.008,
+      0.997,
+      0.983
     ]
   },
   "meter-9/images/11.png": {
@@ -1701,6 +1701,15 @@ window.KPI_PHOTO_LAYOUT = {
       "aspectRatio": 0.5542857142857143
     }
   },
+  "meter-10/images/berman-filled-packshot-20261112.png": {
+    "imageFrame": {"x":0.132868,"y":0.080259,"width":0.721933,"height":0.832074,"aspectRatio":0.742}
+  },
+  "meter-10/images/berman-carmel-front.webp": {
+    "imageFrame": {"x":0.065863,"y":0.011784,"width":0.869644,"height":0.964031,"aspectRatio":0.742}
+  },
+  "meter-10/images/berman-crown-front.webp": {
+    "imageFrame": {"x":0.064493,"y":0.011784,"width":0.872384,"height":0.967413,"aspectRatio":0.742}
+  },
   "meter-10/images/berman-coffee-official.jpg": {
     "image": "assets/images/front/product-10-25-frontal.png",
     "imageBounds": [
@@ -1714,7 +1723,7 @@ window.KPI_PHOTO_LAYOUT = {
       "y": 0.083984375,
       "width": 0.8271484375,
       "height": 0.8502604166666666,
-      "aspectRatio": 0.665
+      "aspectRatio": 0.742
     }
   },
   "meter-10/images/berman-smiley-official.jpg": {
@@ -1730,7 +1739,7 @@ window.KPI_PHOTO_LAYOUT = {
       "y": 0.08658854166666667,
       "width": 0.85546875,
       "height": 0.84375,
-      "aspectRatio": 0.665
+      "aspectRatio": 0.742
     }
   },
   "meter-10/images/berman-filled-benedikts.jpg": {
@@ -1762,7 +1771,7 @@ window.KPI_PHOTO_LAYOUT = {
       "y": 0.055989583333333336,
       "width": 0.806640625,
       "height": 0.8600260416666666,
-      "aspectRatio": 0.665
+      "aspectRatio": 0.742
     }
   },
   "meter-10/images/berman-rings-official.jpg": {
@@ -1778,7 +1787,7 @@ window.KPI_PHOTO_LAYOUT = {
       "y": 0.00390625,
       "width": 0.6630859375,
       "height": 0.9912109375,
-      "aspectRatio": 0.665
+      "aspectRatio": 0.742
     }
   },
   "meter-10/images/berman-chips-official.jpg": {
@@ -1794,7 +1803,7 @@ window.KPI_PHOTO_LAYOUT = {
       "y": 0.029296875,
       "width": 0.837890625,
       "height": 0.939453125,
-      "aspectRatio": 0.665
+      "aspectRatio": 0.742
     }
   },
   "meter-10/images/berman-bites-official.jpg": {
@@ -1810,7 +1819,7 @@ window.KPI_PHOTO_LAYOUT = {
       "y": 0.00390625,
       "width": 0.6630859375,
       "height": 0.9912109375,
-      "aspectRatio": 0.665
+      "aspectRatio": 0.742
     }
   },
   "meter-10/images/berman-pretzel-official.jpg": {
@@ -1826,7 +1835,7 @@ window.KPI_PHOTO_LAYOUT = {
       "y": 0.0029296875,
       "width": 0.662109375,
       "height": 0.9921875,
-      "aspectRatio": 0.665
+      "aspectRatio": 0.742
     }
   },
   "meter-7/images/product-31-front.png": {

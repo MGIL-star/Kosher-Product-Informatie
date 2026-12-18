@@ -4532,10 +4532,22 @@ window.KPI_PRODUCTS = [
       "kosher": "Badatz Edah HaChareidis Jeruzalem / Regionaal Rabbinaat Emek Yizrael"
     }
   ];
-  // De halva's nemen de twee Blondie-plaatsen in. Bewaar de oorspronkelijke ID's.
-  const firstBlondie = products.findIndex(product => product.id === 36);
+  // Na de tabletten komen beide halva's, gevolgd door de wafelreep van 45 g.
+  const shelves = [
+    [26, 27, 28, 29, 75, 63, 30, 31, 32, 33, 34, 35],
+    [38, 39, 40, 72, 73, 74, 70, 71, 69, 68],
+    [78, 79],
+    [41, 42, 76, 43, 44],
+    [67, 66, 65, 64]
+  ];
+  // De twee halva's vervangen Blondie. Bewaar beide Blondie-ID's.
   for (const product of products) {
     if (product.id === 36 || product.id === 37) product.temporarilyHidden = true;
   }
-  products.splice(firstBlondie, 0, ...additions);
+  const byId = new Map([...products, ...additions].map(product => [product.id, product]));
+  const order = shelves.flat();
+  const start = products.findIndex(product => product.id === order[0]);
+  const rest = products.filter(product => !order.includes(product.id));
+  rest.splice(start, 0, ...order.map(id => byId.get(id)));
+  window.KPI_PRODUCTS = rest;
 })();

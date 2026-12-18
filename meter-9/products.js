@@ -289,6 +289,7 @@ window.KPI_PRODUCTS = [
     "kosher": "OU (Parve)",
     "category": "Cake en gebak",
     "image": "images/10.png",
+    "imageScale": 1.03,
     "imageEdited": true,
     "productInfo": {},
     "sourcePhotos": [
@@ -320,6 +321,8 @@ window.KPI_PRODUCTS = [
     "kosher": "OU (Parve)",
     "category": "Cake en gebak",
     "image": "images/rimon-chocoladekrans-front.png",
+    "imageBounds": [0, 0.078, 1, 0.859],
+    "imageScale": 1.04,
     "imageEdited": true,
     "productInfo": {},
     "sourcePhotos": [
@@ -664,7 +667,7 @@ window.KPI_PRODUCTS = [
     "kosher": "OU-D",
     "category": "Koekjes en wafels",
     "image": "images/20.png",
-    "imageScale": 0.945,
+    "imageFrame": { "x": 0.16495, "y": 0.03197, "width": 0.6675, "height": 0.92248, "aspectRatio": 0.6511 },
     "imageEdited": true,
     "productInfo": {},
     "sourcePhotos": [

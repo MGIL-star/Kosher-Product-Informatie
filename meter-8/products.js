@@ -949,6 +949,7 @@ window.KPI_PRODUCTS = [
     "variant": "500 g",
     "ean": "7290000416021",
     "image": "images/hashachar-chocoladepasta-500g.png",
+    "imageBounds": [0.071, 0.075, 0.929, 0.91],
     "ingredients": "Suiker, plantaardige oliën, cacaopoeder (7,4%), weipoeder (melk), magere melkpoeder, emulgator (sojalecithine), aroma’s.",
     "allergens": [
       "Melk",

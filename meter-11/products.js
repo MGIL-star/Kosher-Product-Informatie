@@ -498,12 +498,13 @@ window.KPI_PRODUCTS = [
       "Eiwitten": "4 g",
       "Vezels": "6,7 g"
     },
-    "imageBounds": [
-      0.1,
-      0.025,
-      0.89,
-      0.955
-    ]
+    "imageFrame": {
+      "x": 0.098,
+      "y": 0.025,
+      "width": 0.789,
+      "height": 0.93,
+      "aspectRatio": 0.79769
+    }
   },
   {
     "id": 28,
@@ -566,12 +567,13 @@ window.KPI_PRODUCTS = [
       "Vezels": "5,3 g"
     },
     "warning": "Kan de activiteit en het concentratievermogen van kinderen negatief beïnvloeden.",
-    "imageBounds": [
-      0.08,
-      0.095,
-      0.92,
-      0.905
-    ]
+    "imageFrame": {
+      "x": 0.08,
+      "y": 0.094,
+      "width": 0.833,
+      "height": 0.811,
+      "aspectRatio": 0.79769
+    }
   },
   {
     "id": 22,
@@ -711,12 +713,13 @@ window.KPI_PRODUCTS = [
       "url": "source-labels/20261117-candy-planet/codex-clipboard-0374c34a-4c29-46d2-8690-c2be13540855.png"
     },
     "searchName": "Candy Planet Sour Fries Zure Snoepfrietjes",
-    "imageBounds": [
-      0.055,
-      0.055,
-      0.945,
-      0.91
-    ]
+    "imageFrame": {
+      "x": 0.055,
+      "y": 0.055,
+      "width": 0.89,
+      "height": 0.855,
+      "aspectRatio": 0.71452
+    }
   },
   {
     "id": 13,
@@ -1045,12 +1048,7 @@ window.KPI_PRODUCTS = [
       "label": "Fysieke verpakking, etiketfoto gebruiker — 17 november 2026",
       "url": "source-labels/20261117-shneiders-time/codex-clipboard-4abd32f5-4985-437f-b4ad-156c62358c2c.png"
     },
-    "imageBounds": [
-      0.075,
-      0.04,
-      0.925,
-      0.95
-    ]
+    "imageFrame": { "x": 0.067, "y": 0.038, "width": 0.862, "height": 0.904, "aspectRatio": 0.69231 }
   },
   {
     "id": 23,

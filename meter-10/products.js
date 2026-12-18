@@ -761,42 +761,6 @@ window.KPI_PRODUCTS = [
     "kosherSourceUrl": "https://elisha.be/en/Biscuits/choco-choco-spritz"
   },
   {
-    "id": 39,
-    "nutritionUnit": "per 100 g",
-    "nutrition": {
-      "Energie": "1952 kJ / 465 kcal",
-      "Vetten": "17,2 g",
-      "Waarvan verzadigde vetzuren": "9,9 g",
-      "Koolhydraten": "68,8 g",
-      "Waarvan suikers": "29,8 g",
-      "Vezels": "4,2 g",
-      "Eiwitten": "6,6 g",
-      "Transvetten": "0,1 g",
-      "Cholesterol": "0 mg",
-      "Zout": "0,84 g"
-    },
-    "brand": "Shneider’s",
-    "name": "Koekrolletjes met Chocoladevulling",
-    "variant": "300 g",
-    "ean": "838948007108",
-    "ingredients": "Tarwebloem (52,9%), suiker, palmvet, glucosestroop, mager cacaopoeder (5,8%), palmpitvet, rijsmiddelen (ammoniumcarbonaten, natriumcarbonaten, difosfaten), zout, natuurlijk aroma.",
-    "allergens": [
-      "Tarwe (gluten)"
-    ],
-    "mayContain": "",
-    "kosher": "STAR-K (Parve)",
-    "category": "Koekjes en wafels",
-    "image": "../meter-9/images/13.png",
-    "imageEdited": true,
-    "productInfo": {},
-    "sourcePhotos": [
-      "../meter-9/source-labels/e6dc6a61-503e-4573-a5ed-df5465b1b8d5.jpg",
-      "../meter-9/source-labels/e37163b8-6760-4ee1-9d72-ef75f632d42a.jpg",
-      "../meter-9/source-labels/d3abcf35-13aa-4753-a2d5-d082aa23eaa9.jpg"
-    ],
-    "allergenNote": "Gemaakt in een fabriek die ei en melk gebruikt."
-  },
-  {
     "id": 13,
     "nutritionUnit": "per 100 g",
     "nutrition": {
@@ -852,6 +816,42 @@ window.KPI_PRODUCTS = [
       "aspectRatio": 0.4
     },
     "kosherSourceUrl": "https://elisha.be/en/Biscuits/chocolate-goldrings-cookies"
+  },
+  {
+    "id": 39,
+    "nutritionUnit": "per 100 g",
+    "nutrition": {
+      "Energie": "1952 kJ / 465 kcal",
+      "Vetten": "17,2 g",
+      "Waarvan verzadigde vetzuren": "9,9 g",
+      "Koolhydraten": "68,8 g",
+      "Waarvan suikers": "29,8 g",
+      "Vezels": "4,2 g",
+      "Eiwitten": "6,6 g",
+      "Transvetten": "0,1 g",
+      "Cholesterol": "0 mg",
+      "Zout": "0,84 g"
+    },
+    "brand": "Shneider’s",
+    "name": "Koekrolletjes met Chocoladevulling",
+    "variant": "300 g",
+    "ean": "838948007108",
+    "ingredients": "Tarwebloem (52,9%), suiker, palmvet, glucosestroop, mager cacaopoeder (5,8%), palmpitvet, rijsmiddelen (ammoniumcarbonaten, natriumcarbonaten, difosfaten), zout, natuurlijk aroma.",
+    "allergens": [
+      "Tarwe (gluten)"
+    ],
+    "mayContain": "",
+    "kosher": "STAR-K (Parve)",
+    "category": "Koekjes en wafels",
+    "image": "../meter-9/images/13.png",
+    "imageEdited": true,
+    "productInfo": {},
+    "sourcePhotos": [
+      "../meter-9/source-labels/e6dc6a61-503e-4573-a5ed-df5465b1b8d5.jpg",
+      "../meter-9/source-labels/e37163b8-6760-4ee1-9d72-ef75f632d42a.jpg",
+      "../meter-9/source-labels/d3abcf35-13aa-4753-a2d5-d082aa23eaa9.jpg"
+    ],
+    "allergenNote": "Gemaakt in een fabriek die ei en melk gebruikt."
   },
   {
     "id": 14,
