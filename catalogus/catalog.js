@@ -67,7 +67,7 @@
   // Catalogus-only groep: altijd als laatste, ook wanneer later producten worden toegevoegd.
   sources.push({n:23,title:'Bulkproducten · Grootverpakkingen',folder:'catalogus/bulk',data:'catalogus/bulk/products.js?v=20261201-bulk-strak',alwaysInMenu:true,catalogOnly:true});
   for (const source of sources) if (['meter-5','meter-13'].includes(source.folder)) source.data = source.data.split('?')[0] + '?v=20261203-nieuwe-producten';
-  for (const source of sources) if (source.folder === 'meter-4-tafelzuur') source.data = source.data.split('?')[0] + '?v=20261203-pepers-formaat';
+  for (const source of sources) if (source.folder === 'meter-4-tafelzuur') source.data = source.data.split('?')[0] + '?v=pekel-netto650';
   for (const source of sources) if (['meter-5','meter-6'].includes(source.folder)) source.data = source.data.split('?')[0] + '?v=20261203-packshots-5-6';
   for (const source of sources) if (source.folder === 'meter-5') source.data = source.data.split('?')[0] + '?v=20261203-riga-origineel';
   for (const source of sources) if (['meter-13', 'meter-15'].includes(source.folder)) source.data = source.data.split('?')[0] + '?v=20261209-doritos-foto';
