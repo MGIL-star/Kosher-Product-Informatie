@@ -183,7 +183,7 @@
         if(!Array.isArray(window.KPI_PRODUCTS))throw Error('Invalid data');
         const base=new URL(source.folder+'/',root);
         const meterProducts=window.KPI_PRODUCTS
-          .filter(p=>!p.temporarilyHidden&&(!p.detailsPending||source.folder==='koeling-schap-2'))
+          .filter(p=>!p.temporarilyHidden&&(!p.detailsPending||source.folder==='koeling-schap-2'||(source.folder==='meter-5'&&[47,48].includes(p.id))))
           .map(p=>({...p,key:`${source.folder}:${p.id}`,meter:source.folder,meterTitle:source.title,
             group:classify(p,source.n,source.folder),image:p.image?new URL(p.image,base).href:'',
             packagingVariants:p.packagingVariants?.map(pack=>({...pack,image:pack.image?new URL(pack.image,base).href:''}))}));
