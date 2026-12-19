@@ -3320,6 +3320,13 @@ window.KPI_PRODUCTS = [
     "mayContain": "Kan pinda’s, andere noten, ei en sesam bevatten.",
     "kosher": "OU Dairy Chalav Yisrael",
     "image": "images/elite-black-white-biscuit-snapshot.png",
+    "imageFrame": {
+      "x": 0.12314814814814815,
+      "y": 0.23055555555555557,
+      "width": 0.75,
+      "height": 0.5546296296296296,
+      "aspectRatio": 1.294318181818182
+    },
     "sourcePhotos": [
       "source-labels/20261014-missing-chocolate-products/black-white-crunch-front.jpg",
       "source-labels/20261014-missing-chocolate-products/black-white-crunch-back.jpg",
@@ -3381,6 +3388,13 @@ window.KPI_PRODUCTS = [
     "mayContain": "Kan rogge en gerst (gluten), pinda’s en sesam bevatten.",
     "kosher": "Badatz Edah Hachareidis of Jerusalem (Chalav Yisrael)",
     "image": "images/pesek-zman-white-snapshot.png",
+    "imageFrame": {
+      "x": 0.04259259259259259,
+      "y": 0.1814814814814815,
+      "width": 0.9148148148148149,
+      "height": 0.6777777777777778,
+      "aspectRatio": 1.294318181818182
+    },
     "sourcePhotos": [
       "source-labels/20261014-missing-chocolate-products/pesek-zman-white-front.jpg",
       "source-labels/20261014-missing-chocolate-products/pesek-zman-white-back.jpg"
@@ -3432,6 +3446,13 @@ window.KPI_PRODUCTS = [
     "mayContain": "Kan andere noten, ei en sesam bevatten.",
     "kosher": "OU Dairy Chalav Yisrael",
     "image": "images/elite-biscuit-crunch-square.jpg",
+    "imageFrame": {
+      "x": 0.021666666666666667,
+      "y": 0.13,
+      "width": 0.9566666666666667,
+      "height": 0.74,
+      "aspectRatio": 1.294318181818182
+    },
     "sourcePhotos": [
       "source-labels/20261015-biscuit-crunch-front.jpg",
       "source-labels/20261015-biscuit-crunch-back-label-crop.png"

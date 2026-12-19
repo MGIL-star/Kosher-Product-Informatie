@@ -132,7 +132,7 @@ window.KPI_PRODUCTS = [
       "y": 0.04276985743380855,
       "width": 0.8913857677902621,
       "height": 0.9103869653767821,
-      "aspectRatio": 0.7099179716629381
+      "aspectRatio": 0.7496307237813885
     },
     "imageEdited": true,
     "kosherChecked": "2026-09-27",

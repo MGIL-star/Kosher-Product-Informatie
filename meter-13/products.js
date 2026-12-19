@@ -258,6 +258,7 @@ window.KPI_PRODUCTS = [
     "mayContain": "Kan sesam bevatten.",
     "kosher": "Badatz Edah HaChareidis (Parve)",
     "image": "images/product-12-supplied.png",
+    "imageScale": 0.984,
     "sourcePhotos": [
       "12.jpg",
       "13.jpg",
@@ -283,7 +284,7 @@ window.KPI_PRODUCTS = [
           0.9826638477801268
         ]
       ],
-      "aspectRatio": 0.5726795096322241
+      "aspectRatio": 0.6862745098039216
     },
     "labelSources": [
       "Chatbijlage 9 oktober 2026: thee/58.jpg",
@@ -3154,3 +3155,13 @@ for (const product of window.KPI_PRODUCTS) {
 
 // Verwijderd uit QR en catalogus. Houd deze product-ID’s gereserveerd.
 window.KPI_PRODUCTS = window.KPI_PRODUCTS.filter(p=>![122, 102].includes(p.id));
+
+// Shufra Light direct voor de suikerhoorntjes.
+{
+  const products = window.KPI_PRODUCTS;
+  const popcorn = products.findIndex(p => p.id === 76);
+  if (popcorn >= 0 && products.some(p => p.id === 100)) {
+    const [item] = products.splice(popcorn, 1);
+    products.splice(products.findIndex(p => p.id === 100), 0, item);
+  }
+}
