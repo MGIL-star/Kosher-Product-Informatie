@@ -3669,3 +3669,28 @@ window.KPI_PRODUCTS.find(product => product.id === 36).temporarilyHidden = true;
 
 // Verwijderd uit QR en catalogus. ID’s blijven gereserveerd.
 window.KPI_PRODUCTS = window.KPI_PRODUCTS.filter(p=>![19, 21, 22, 23, 24, 26, 27, 28].includes(p.id));
+
+// Geef de zichtbare zak dezelfde maat als Gevlochten Pretzels (ID 11).
+// Per foto staan hier de buitenranden van de zak en de oorspronkelijke resolutie.
+(() => {
+  const bags = new Map([
+    [10, [190, 102, 767, 953, 960, 1080]],
+    [11, [162, 105, 798, 954, 960, 1080]],
+    [40, [178, 155, 1222, 1426, 1422, 1600]],
+    [41, [178, 154, 1243, 1412, 1422, 1600]],
+    [42, [213, 153, 1207, 1444, 1422, 1600]],
+    [43, [197, 103, 762, 977, 960, 1080]]
+  ]);
+  for (const product of window.KPI_PRODUCTS) {
+    if (!bags.has(product.id)) continue;
+    const [left, top, right, bottom, w, h] = bags.get(product.id);
+    const width = (right - left + 1) / w;
+    const height = (bottom - top + 1) / h;
+    product.imageFrame = {
+      x: left / w - 0.004, y: top / h - 0.004,
+      width: width + 0.008, height: height + 0.008,
+      aspectRatio: 637 / 850
+    };
+    product.imageScale = 850 / 1080 + 0.008;
+  }
+})();

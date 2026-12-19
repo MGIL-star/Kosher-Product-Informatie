@@ -151,3 +151,49 @@ html[dir="rtl"] .hebrew-blessing{font-family:'Assistant',Arial,sans-serif}
 @keyframes swipe-out-left{0%,100%{transform:translateX(5px);opacity:.8}25%{opacity:1}65%{transform:translateX(-9px);opacity:1}85%{transform:translateX(-9px);opacity:.8}}
 @keyframes swipe-out-right{0%,100%{transform:translateX(-5px);opacity:.8}25%{opacity:1}65%{transform:translateX(9px);opacity:1}85%{transform:translateX(9px);opacity:.8}}
 @media(prefers-reduced-motion:reduce){.product-swipe-hint>.swipe-side{animation:none}}
+
+/* Compacte bediening in de cataloguskop */
+.header-actions { display:flex; align-items:center; gap:4px; color:#123c32 }
+.header-actions summary, .header-actions #cart-open {
+  display:grid; place-items:center; width:44px; height:44px; padding:0;
+  list-style:none; cursor:pointer; border:0; border-radius:50%; background:transparent
+}
+.header-actions summary::-webkit-details-marker { display:none }
+.header-actions summary:hover, .header-actions details[open] summary,
+.header-actions #cart-open:hover { background:#eef5f1 }
+.header-actions #cart-open { position:relative }
+#cart-open>span { position:absolute; clip-path:inset(50%); width:1px; height:1px; overflow:hidden }
+#cart-open[data-count]:not([data-count="0"])::after {
+  content:attr(data-count); position:absolute; right:0; top:0; background:#145640; color:white;
+  border-radius:20px; min-width:17px; padding:0 4px; font:600 11px/17px sans-serif
+}
+.header-actions details> :is(.catalog-languages,.search-box) {
+  position:absolute; inset-inline-end:3%; top:100%; width:min(420px,94%); margin:0;
+  background:white; box-shadow:0 6px 20px #123c3226; border-radius:12px; border:1px solid #dae5de
+}
+.header-actions .catalog-languages {
+  grid-auto-flow:row; grid-template-columns:repeat(auto-fit,44px); grid-auto-rows:44px;
+  grid-template-rows:44px; justify-content:center; padding:8px
+}
+.header-actions .glink { min-height:42px }
+#header-search:has(input:not(:placeholder-shown)) summary { background:#d9eee4 }
+@media(max-width:540px){
+  .site-header.header { padding:8px; gap:4px }
+  .header-actions { gap:0 }
+  .header>.brand { font-size:clamp(13px,4vw,17px) }
+}
+
+.catalog-menu details { border-bottom:1px solid #dce6df }
+.catalog-menu summary {
+  display:flex; align-items:center; gap:12px; padding:18px 4px;
+  cursor:pointer; list-style:none; font-size:17px; font-weight:600
+}
+.catalog-menu summary::-webkit-details-marker { display:none }
+.catalog-menu summary svg { width:21px; height:21px; margin:0 }
+.catalog-menu summary::after {
+  content:""; margin-inline-start:auto; width:7px; height:7px;
+  border:solid currentColor; border-width:0 1.5px 1.5px 0; transform:rotate(45deg)
+}
+.catalog-menu details[open] summary::after { transform:rotate(225deg) }
+.catalog-menu .store-route { width:100%; padding:0 4px 20px }
+.catalog-menu .store-route p, .catalog-menu label { margin-top:0 }
