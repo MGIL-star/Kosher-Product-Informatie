@@ -117,19 +117,82 @@
   }
   function selectCategory(key){active=key;renderCategories();render();}
   function renderCategories(){const counts={};for(const p of products)counts[p.group]=(counts[p.group]||0)+1;$('#categories').innerHTML=Object.entries(icons).filter(([k])=>k==='all'||counts[k]).map(([k,label])=>`<button data-group="${k}" aria-pressed="${active===k}">${label}<span>${k==='all'?products.length:counts[k]}</span></button>`).join('');}
+  // Menu labels stay local so opening or filtering the list never waits for translation.
+  const menuText = {
+    nl: ['Menu','Menu openen','Menu sluiten','Productcategorieën','Zoek een categorie','Bijvoorbeeld water of chocolade','Geen categorie gevonden.','Route naar de winkel','Open in'],
+    en: ['Menu','Open menu','Close menu','Product categories','Search categories','For example, water or chocolate','No category found.','Directions to the store','Open in'],
+    fr: ['Menu','Ouvrir le menu','Fermer le menu','Catégories de produits','Rechercher une catégorie','Par exemple, eau ou chocolat','Aucune catégorie trouvée.','Itinéraire vers le magasin','Ouvrir dans'],
+    iw: ['תפריט','פתיחת התפריט','סגירת התפריט','קטגוריות מוצרים','חיפוש קטגוריה','למשל מים או שוקולד','לא נמצאה קטגוריה.','ניווט לחנות','פתיחה ב־']
+  };
+  // Indexed by source.n, with 0 reserved for the complete assortment.
+  const menuSections = {
+    en: [
+      'All products','Water · Fruit juices','Wine · Grape juice','Oil · Vinegar · Drinks',
+      'Vegetables · Olives · Pickles','Sauces · Soups · Canned fish','Coffee · Tea · Crackers',
+      'Pasta · Soup · Meal mixes','Honey · Spreads · Spices','Cakes · Waffles · Bars',
+      'Cookies · Biscuits','Candy · Chewing gum','Chocolate · Granola · Baking supplies',
+      'Chips · Pretzels · Wraps','Bamba · Bissli · Nuts','Bread · Brioche · Snacks',
+      'Snacks · Candy · Sauces','Personal care · Household · Candles','Frozen: Meat · Chicken · Fish',
+      'Frozen: Bagels · Pizza · Dough','Frozen: Snacks · Vegetarian · Ice cream',
+      'Cold cuts · Salads · Dips','Cheese · Dairy · Fresh pasta','Bulk products · Large packs'
+    ],
+    fr: [
+      'Tous les produits','Eau · Jus de fruits','Vin · Jus de raisin','Huile · Vinaigre · Boissons',
+      'Légumes · Olives · Cornichons','Sauces · Soupes · Conserves de poisson','Café · Thé · Crackers',
+      'Pâtes · Soupe · Préparations pour repas','Miel · Tartinades · Épices','Gâteaux · Gaufres · Barres',
+      'Cookies · Biscuits','Bonbons · Chewing-gums','Chocolat · Granola · Aides à la pâtisserie',
+      'Chips · Bretzels · Wraps','Bamba · Bissli · Fruits à coque','Pain · Brioche · Encas',
+      'Encas · Bonbons · Sauces','Hygiène · Entretien · Bougies','Surgelés : Viande · Poulet · Poisson',
+      'Surgelés : Bagels · Pizza · Pâtes','Surgelés : Encas · Produits végétariens · Glaces',
+      'Charcuterie · Salades · Sauces à tremper','Fromage · Produits laitiers · Pâtes fraîches','Grands formats · Gros conditionnements'
+    ],
+    iw: [
+      'כל המוצרים','מים · מיצי פירות','יין · מיץ ענבים','שמן · חומץ · משקאות',
+      'ירקות · זיתים · מלפפונים חמוצים','רטבים · מרקים · שימורי דגים','קפה · תה · קרקרים',
+      'פסטה · מרק · תערובות להכנת ארוחות','דבש · ממרחים · תבלינים','עוגות · ופלים · חטיפים',
+      'עוגיות · ביסקוויטים','ממתקים · מסטיקים','שוקולד · גרנולה · מוצרי אפייה',
+      'צ׳יפס · בייגלה · טורטיות','במבה · ביסלי · אגוזים','לחם · בריוש · חטיפים',
+      'חטיפים · ממתקים · רטבים','טיפוח · משק בית · נרות','קפואים: בשר · עוף · דגים',
+      'קפואים: בייגל · פיצה · בצקים','קפואים: חטיפים · מוצרים צמחוניים · גלידות',
+      'נקניקים · סלטים · מטבלים','גבינות · מוצרי חלב · פסטה טרייה','מוצרים בכמויות גדולות · אריזות גדולות'
+    ]
+  };
+  function localizeMenu() {
+    const code = window.CatalogTranslation?.language || 'nl';
+    const [title,open,close,categories,search,hint,empty,route,launch] = menuText[code];
+    const menu = $('#catalog-menu');
+    menu.lang = code === 'iw' ? 'he' : code;
+    menu.dir = code === 'iw' ? 'rtl' : 'ltr';
+    $('#catalog-menu-open span').textContent = title;
+    $('#catalog-menu-open').setAttribute('aria-label',open);
+    $('#catalog-menu-title').textContent = title;
+    menu.querySelector('.close').setAttribute('aria-label',close);
+    const summaries = menu.querySelectorAll('summary');
+    summaries[0].lastChild.textContent = categories;
+    summaries[1].lastChild.textContent = route;
+    menu.querySelector('label').textContent = search;
+    $('#catalog-menu-search').placeholder = hint;
+    $('#catalog-menu-items').setAttribute('aria-label',categories);
+    $('#catalog-menu-empty').textContent = empty;
+    menu.querySelectorAll('.store-route a').forEach((link,i)=>{
+      link.textContent = launch + (code === 'iw' ? '' : ' ') + (i ? 'Google Maps' : 'Waze') + ' ↗';
+    });
+    renderMenu();
+  }
+  window.addEventListener('catalog:language-changed',localizeMenu);
   function renderMenu(){
+    const titles = menuSections[window.CatalogTranslation?.language];
     const query=normalize($('#catalog-menu-search').value).trim();
     const choices=[{folder:'all',title:'Alle producten'},...sources.filter(source=>source.alwaysInMenu||products.some(p=>p.meter===source.folder))];
-    const visible=choices.filter(source=>!query||normalize(source.title).includes(query));
+    const visible=choices.map(source=>({...source,title:titles?.[source.n ?? 0] || source.title})).filter(source=>!query||normalize(source.title).includes(query));
     $('#catalog-menu-items').innerHTML=visible.map(source=>'<button type="button" data-catalog-section="'+esc(source.folder)+'" aria-current="'+(activeMeter===source.folder?'true':'false')+'">'+esc(source.title)+'</button>').join('');
     $('#catalog-menu-empty').hidden=visible.length>0;
-    window.CatalogTranslation?.refresh();
   }
   $('#catalog-menu-open').addEventListener('click',() => {
     const menu = $('#catalog-menu');
     menu.querySelectorAll('details').forEach(section => section.open = false);
     $('#catalog-menu-search').value = '';
-    renderMenu();
+    localizeMenu();
     menu.showModal();
     menu.scrollTop = 0;
   });
