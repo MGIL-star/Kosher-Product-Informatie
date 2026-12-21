@@ -227,3 +227,5 @@ html[dir="rtl"] .hebrew-blessing{font-family:'Assistant',Arial,sans-serif}
 @media (prefers-reduced-motion:reduce) {
   .cart-icon-add .cart-drop { animation:none; transform:translate(-50%,calc(-50% - 12px)) }
 }
+
+.active-language img { object-fit:contain; border-radius:1px; box-shadow:0 0 0 1px #123c3226 }

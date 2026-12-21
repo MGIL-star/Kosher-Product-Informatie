@@ -84,9 +84,15 @@
     });
     return loading;
   }
+  const summary = nav.parentElement.querySelector('.active-language');
   function select(code) {
     for (const button of nav.querySelectorAll('button')) {
       const selected = button.dataset.lang === code;
+      if (selected && summary) {
+        summary.querySelector('img').src = button.querySelector('img').src;
+        summary.title = 'Taal kiezen, ' + names[code];
+        summary.setAttribute('aria-label', summary.title);
+      }
       button.setAttribute('aria-pressed',String(selected));
       button.classList.toggle('gt-current-lang',selected);
     }
