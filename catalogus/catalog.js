@@ -87,7 +87,17 @@
   const classify = (p,n,folder) => folder==='catalogus/bulk'?'pantry':folder?.startsWith('koeling-')?'refrigerated':n>17?'frozen':n===17?'home':n<=2||n===16&&p.category==='Dranken'?'drinks':n===6?'tea':[9,10,11,12].includes(n)?'treats':[13,14,16].includes(n)?'snacks':n===15?(p.category==='Brood & brioche'?'bread':'snacks'):'pantry';
   async function sharedScript(path){await new Promise((resolve,reject)=>{const script=document.createElement('script');script.src=path;script.onload=resolve;script.onerror=reject;document.head.append(script);});}
   function image(p,cls=''){return p.image?`<img class="${cls}" src="${esc(p.image)}" alt="${esc(p.name)}" loading="lazy" decoding="async">`:'';}
-  function save(){try{localStorage.setItem('kosher-catalog-cart',JSON.stringify(cart));}catch{}updateCount();}
+  function syncCartIcons() {
+    for (const button of document.querySelectorAll('#products .cart-icon-add')) {
+      const inCart = cart[button.dataset.add] > 0;
+      if (button.classList.contains('in-cart') === inCart) continue;
+      button.classList.toggle('in-cart', inCart);
+      button.title = inCart ? 'Staat op uw boodschappenlijst. Nog één toevoegen' : 'Toevoegen aan boodschappenlijst';
+      if (inCart) button.setAttribute('aria-description', button.title);
+      else button.removeAttribute('aria-description');
+    }
+  }
+  function save(){syncCartIcons();try{localStorage.setItem('kosher-catalog-cart',JSON.stringify(cart));}catch{}updateCount();}
   function updateCount(){window.CatalogTranslation?.beforeUpdate();const count=Object.values(cart).reduce((a,b)=>a+b,0);$('#cart-open').dataset.count=count;$('#cart-count').textContent=`${count} ${count===1?'artikel':'artikelen'}`;window.CatalogTranslation?.refresh();}
   function toast(message){window.CatalogTranslation?.beforeUpdate();$('#toast').textContent=message;$('#toast').classList.add('visible');clearTimeout(toast.timer);toast.timer=setTimeout(()=>$('#toast').classList.remove('visible'),2200);window.CatalogTranslation?.refresh();}
   function add(key,quantity=1){if(!products.some(p=>p.key===key))return;const amount=Number.isInteger(quantity)?Math.max(1,Math.min(999,quantity)):1;cart[key]=Math.min((cart[key]||0)+amount,999);save();toast('Toegevoegd aan uw boodschappenlijst');if($('#cart-dialog').open)renderCart();}
@@ -133,6 +143,7 @@
       if(!items.length)return '';
       return `<section class="meter-section" data-meter="${esc(source.folder)}" aria-label="${esc(source.title)}"><div class="product-grid">${items.map(card).join('')}</div></section>`;
     }).join('')||(activeMeter==='catalogus/bulk'&&!products.some(p=>p.meter===activeMeter)?'<p class="no-results">Deze productgroep wordt binnenkort aangevuld.</p>':'<p class="no-results">Geen producten gevonden. Probeer een andere zoekterm.</p>');
+    syncCartIcons();
     window.CatalogTranslation?.refresh();
   }
   function section(title,text){return text?`<section><h3>${title}</h3><p>${esc(text)}</p></section>`:'';}

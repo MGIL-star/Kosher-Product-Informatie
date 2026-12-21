@@ -197,3 +197,10 @@ html[dir="rtl"] .hebrew-blessing{font-family:'Assistant',Arial,sans-serif}
 .catalog-menu details[open] summary::after { transform:rotate(225deg) }
 .catalog-menu .store-route { width:100%; padding:0 4px 20px }
 .catalog-menu .store-route p, .catalog-menu label { margin-top:0 }
+
+.product-card .cart-icon-add.in-cart {
+  background:#137447;
+  color:white;
+}
+.product-card .cart-icon-add.in-cart:hover { background:#105638 }
+.product-card .cart-icon-add.in-cart:focus-visible { outline-color:white }
