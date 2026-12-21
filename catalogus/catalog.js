@@ -89,18 +89,32 @@
   function image(p,cls=''){return p.image?`<img class="${cls}" src="${esc(p.image)}" alt="${esc(p.name)}" loading="lazy" decoding="async">`:'';}
   function syncCartIcons() {
     for (const button of document.querySelectorAll('#products .cart-icon-add')) {
-      const inCart = cart[button.dataset.add] > 0;
-      if (button.classList.contains('in-cart') === inCart) continue;
+      const quantity = cart[button.dataset.add] || 0;
+      if (Number(button.dataset.quantity || 0) === quantity) continue;
+      const inCart = quantity > 0;
+      if (inCart) button.dataset.quantity = quantity;
+      else { delete button.dataset.quantity; button.querySelector('.cart-drop')?.remove(); }
       button.classList.toggle('in-cart', inCart);
-      button.title = inCart ? 'Staat op uw boodschappenlijst. Nog één toevoegen' : 'Toevoegen aan boodschappenlijst';
+      button.title = inCart ? `Op uw boodschappenlijst: ${quantity} ${quantity === 1 ? 'stuk' : 'stuks'}. Nog één toevoegen` : 'Toevoegen aan boodschappenlijst';
       if (inCart) button.setAttribute('aria-description', button.title);
       else button.removeAttribute('aria-description');
     }
   }
   function save(){syncCartIcons();try{localStorage.setItem('kosher-catalog-cart',JSON.stringify(cart));}catch{}updateCount();}
-  function updateCount(){window.CatalogTranslation?.beforeUpdate();const count=Object.values(cart).reduce((a,b)=>a+b,0);$('#cart-open').dataset.count=count;$('#cart-count').textContent=`${count} ${count===1?'artikel':'artikelen'}`;window.CatalogTranslation?.refresh();}
+  function updateCount(){window.CatalogTranslation?.beforeUpdate();const count=Object.values(cart).reduce((a,b)=>a+b,0);const basket=$('#cart-open');basket.dataset.count=count;
+    $('#cart-count').textContent=`${count} ${count===1?'artikel':'artikelen'}`;window.CatalogTranslation?.refresh();}
   function toast(message){window.CatalogTranslation?.beforeUpdate();$('#toast').textContent=message;$('#toast').classList.add('visible');clearTimeout(toast.timer);toast.timer=setTimeout(()=>$('#toast').classList.remove('visible'),2200);window.CatalogTranslation?.refresh();}
   function add(key,quantity=1){if(!products.some(p=>p.key===key))return;const amount=Number.isInteger(quantity)?Math.max(1,Math.min(999,quantity)):1;cart[key]=Math.min((cart[key]||0)+amount,999);save();toast('Toegevoegd aan uw boodschappenlijst');if($('#cart-dialog').open)renderCart();}
+  function showAddedQuantity(button, quantity) {
+    button.querySelector('.cart-drop')?.remove();
+    const number = document.createElement('span');
+    number.className = 'cart-drop notranslate';
+    number.setAttribute('aria-hidden', 'true');
+    number.textContent = quantity;
+    button.append(number);
+    number.addEventListener('animationend', () => number.remove(), { once:true });
+    setTimeout(() => number.remove(), 1200);
+  }
   function selectCategory(key){active=key;renderCategories();render();}
   function renderCategories(){const counts={};for(const p of products)counts[p.group]=(counts[p.group]||0)+1;$('#categories').innerHTML=Object.entries(icons).filter(([k])=>k==='all'||counts[k]).map(([k,label])=>`<button data-group="${k}" aria-pressed="${active===k}">${label}<span>${k==='all'?products.length:counts[k]}</span></button>`).join('');}
   function renderMenu(){
@@ -180,7 +194,12 @@
   function cartRows(){return Object.entries(cart).map(([key,qty])=>({p:products.find(p=>p.key===key),qty,key})).filter(row=>row.p);}
   function renderCart(){window.CatalogTranslation?.beforeUpdate();const rows=cartRows();const total=rows.reduce((sum,row)=>sum+row.qty,0);$('#cart-summary').textContent=`${total} ${total===1?'artikel':'artikelen'} · ${rows.length} ${rows.length===1?'product':'verschillende producten'}`;$('#cart-items').innerHTML=rows.length?rows.map(({p,qty,key})=>`<div class="cart-item">${p.image?image(p):'<div></div>'}<div><span class="brand notranslate" translate="no">${esc(p.brand)}</span><h3 data-source-title="${esc(p.name)}">${esc(p.name)}</h3><p>${esc(p.variant)}</p><div class="quantity"><button data-minus="${key}" aria-label="Eén minder ${esc(p.name)}">−</button><input type="number" min="1" max="999" value="${qty}" data-qty="${key}" aria-label="Aantal ${esc(p.name)}"><button data-plus="${key}" aria-label="Eén meer ${esc(p.name)}">+</button><button class="remove" data-remove="${key}">Verwijderen</button></div></div></div>`).join(''):'<div class="empty-cart"><h3>Uw boodschappenlijst is nog leeg</h3><p>Ontdek het assortiment en voeg uw favorieten toe.</p><button class="outline" data-close="cart-dialog">Verder kijken</button></div>';$('#whatsapp-share').hidden=!rows.length;window.dispatchEvent(new Event('catalog:cart-rendered'));window.CatalogTranslation?.refresh();}
   function openCart(){renderCart();$('#cart-dialog').showModal();window.CatalogTranslation?.refresh();}
-  document.addEventListener('click',event=>{const b=event.target.closest('button');if(!b)return;if(b.dataset.add)add(b.dataset.add);if(b.dataset.product)openProduct(b.dataset.product);if(b.dataset.close)document.getElementById(b.dataset.close).close();if(b.dataset.group)selectCategory(b.dataset.group);if(b.dataset.searchSuggestion){$('#search').value=b.dataset.searchSuggestion;render();}if(b.dataset.category){selectCategory(b.dataset.category==='Diepvries'?'frozen':'home');$('#assortiment').scrollIntoView();}if(b.dataset.remove){delete cart[b.dataset.remove];save();renderCart();}if(b.dataset.minus||b.dataset.plus){const k=b.dataset.minus||b.dataset.plus;cart[k]=Math.max(1,Math.min(999,cart[k]+(b.dataset.plus?1:-1)));save();renderCart();}});
+  document.addEventListener('click',event=>{const b=event.target.closest('button');if(!b)return;if(b.dataset.add){
+      const key = b.dataset.add;
+      const before = cart[key] || 0;
+      add(key);
+      if (b.classList.contains('cart-icon-add') && cart[key] > before) showAddedQuantity(b, cart[key]);
+    }if(b.dataset.product)openProduct(b.dataset.product);if(b.dataset.close)document.getElementById(b.dataset.close).close();if(b.dataset.group)selectCategory(b.dataset.group);if(b.dataset.searchSuggestion){$('#search').value=b.dataset.searchSuggestion;render();}if(b.dataset.category){selectCategory(b.dataset.category==='Diepvries'?'frozen':'home');$('#assortiment').scrollIntoView();}if(b.dataset.remove){delete cart[b.dataset.remove];save();renderCart();}if(b.dataset.minus||b.dataset.plus){const k=b.dataset.minus||b.dataset.plus;cart[k]=Math.max(1,Math.min(999,cart[k]+(b.dataset.plus?1:-1)));save();renderCart();}});
   $('#cart-items').addEventListener('change',e=>{if(e.target.dataset.qty){cart[e.target.dataset.qty]=Math.max(1,Math.min(999,parseInt(e.target.value,10)||1));save();renderCart();}});
   $('#whatsapp-share').addEventListener('submit',event=>{event.preventDefault();const input=$('#whatsapp-phone');if(!input.reportValidity())return;const raw=input.value.trim();let digits=raw.replace(/\D/g,'');if(raw.startsWith('00'))digits=digits.slice(2);else if(!raw.startsWith('+')){input.setCustomValidity('Gebruik een internationaal nummer met landnummer, bijvoorbeeld +31 6 12345678.');input.reportValidity();input.addEventListener('input',()=>input.setCustomValidity(''),{once:true});return;}if(digits.length<8){input.setCustomValidity('Controleer het telefoonnummer en landnummer.');input.reportValidity();input.addEventListener('input',()=>input.setCustomValidity(''),{once:true});return;}const rows=cartRows();if(!rows.length)return;const lines=rows.map(({p,qty})=>`${qty}x ${[p.brand,p.name,p.variant].filter(Boolean).join(' ')}`);const message=lines.join('\n');const link=document.createElement('a');link.href=`https://wa.me/${digits}?text=${encodeURIComponent(message)}`;link.target='_blank';link.rel='noopener noreferrer';link.click();});
   $('#cart-open').onclick=openCart;$('#cart-bottom').onclick=openCart;$('#search').oninput=render;$('#sort').onchange=render;

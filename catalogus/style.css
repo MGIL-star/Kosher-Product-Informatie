@@ -204,3 +204,26 @@ html[dir="rtl"] .hebrew-blessing{font-family:'Assistant',Arial,sans-serif}
 }
 .product-card .cart-icon-add.in-cart:hover { background:#105638 }
 .product-card .cart-icon-add.in-cart:focus-visible { outline-color:white }
+
+.product-card .cart-icon-add { touch-action:manipulation }
+.cart-icon-add .cart-drop {
+  position:absolute;
+  left:calc(50% + 1px);
+  top:calc(50% - 1px);
+  color:white;
+  font:600 12px/1 Arial,sans-serif;
+  pointer-events:none;
+  animation:cart-drop 950ms both;
+}
+@keyframes cart-drop {
+  0%   { transform:translate(-115%,-115%) scale(.6); opacity:0; animation-timing-function:ease-out }
+  20%  { transform:translate(-50%,calc(-50% - 12px)); opacity:1 }
+  42%  { transform:translate(-50%,calc(-50% - 12px)); animation-timing-function:ease-in }
+  68%  { transform:translate(-50%,-50%) scale(.67); animation-timing-function:ease-out }
+  78%  { transform:translate(-50%,calc(-50% - 2px)) scale(.67) }
+  86%  { transform:translate(-50%,-50%) scale(.67); opacity:1 }
+  100% { transform:translate(-50%,-50%) scale(.3); opacity:0 }
+}
+@media (prefers-reduced-motion:reduce) {
+  .cart-icon-add .cart-drop { animation:none; transform:translate(-50%,calc(-50% - 12px)) }
+}
