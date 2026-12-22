@@ -174,7 +174,7 @@ window.KPI_PRODUCTS = [
     "imageEdited": true,
     "id": 21,
     "brand": "Jump",
-    "name": "Vruchtendrank met Banaan, Appel en Aardbei",
+    "name": "Vruchtendrank met Banaan Appel en Aardbei",
     "ean": "7290000136561",
     "ingredients": "Water, bananenpuree (7%), appelsap uit concentraat (6,5%), aardbeienpuree (4,5%), suiker, zuurteregelaars (citroenzuur, trinatriumcitraat), wortelconcentraat, stabilisatoren (E445, arabische gom, carboxymethylcellulose, gellangom), aroma’s, conserveermiddelen (kaliumsorbaat, sulfiet (E224)), zoetstoffen (acesulfaam K, sucralose).",
     "allergens": [
@@ -205,7 +205,7 @@ window.KPI_PRODUCTS = [
     "imageEdited": true,
     "id": 22,
     "brand": "Jump",
-    "name": "Vruchtendrank met Mango, Appel en Passievrucht",
+    "name": "Vruchtendrank met Mango Appel en Passievrucht",
     "ean": "7290000136516",
     "ingredients": "Water, mangopuree (14%), suiker, appelsap uit concentraat (5%), passievruchtensap uit concentraat (1%), zuurteregelaars (citroenzuur, trinatriumcitraat), stabilisatoren (guargom, pectine), verdikkingsmiddel (gemodificeerd zetmeel (E1422)), natuurlijke aroma’s, conserveermiddelen (kaliumsorbaat, sulfiet (E224)), zoetstoffen (acesulfaam K, sucralose).",
     "allergens": [
